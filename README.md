@@ -392,8 +392,15 @@ subcritical majorant. An explicit two-edge example computes joint open mass
 $2691/5000$. This refines the required deactivation theorem rather than proving
 or disproving an inhomogeneous/BBR approach.
 
-Current release check: **9,571 build jobs**, **3,829 audited declarations**, and
-**441 documented FK modules**.
+The [conditional-independence stopped-history package](results/fk-qcritical/docs/STOPPED-SELECTION.md)
+then adds a genuine ordered triple with fair candidates, proves its joint
+stopped values are $2/3$ and retains exact defect $1/8$. It explicitly computes
+all attained/null fibres and the likelihood ratio producing a fair open fibre,
+while proving that global history weighting is an additional condition. This
+sharpens the missing joint-kernel input without proving or refuting Theorem 5.1.
+
+Current release check: **9,572 build jobs**, **3,897 audited declarations**, and
+**442 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

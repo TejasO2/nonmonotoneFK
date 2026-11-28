@@ -751,3 +751,19 @@ An exact $p=3/5,q=1/2,m=3$ example on two distinct grid edges computes rates
 $3/4$ and $897/1250$, and actual independent-product joint open mass
 $2691/5000$. All 13 declarations were independently rebuilt and axiom-clean.
 See [the scalar-phase guide](SQUARE-LATTICE-PHASE-OBSTRUCTION.md).
+
+## Conditional independence is not the stopped-kernel repair
+
+`FK.StoppedSelection` constructs an explicit triple with conditional
+independence given the dominant, fair original candidate marginals and both
+order relations. Its genuine joint stopped conditionals nevertheless equal
+$2/3$ at the open history and have tower mass $1/2$, rather than the intended
+free value $1/2$; the original-stage defect remains exactly $1/8$. Attained
+fibres are normalized, all null fibres use the zero convention, and the
+countable disintegration and joint-$L^1$-convergence conditions are proved.
+The precise fibre selection likelihood ratio is $2\ell(1)=\ell(0)$, with
+normalized weights $(3/4,3/2)$, yielding an actual fair PMF and fair joint
+weights. This is a local likelihood correction, not a global history-mixture
+or DLR theorem; another explicit condition remains for global recovery. All
+68 declarations were rebuilt and audit to the standard three axioms. See
+[the stopped-selection guide](STOPPED-SELECTION.md).
