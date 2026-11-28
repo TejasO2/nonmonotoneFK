@@ -3939,3 +3939,18 @@ import FK.ExteriorMarkov
 #print axioms BBR.theorem_1_1_unconditional
 #print axioms BBR.theorem_1_1_full
 #print axioms BBR.agStep
+
+/-! ## Scalar obstruction to homogeneous subcritical upper majorants -/
+#print axioms FK.SquareLatticePhase.fkPrime_le_of_upper_dominates_const
+#print axioms FK.SquareLatticePhase.no_subcritical_const_majorant
+#print axioms FK.SquareLatticePhase.bernoulliProduct_openCylinder
+#print axioms FK.SquareLatticePhase.upper_product_homogeneous_sandwich
+#print axioms FK.SquareLatticePhase.upper_nonpercolates_of_prime_subcritical
+#print axioms FK.SquareLatticePhase.upper_percolates_of_prime_sub_path_supercritical
+#print axioms FK.SquareLatticePhase.prime_sub_path_le_of_upper_nonpercolating
+#print axioms FK.SquareLatticePhase.const_majorant_percolates
+#print axioms FK.SquareLatticePhase.squareGrid_upper_scalar_obstruction
+#print axioms FK.SquareLatticePhase.squareGrid_upper_scalar_obstruction_q_lt_one
+#print axioms FK.SquareLatticePhase.example_free_open_probability
+#print axioms FK.SquareLatticePhase.example_thin_open_probability
+#print axioms FK.SquareLatticePhase.example_joint_open_probability

@@ -719,3 +719,21 @@ inhomogeneous Bernoulli products to BBR's translation-invariant activation rule.
 A reduced Peierls-only definition set that omitted the AG statement types has
 been replaced with the original upstream definitions; that adaptation error is
 not retained. See [the upstream theorem and compatibility boundary](UPSTREAM-BBRAG.md).
+
+## Scalar obstruction to homogeneous upper comparators
+
+`FK.SquareLatticePhase` proves the literal upper product is sandwiched between
+the homogeneous products at $p'-\varepsilon$ and $p'$ in the branch $p\le p'$.
+Below $p'$, the upper product has zero percolation probability. Above
+$p'-\varepsilon$, it has mass-one percolation, so zero upper percolation forces
+$p'-\varepsilon\le p_c$. If an edge remains unthinned, its singleton cylinder
+forces every constant-rate majorant to have rate at least $p'$, hence full
+percolation whenever $p'>p_c$. This rules out constant-rate majorants for the
+desired enhanced phase range, not BBR or any other genuine inhomogeneous
+deactivation theorem. The remaining `AGShift.DeactivationShift` on the source
+cycle set is unchanged.
+
+An exact $p=3/5,q=1/2,m=3$ example on two distinct grid edges computes rates
+$3/4$ and $897/1250$, and actual independent-product joint open mass
+$2691/5000$. All 13 declarations were independently rebuilt and axiom-clean.
+See [the scalar-phase guide](SQUARE-LATTICE-PHASE-OBSTRUCTION.md).

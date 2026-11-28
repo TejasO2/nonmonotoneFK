@@ -432,3 +432,4 @@ import FK.MultiCentreForestObstruction
 import FK.InfiniteTriangleWithRays
 import FK.SquareLatticeStar
 import BBRAG.Summary
+import FK.SquareLatticePhaseObstruction

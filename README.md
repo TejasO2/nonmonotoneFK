@@ -379,8 +379,15 @@ usable external theorem with the official CC-BY-4.0 licence, not a proof of
 FK Theorems 1.4/1.10/1.11. Its translation-invariant activation rule has not
 been identified with the deterministic inhomogeneous profiles from Prop 4.2.
 
-Current release check: **9,567 build jobs**, **3,800 audited declarations**, and
-**437 documented FK modules**.
+A new [square-grid scalar comparison](results/fk-qcritical/docs/SQUARE-LATTICE-PHASE-OBSTRUCTION.md)
+proves that zero upper percolation requires $p'-\varepsilon\le p_c$ and that,
+above that ordinary critical point, every unthinned edge defeats a homogeneous
+subcritical majorant. An explicit two-edge example computes joint open mass
+$2691/5000$. This refines the required deactivation theorem rather than proving
+or disproving an inhomogeneous/BBR approach.
+
+Current release check: **9,568 build jobs**, **3,813 audited declarations**, and
+**438 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
