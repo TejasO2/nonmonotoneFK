@@ -3934,3 +3934,8 @@ import FK.ExteriorMarkov
 #print axioms FK.SquareLatticeStar.enhancedRootEvent_pos
 #print axioms FK.SquareLatticeStar.exists_interior_activation_strict_comparison
 #print axioms BBR.pcSite_lt_one
+
+/-! ## Upstream Z^d essential enhancements, restricted to their site model -/
+#print axioms BBR.theorem_1_1_unconditional
+#print axioms BBR.theorem_1_1_full
+#print axioms BBR.agStep

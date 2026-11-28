@@ -1,4 +1,4 @@
-import BBR.Layers
+import BBR.Main
 
 /-!
 # Definitions for the probabilistic step (Theorem 2.1) and for `p_c < 1`
@@ -14,8 +14,6 @@ Statement-level definitions shared by the files of `BBRAG`. No proofs.
 -/
 
 namespace BBR
-
-open Classical
 
 variable {d : ℕ}
 

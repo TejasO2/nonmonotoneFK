@@ -372,7 +372,14 @@ critical-window or arbitrary essential-enhancement theorem. A separate
 shows that all-scales three-way arms can coexist with no forest preserving
 all marked-centre degrees; that obstructs naïve pruning, not Burton–Keane.
 
-Current release check: **9,541 build jobs**, **3,797 audited declarations**, and
+A further independently rebuilt [upstream $\mathbb Z^d$ essential-enhancement library](results/fk-qcritical/docs/UPSTREAM-BBRAG.md)
+now provides all 37 source modules and audited `theorem_1_1_unconditional`,
+`theorem_1_1_full`, and `agStep` for single-rule site percolation. It is a
+usable external theorem with the official CC-BY-4.0 licence, not a proof of
+FK Theorems 1.4/1.10/1.11. Its translation-invariant activation rule has not
+been identified with the deterministic inhomogeneous profiles from Prop 4.2.
+
+Current release check: **9,567 build jobs**, **3,800 audited declarations**, and
 **437 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom

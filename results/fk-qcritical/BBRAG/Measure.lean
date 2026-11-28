@@ -14,25 +14,6 @@ namespace BBR
 
 variable {d : ℕ}
 
-/-! Only the percolation definitions from `BBR.Main` are needed for the Peierls
-bound.  Keeping them here avoids importing the unrelated general rerouting proof. -/
-
-noncomputable def sitePerc (d : ℕ) (p : I) : Measure (Set (Site d)) := setBer(Set.univ, p)
-
-noncomputable def jointLaw (d : ℕ) (p s : I) : Measure (Set (Site d) × Set (Site d)) :=
-  (sitePerc d p).prod (sitePerc d s)
-
-def OriginInInfiniteCluster (A : Set (Site d)) : Prop := {x | ContainsPath A 0 x}.Infinite
-
-noncomputable def theta (E0 : Set (Site d) → Set (Site d)) (p s : I) : ℝ :=
-  (jointLaw d p s {ωα | OriginInInfiniteCluster (enhanced E0 ωα.1 ωα.2)}).toReal
-
-noncomputable def theta0 (d : ℕ) (p : I) : ℝ :=
-  (sitePerc d p {ω | OriginInInfiniteCluster ω}).toReal
-
-noncomputable def pcSite (d : ℕ) : ℝ :=
-  sSup {x : ℝ | ∃ p : I, (p : ℝ) = x ∧ theta0 d p = 0}
-
 /-! ### The laws are probability measures -/
 
 private theorem isProbabilityMeasure_sitePerc (p : I) : IsProbabilityMeasure (sitePerc d p) := by

@@ -704,3 +704,18 @@ subgraph meets all the degree requirements and is acyclic. This does not refute
 Burton–Keane or stronger exterior-separated trifurcation constructions; it
 means a viable multi-centre proof needs extra correlated geometry or a
 simpler different count. See [the pruning-obstruction guide](MULTICENTRE-FOREST-OBSTRUCTION.md).
+
+## Audited upstream $\mathbb Z^d$ site-enhancement theorem
+
+The repository now includes the full 37-module upstream BBRAG proof of
+`theorem_1_1_unconditional`, `theorem_1_1_full`, and `agStep`. For every
+essential finite-range single-rule site enhancement, it proves for every
+$s>0$ some $\pi(s)<p_c$ with positive enhanced origin-cluster probability for
+$\pi(s)<p<p_c$. These declarations were independently rebuilt and audit to
+the same three standard axioms. This is a validated upstream $\mathbb Z^d$
+site-model result, not just an archive citation. It does **not** establish the
+paper's general quasi-transitive claim or adapt Proposition 4.2's bounded-distance
+inhomogeneous Bernoulli products to BBR's translation-invariant activation rule.
+A reduced Peierls-only definition set that omitted the AG statement types has
+been replaced with the original upstream definitions; that adaptation error is
+not retained. See [the upstream theorem and compatibility boundary](UPSTREAM-BBRAG.md).
