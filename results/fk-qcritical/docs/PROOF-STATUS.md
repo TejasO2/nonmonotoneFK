@@ -720,6 +720,20 @@ A reduced Peierls-only definition set that omitted the AG statement types has
 been replaced with the original upstream definitions; that adaptation error is
 not retained. See [the upstream theorem and compatibility boundary](UPSTREAM-BBRAG.md).
 
+## Literal BBR/FK product-equality obstruction
+
+`FK.BBRBridge` now proves the relevant negative bridge statement for the
+actual BBR enhanced law. Translation covariance of `enhanced` and
+translation invariance of its independent base/activation joint law give
+stationarity of the entire enhanced law, not only of crossing probabilities.
+All its one-point probabilities therefore coincide. FK's explicit selected
+rate $7/12$ and unselected rate $2/3$ make even one-point agreement with an
+inhomogeneous product impossible for every BBR rule and parameters. This is
+a hard obstruction to literal representation, not to one-sided comparison,
+periodization/stationary mixtures, inhomogeneous enhancement, or an FK phase
+window itself. See [the bridge-obstruction guide](BBR-BRIDGE-OBSTRUCTION.md).
+
+
 ## Scalar obstruction to homogeneous upper comparators
 
 `FK.SquareLatticePhase` proves the literal upper product is sandwiched between

@@ -3954,3 +3954,21 @@ import FK.ExteriorMarkov
 #print axioms FK.SquareLatticePhase.example_free_open_probability
 #print axioms FK.SquareLatticePhase.example_thin_open_probability
 #print axioms FK.SquareLatticePhase.example_joint_open_probability
+
+/-! ## Literal BBR/product equality is incompatible with inhomogeneous rates -/
+#print axioms FK.BBRBridge.enhanced_jointTranslate
+#print axioms FK.BBRBridge.map_translate_sitePerc
+#print axioms FK.BBRBridge.map_jointTranslate_jointLaw
+#print axioms FK.BBRBridge.measurable_enhanced
+#print axioms FK.BBRBridge.map_translate_enhancedLaw
+#print axioms FK.BBRBridge.enhancedOnePoint_eq
+#print axioms FK.BBRBridge.productOnePoint_eq
+#print axioms FK.BBRBridge.enhancedLaw_mem
+#print axioms FK.BBRBridge.not_forall_enhancedOnePoint_eq_productOnePoint_of_ne
+#print axioms FK.BBRBridge.enhancedLaw_ne_prodBernoulli_of_ne
+#print axioms FK.BBRBridge.enhancedLaw_ne_prodBernoulli_of_isEnhancement_of_ne
+#print axioms FK.BBRBridge.coe_exampleUpperRates_zero
+#print axioms FK.BBRBridge.coe_exampleUpperRates_e1
+#print axioms FK.BBRBridge.exampleUpperRates_zero_ne_e1
+#print axioms FK.BBRBridge.exampleUpperRates_no_literal_BBR_enhancement
+#print axioms FK.BBRBridge.exampleUpperRates_no_BBR_onePoint_match

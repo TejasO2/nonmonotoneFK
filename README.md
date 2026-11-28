@@ -377,7 +377,13 @@ now provides all 37 source modules and audited `theorem_1_1_unconditional`,
 `theorem_1_1_full`, and `agStep` for single-rule site percolation. It is a
 usable external theorem with the official CC-BY-4.0 licence, not a proof of
 FK Theorems 1.4/1.10/1.11. Its translation-invariant activation rule has not
-been identified with the deterministic inhomogeneous profiles from Prop 4.2.
+not being identified with the deterministic inhomogeneous profiles from Prop 4.2:
+the new [bridge no-go](results/fk-qcritical/docs/BBR-BRIDGE-OBSTRUCTION.md)
+proves that a finite-range BBR enhanced law has equal one-point marginals,
+whereas the actual configured FK product has selected rate $7/12$ and
+unselected rate $2/3$. Literal law equality is impossible for every BBR rule
+and activation/base rate. This refutes only that representation, not
+one-sided coupling or inhomogeneous phase proofs.
 
 A new [square-grid scalar comparison](results/fk-qcritical/docs/SQUARE-LATTICE-PHASE-OBSTRUCTION.md)
 proves that zero upper percolation requires $p'-\varepsilon\le p_c$ and that,
@@ -386,8 +392,8 @@ subcritical majorant. An explicit two-edge example computes joint open mass
 $2691/5000$. This refines the required deactivation theorem rather than proving
 or disproving an inhomogeneous/BBR approach.
 
-Current release check: **9,568 build jobs**, **3,813 audited declarations**, and
-**438 documented FK modules**.
+Current release check: **9,571 build jobs**, **3,829 audited declarations**, and
+**441 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
