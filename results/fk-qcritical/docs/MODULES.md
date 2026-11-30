@@ -640,6 +640,9 @@ order. Read the actual imports when editing.
 | `HighParameterStageUniqueness` | Exact prime-at-dual=1-p, crossed-dual restoration after strict reindexing, and compactness prove whole-sequence convergence and nonempty singleton of actual arbitrary-exterior free square-stage limits whenever 0<q<1 and 4(1-p)<1. Empty-device primal domination and planar dual-nonpercolation also yield exact-one for pc<p. Not SourceFK arbitrary exhaustion/canonical DLR/general Theorem 1.11. |
 | `CycleCutsetObstruction` | Embedded global cycle lifts its complement to prove no localized empty closed cutset under arbitrary boundary/enhanced sets, eventual form, and all-empty-free implementations imply global acyclicity. Actual cactus triangle rules out cofinal metric-free all-empty. Geometry only; no rates/probability/enhanced-AG conclusion. |
 
+| `FKBBREssentialBridge` | Products ordinary bonds with BBR's actual bridgeAtOrigin enhanced site law; cell overlays give ordered ordinary/enhanced exact bond marginals and root percolation transport. First marginal specializes literal FK upperLaw: p'<1/4 gives root zero and selected.open<prime. Fully computed q=1/2,p=1/16 example. Not an FK law/equality/phase/singleton. |
+| `LiteralUpperUnitTotalObstruction` | On the two-vertex complete graph at q=p=1/2, actual upperLaw is half-rate Bernoulli. Root unit-total sum is exactly 1/2+2/3=7/6, so HasUnitStratumTotals is false, using exact finite random-region/frontier and one-edge FK all-open 2/3. Finite obstruction only, not an infinite-cactus hypothesis verdict. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

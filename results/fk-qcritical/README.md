@@ -335,6 +335,9 @@ theorem whose name resembles a result in the paper.
 - [High square-stage free-limit uniqueness](docs/HIGH-PARAMETER-STAGE-UNIQUENESS.md): strict-subsequence crossed DLR restoration and compactness prove every arbitrary-exterior free square-stage sequence converges to one nonempty-singleton branch at q<1 and 4(1-p)<1. Exact-one when also pc<p. Not arbitrary-exhaustion SourceFK, all-region canonical DLR or general Theorem 1.11.
 - [Cycle obstruction to all-empty cutsets](docs/CYCLE-CUTSET-OBSTRUCTION.md): complementary cycle walk proves empty certificates impossible under arbitrary boundary partitions; cofinal all-empty free certificates force acyclicity, ruling out this shortcut on the triangle cactus. No effect on nonempty local enhancement devices.
 
+- [FK-upper/essential-BBR reference bridge](docs/FK-BBR-ESSENTIAL-BRIDGE.md): an actual ordered probability coupling of the literal upper bond product to BBR essential bridge plus a cell overlay, with root nonpercolation at p'<1/4, strict selected-open decrement and computed strict zero/positive example. Not an FK overlay law or phase theorem.
+- [Literal-upper unit-total obstruction](docs/LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md): exact 7/6 upper-product stratum total on the two-vertex graph at q=p=1/2 disproves a universal normalization mechanism. Finite scoped example; does not settle the infinite cactus enhanced unit-total premise.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

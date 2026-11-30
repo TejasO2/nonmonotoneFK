@@ -1889,3 +1889,46 @@ shortcut on the cactus, but does not refute nonempty local devices or a proper
 likelihood/unit-total argument. No stochastic dominant, source-DLR uniqueness,
 enhanced rate or phase follows from that geometry by itself. See
 [the cycle-cutset obstruction guide](CYCLE-CUTSET-OBSTRUCTION.md).
+
+## A one-sided FK-upper/essential-BBR reference bridge
+
+`FK.BBREssentialBridge` genuinely combines an independent inhomogeneous bond
+product with the actual enhanced law of BBR's finite-range essential
+`bridgeAtOrigin` enhancement. No independent-site substitute is used for that
+enhanced site law. Taking the four-bond cell boundaries gives an ordered
+ordinary/custom enhanced bond coupling with exact first/second marginals; its
+ordinary marginal can be specialized to the literal `SourceWindow.upperLaw`.
+
+The proof constructs positive BBR enhanced root probability from the upstream
+essential-enhancement theorem and transports it through active-cell paths into
+positive root bond percolation. This is a finite-to-infinite transport from one
+specified model, not FK law identification. For p'<1/4, the literal FK upper
+product has zero root percolation; selected cycle edges also have strictly lower
+open mass than the ordinary p' reference. An exact q=1/2,p=1/16,L=4 cell example
+computes p'=2/17, ε=15/1114112 and selected rate 131057/1114112, and gives a
+nonvacuous ordinary-BBR-zero / FK-upper-root-zero / overlay-positive contrast.
+
+The overlay is not claimed as an FK, source or DLR law, and the two ordinary BBR
+and upper-FK nonpercolation statements concern distinct models. Strict selection
+decrements and ordered stationary coupling do not themselves close FK enhanced
+phase or Theorem 5.1. See
+[the detailed bridge scope guide](FK-BBR-ESSENTIAL-BRIDGE.md).
+
+## Positive literal-upper stratum totals can exceed one
+
+`FK.LiteralUpperUnitTotalObstruction` computes the literal half-rate upper
+product on the complete two-vertex graph at $q=p=1/2$, with empty star family,
+universal cycle family and zero auxiliary length. Its root singleton stratum has
+mass $1/2$, while its full two-vertex stratum has exterior mass one and exact
+free-FK all-open mass $2/3$. The two other base regions are null. Therefore its
+literal stratum total is $1/2+2/3=7/6$, not one, and `HasUnitStratumTotals` is
+explicitly false.
+
+This finite, positive-$q<1$ counterexample rules out a universal coefficient
+normalization argument for arbitrary literal enhanced upper products, with no
+surrogate generic law. It equally shows why domination and exact source-side
+normalization must be kept precise. It does not decide the separate infinite
+triangle-cactus positive-window hypothesis in `CactusEnhancedUnitTotal`, nor
+refute source-FK uniqueness. No enhanced AG shift, class singleton,
+or paper main theorem follows. See
+[the literal upper-law counterexample](LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

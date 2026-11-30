@@ -723,8 +723,19 @@ rules out all-empty certificate shortcuts under arbitrary boundary partitions
 and shows that cofinal all-empty free certificates force acyclicity. It contains
 an actual triangle-cactus instance, not a stochastic phase conclusion.
 
-Current release check: **9,660 build jobs**, **5,420 audited declarations**, and
-**530 documented FK modules**.
+The [ordered FK-upper/BBR reference bridge](results/fk-qcritical/docs/FK-BBR-ESSENTIAL-BRIDGE.md)
+uses the actual essential BBR-enhanced cell law, has exact ordinary/overlay bond
+marginals, and proves the literal upper product's p'<1/4 nonpercolation and
+selected-open decrement with computed examples. No FK-overlay identification or
+enhanced phase theorem follows.
+
+The [literal upper-law counterexample](results/fk-qcritical/docs/LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md)
+computes a positive q<1 unit-total sum of exactly 7/6 on the complete two-vertex
+graph. This blocks a universal normalization argument for arbitrary upper
+products, but does not decide the infinite cactus hypothesis.
+
+Current release check: **9,662 build jobs**, **5,446 audited declarations**, and
+**532 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
