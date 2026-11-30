@@ -599,6 +599,9 @@ order. Read the actual imports when editing.
 
 | `ClassicalBurtonKeane` | Exact separated-root/infiniteClusterCount equivalences, exactly-two+three exclusion to a.e. GlobalAtMostOne, ergodic full count in {0,1}, and actual interior-rate Z² Bernoulli at-most-one/count-constancy proofs. No q≠1 or endpoint phase instantiation. |
 
+| `CactusLeftSpokeDevice` | Genuine separated three-edge triangles pivoting on leftSpoke, distinct/disjoint from base/right spokes with exact incidence and cardinality. Geometry only; no pivot surgery or source package. |
+| `CactusLeftSpoke` | Exact left-spoke effective penalty, constructed strict zero window above pc0, one-sided product domination, root/global DeactivationShift and homogeneous-positive/deactivated-zero interval contrast. Model-specific; not general AG or FK phase. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

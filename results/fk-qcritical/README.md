@@ -295,6 +295,8 @@ theorem whose name resembles a result in the paper.
 
 - [Actual signed two-by-two rotation](docs/SIGNED-RECTANGLE-TWO-BY-TWO.md): explicit 24-dart RotationSphere with five-face quotient, Euler computation, exact signed source/target formulas and instantiated whole-grid coverage. One nonvacuous example; larger/split/cofinal constructions remain open.
 
+- [Left-spoke strict deactivation window](docs/CACTUS-LEFT-SPOKE.md): genuine separated left-spoke triangle devices, exact effective penalty, root/global shifts and homogeneous-positive/deactivated-zero interval on the explicit cactus. Independent-bond scope only; no source package or general AG/FK phase.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

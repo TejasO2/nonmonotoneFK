@@ -310,6 +310,8 @@ import FK.CactusPaths
 import FK.CactusShift
 import FK.CactusGeometry
 import FK.CactusDeactivationShift
+import FK.CactusLeftSpokeDevice
+import FK.CactusLeftSpoke
 import FK.CactusSourceDevices
 import FK.CactusSourceWindow
 import FK.GraphConnectionTransport

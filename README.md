@@ -581,8 +581,15 @@ now constructs a genuine 24-dart `RotationSphere`, proves its five face cycles
 and signed incidence, and instantiates whole-grid coverage at every translation.
 It is a nonvacuous finite example, not the all-rectangle or global assembly.
 
-Current release check: **9,632 build jobs**, **5,009 audited declarations**, and
-**502 documented FK modules**.
+A new [left-spoke AG comparison](results/fk-qcritical/docs/CACTUS-LEFT-SPOKE.md)
+proves real fixed-root/global `DeactivationShift` and an interval above `pc0`
+where homogeneous percolation is positive but the left-spoke-deactivated cactus
+product has zero percolation. The comparison uses an exact penalty window and
+one-sided product domination, not a mean rate or cactus pivot surgery; it is
+not a general FK/DLR phase theorem.
+
+Current release check: **9,634 build jobs**, **5,027 audited declarations**, and
+**504 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

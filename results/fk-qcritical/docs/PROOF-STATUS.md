@@ -1482,3 +1482,17 @@ Bernoulli bond percolation on $\mathbb Z^2$, all inputs are discharged,
 establishing classical Burton–Keane at-most-one and full count constancy in
 `{0,1}`. Phase selection, endpoints and `q≠1` FK instantiations remain outside.
 See [the classical Burton–Keane guide](CLASSICAL-BURTON-KEANE.md).
+
+## New strict left-spoke deactivation interval on the cactus
+
+`FK.CactusLeftSpokeDevice` constructs genuine separated three-edge triangle
+devices on the left-spoke family, distinct from direct/right spokes.
+`FK.CactusLeftSpoke` proves the exact effective penalty
+$\operatorname{tri}(p)-\varepsilon p(1-p)$ and derives a positive zero window
+above `pc0` from the exact branching recursion, not from a general upper-rate
+shortcut. Its one-sided product comparison yields actual fixed-root/global
+`DeactivationShift`, and the final theorem gives an interval where homogeneous
+percolation is positive while the left-spoke deactivated product has zero
+percolation. This is a genuine new strict independent-bond AG interval on the
+named cactus, not an FK/DLR phase, source package, BBR identity or general
+quasi-transitive theorem. See [the left-spoke guide](CACTUS-LEFT-SPOKE.md).
