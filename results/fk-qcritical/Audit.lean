@@ -6638,3 +6638,13 @@ import FK.ExteriorMarkov
 #print axioms Ultra.oneShot_pos_iff
 #print axioms Ultra.oneShot_base_criterion
 #print axioms Ultra.oneShot_strict_comparison_at_third_half
+#print axioms Ultra.perc_iff_hasInfiniteCluster
+#print axioms Ultra.dependsOn_altPerc_compl
+#print axioms Ultra.altPerc_measure_zero_or_one
+#print axioms Ultra.pr_altPerc_zero_or_one
+#print axioms Ultra.altPercolation_eq_one_of_one_lt_six_mul
+#print axioms Ultra.altPercolation_probability_criterion
+#print axioms Ultra.altPercolation_eq_one_iff
+#print axioms Ultra.oneShot_eq_one_iff
+#print axioms Ultra.altCluster_pos_of_one_lt_six_mul
+#print axioms Ultra.altCluster_pos_iff

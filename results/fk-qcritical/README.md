@@ -436,6 +436,8 @@ theorem whose name resembles a result in the paper.
 
 - [Sharp alternating-tree one-shot enhancement](docs/ALTERNATING-ONE-SHOT.md): a new retained-class independent model has exact AltPerc criterion 6ps>1 with critical nonpercolation, from actual failure recursions and explicit sub-fixed point. Mandatory unenhanced class zero and per-edge OR activation have a true joint product/marginal; at p=1/3, δ=1/2 turns zero to positive. No FK/hAG or substitution into original tree theorem.
 
+- [Alternating-tree zero–one and fixed-vertex phase](docs/ALTERNATING-ZERO-ONE.md): ambient finite-change tail invariance and cylinder independence upgrade supercritical AltPerc mass to one. Both class sub-fixed positive bounds also prove each fixed vertex has positive infinite-cluster probability exactly above 6ps=1, without transitivity, simultaneous-survival, uniqueness or FK claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

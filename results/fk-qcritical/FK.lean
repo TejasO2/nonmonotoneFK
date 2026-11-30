@@ -592,3 +592,4 @@ import FK.AnchoredBlockDensity
 import FK.OpenRegion
 import FK.PcSquareFour
 import FK.AlternatingOneShot
+import FK.AlternatingZeroOne

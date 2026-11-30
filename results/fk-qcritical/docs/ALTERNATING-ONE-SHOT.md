@@ -58,3 +58,12 @@ two-rate tree criterion, prove square-grid thresholds or Theorem
 1.4/1.10/1.11/5.1, or compute $p_c=1/2$. Global connectedness of the retained
 forest and derivative/interchange results are not asserted.
 See the separate [two-rate tree criterion](AG-TWO-RATE-CORNER.md).
+
+## Probability-one supercriticality and every fixed vertex
+
+The follow-up [AlternatingZeroOne](ALTERNATING-ZERO-ONE.md) shows that finite
+ambient changes cannot alter `AltPerc`, so Kolmogorov upgrades positive
+supercritical probability to probability one. It also proves each fixed vertex
+has positive infinite-cluster probability exactly when $6ps>1$, by passing the
+same two class sub-fixed lower bounds to their infinite limits, with no
+transitivity or simultaneous all-vertex assertion.

@@ -1014,8 +1014,10 @@ The new [PcSquareFour](results/fk-qcritical/docs/PC-SQUARE-FOUR.md) package grou
 
 The final package in this batch, [AlternatingOneShot](results/fk-qcritical/docs/ALTERNATING-ONE-SHOT.md), constructs a new class-alternating independent-product tree and proves $\Pr(\operatorname{AltPerc})>0$ exactly when $6ps>1$, including critical nonpercolation. Mandatory class-zero bonds stay unenhanced while class-one bonds receive an independent per-edge activation, whose true joint-product marginal is identified. At $p=1/3$, zero activation gives $6p^2=2/3$ and no percolation, while $\delta=1/2$ gives effective class-one rate $2/3$, discriminant $4/3$, and positive percolation. This is a new independent-product reference, not FK/hAG or the original two-rate substitution.
 
-Current release check: **9,729 build jobs**, **6,453 audited declarations**, and
-**597 documented FK modules**.
+The new [AlternatingZeroOne](results/fk-qcritical/docs/ALTERNATING-ZERO-ONE.md) package shows `AltPerc` is invariant under every finite ambient edge change and applies the actual inhomogeneous cylinder-independence zero–one law. Supercritical alternating percolation is therefore probability one, not merely positive. Both class sub-fixed points also give positive fixed-vertex infinite-cluster probability exactly above $6ps=1$, without needing transitivity or claiming simultaneous survival of all vertices.
+
+Current release check: **9,730 build jobs**, **6,463 audited declarations**, and
+**598 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

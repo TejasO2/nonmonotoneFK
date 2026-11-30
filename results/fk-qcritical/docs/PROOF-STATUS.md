@@ -3288,3 +3288,19 @@ effective class one 2/3 and the mean 4/3, giving positive percolation. This is a
 new strict reference comparison without parallel banks, not original two-rate
 substitution, FK/DLR, general hAG or a paper-level theorem. See
 [the alternating one-shot guide](ALTERNATING-ONE-SHOT.md).
+
+
+## Kolmogorov zero–one and fixed-vertex phases for the alternating tree
+
+`FK.AlternatingZeroOne` proves that a finite ambient coordinate change leaves
+AltPerc unchanged even after the deterministic KeepEdge mask. The reduced-word
+Perc/HasInfiniteCluster bridge agrees exactly, so inhomogeneous finite-cylinder
+independence gives a zero–one law. Positive supercritical mass is upgraded to
+one: 6ps≤1 yields zero and 6ps>1 yields probability one, including the OR form.
+
+The same explicit two class sub-fixed points give positive infinite-cluster
+probability at each class representative, and class/root identification makes
+that true at every fixed vertex with exactly the same threshold. No automorphism
+or retained-forest transitivity is used. There is no fixed-point probability
+formula, simultaneous all-vertex percolation, cluster uniqueness, FK or paper-
+level conclusion. See [the zero–one guide](ALTERNATING-ZERO-ONE.md).

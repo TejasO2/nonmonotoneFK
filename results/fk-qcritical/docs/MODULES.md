@@ -767,6 +767,8 @@ order. Read the actual imports when editing.
 
 | `AlternatingOneShot` | New retained-class alternation on Ultra.G: class 0 has two class-1 children, class 1 three class-0. Actual independent supports give survival x=1-(1-sy)^2, y=1-(1-px)^3, and exact global AltPerc positive iff 6ps>1 including critical zero. Mandatory class-0/unenhanced and class-1 per-edge OR joint product has exact marginal; p=1/3, δ=1/2 enhances zero to positive. Independent model only, no FK/hAG. |
 
+| `AlternatingZeroOne` | Deterministic alternating mask plus infinite-cluster finite-change invariance and cylinder independence gives Kolmogorov zero–one law for actual AltPerc. Previous positive supercritical mass upgrades to mass one: zero for 6ps≤1, one for 6ps>1, OR version included. Both class sub-fixed bounds give positive fixed-vertex cluster probability exactly above threshold, without transitivity. Not simultaneous vertices, uniqueness or FK. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
