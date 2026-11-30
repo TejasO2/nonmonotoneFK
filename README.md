@@ -978,8 +978,16 @@ and no source member can stochastically dominate it. A synchronized window
 retains genuine source existence and base-profile positivity; it does not
 construct an FK enhancement or identity.
 
-Current release check: **9,706 build jobs**, **6,128 audited declarations**, and
-**576 documented FK modules**.
+The [off-critical self-duality theorem](results/fk-qcritical/docs/OFF-CRITICAL-COEXISTENCE.md)
+characterizes exact-one primal/complementary-dual coexistence by the two root
+probabilities and gives its zero-one law. Above the common complementary
+threshold coexistence has full mass and below either it vanishes. At an
+off-centre interior point full coexistence is equivalent to $p_c<1/2$;
+excluding it everywhere off centre yields $1/2\le p_c$. The actual critical
+point remains unresolved.
+
+Current release check: **9,707 build jobs**, **6,140 audited declarations**, and
+**577 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

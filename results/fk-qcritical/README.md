@@ -403,6 +403,8 @@ theorem whose name resembles a result in the paper.
 
 - [Full-source BBR overlay and domination obstruction](docs/BBR-SOURCE-OBSTRUCTION.md): when p'<actual pc, all actual SourceFKMeasures have zero percolation mass, while positive BBR theta gives normalized cell-overlay positive global percolation uniformly in base profile. Overlay is outside full source family and cannot be dominated by any source member. Sync nonempty wrapper included, but no enhanced/source-threshold construction.
 
+- [Off-critical exact-one primal/dual coexistence](docs/OFF-CRITICAL-COEXISTENCE.md): full mass iff both root probabilities positive, zero iff either zero. For p≠1/2 full exact-one primal/dual coexistence iff actual pc<1/2; the explicit midrange (pc+1/2)/2 suffices and ruling out all off-centre cases gives 1/2≤pc. No critical nonpercolation, RSW or pc identity.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

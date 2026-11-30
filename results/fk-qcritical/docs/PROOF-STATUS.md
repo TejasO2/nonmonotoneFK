@@ -2889,3 +2889,26 @@ and all corresponding dominations. This makes normalized BBR distinctiveness a
 mechanism membership/comparison result, not a proof that no mechanism can
 produce enhanced FK percolation elsewhere. See
 [the BBR source obstruction guide](BBR-SOURCE-OBSTRUCTION.md).
+
+
+## Off-critical exact-one primal/complementary-dual coexistence
+
+`FK.OffCriticalCoexistence` identifies full mass of `CriticalCoexistence`
+with positive root probability at p on the primal and at sigma p on the
+actual face-dual. Positive on both complements leads by separate positive-
+root exact-one results and genuine dual product map to almost-sure joint
+exact-one. Vanishing on either side makes coexistence null. Therefore each
+interior mass is 0 or 1, characterized exactly by both root rates versus their
+zero conditions.
+
+For $p_c<\min(p,1-p)$, mass is one; if min<pc it is zero. These come from
+ordinary criticalProb baseline, not from assuming ordinary pc=1/2. At any
+non-centre interior p, full coexistence implies primal and dual roots positive,
+hence pc≤p and pc≤compl p, which gives strict pc<1/2 because min<1/2.
+
+The explicit x=(pc+1/2)/2 proves the converse, using separately checked
+pc<x<1/2 and pc<1-x. Hence off-centre coexistence↔pc<1/2. Conditional
+corollary: excluding all such positions proves 1/2≤pc. Boundary at p=half or
+min=pc is left to the root characterization and not advertised settled. No
+FK/source, RSW, Kesten or critical-not-percolating statement follows. See
+[the off-critical coexistence guide](OFF-CRITICAL-COEXISTENCE.md).

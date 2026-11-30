@@ -725,6 +725,8 @@ order. Read the actual imports when editing.
 
 | `BBRSourceObstruction` | Actual normalized BBR cell overlay probability law has positive global percolation mass whenever BBR theta bridgeAtOrigin>0, uniformly in base profile. For 0<q<1 at p'<pc, all SourceFKMeasures are zero global percolating via existing upper domination => overlay is outside full source family and NO source member stochastically dominates it. Sync wrapper nonempty source too. Comparison-level obstruction, not FK phase/pc/no go other parameters. |
 
+| `OffCriticalCoexistence` | Exact-one primal/complementary-dual coexistence has mass 1 iff both root probabilities positive, and zero iff either zero at every interior p. pc<min(p,1-p) gives mass 1, min<pc gives 0. Off-centre full-mass coexistence iff actual pc<1/2, averaging point (pc+1/2)/2; exclusion of every off-centre full case gives 1/2≤pc. Boundary p=half/min=pc left undecided precisely; no critical-threshold proof. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
