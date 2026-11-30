@@ -62,10 +62,15 @@ as its remaining premise.
 
 ## What remains open
 
-That canonical crossed free-DLR singleton is not supplied here for `q≠1`. The
+The canonical crossed free-DLR singleton is now supplied for prime-subcritical
+`q<1` parameters by [the subsequent construction](CROSSED-FREE-DLR-UNIQUENESS.md). The
 closed-boundary/fixed-exhaustion obstruction means nonpercolation alone cannot
 remove it. The smaller source-limit class is not equated with all arbitrary
 boundary weak limits, and there is no general `q≠1` strong-uniqueness, enhanced
 phase or completed Theorem 1.11 claim. Ordinary-lattice `SourceTheorem19` is
 not silently applied to non-induced changing-face boxes; all needed transport
 is explicit.
+
+The enhanced supercritical phase and the full `q<1` Theorem 1.11 outside that
+proved prime-subcritical window remain open; this module's `q=1` conclusions and
+that proof are not interchangeable.

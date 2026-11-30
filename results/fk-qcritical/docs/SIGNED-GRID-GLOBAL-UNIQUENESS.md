@@ -45,3 +45,7 @@ argument, not finite trapping or finite duality alone. The discrete FK phase,
 crossed free-DLR singleton, primal strong uniqueness/exact-one and overall
 Theorem 1.11 remain separate; the new theorem does not manufacture an infinite
 primal cluster or identify `criticalProb = 1/2`.
+
+The subsequent [crossed-DLR singleton](CROSSED-FREE-DLR-UNIQUENESS.md) supplies
+its prime-subcritical uniqueness/primal-limit window. Enhanced supercritical
+phase and full Theorem 1.11 outside that window remain separate.

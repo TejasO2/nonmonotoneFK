@@ -622,6 +622,8 @@ order. Read the actual imports when editing.
 | `SignedRectangleGeneral` | Direct all-rectangle CCW rotation with inverse/local orbits, full bounded/exterior face-path classification, face quotient and Euler `RotationSphere`, exact signed incidence and translated coverage. Complete family, not a 2x2-only instance. |
 | `SignedGridGlobalUniqueness` | Instantiates SignedSplitAssembly with the direct all-rectangle signed family to prove genuine `GlobalAtMostOne gridGraph ω` from actual dual nonpercolation, with no remaining rectangleFamily premise. Not full FK/strong-uniqueness/exact-one Theorem 1.11. |
 
+| `CrossedFreeDLRUniqueness` | Orientation-insensitive finite DLR/restriction and eventual weak nested boxes convert extremal crossed laws to ordinary source limits, while prime-compactness supplies a class member; full canonical crossed free-DLR singleton for prime-subcritical/4p<1 parameters and discharged arbitrary-exterior primal identification. Not enhanced phase. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

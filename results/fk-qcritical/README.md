@@ -315,6 +315,8 @@ theorem whose name resembles a result in the paper.
 
 - [All-rectangle rotations and GlobalAtMostOne](docs/SIGNED-GRID-GLOBAL-UNIQUENESS.md): direct every-m,n CCW face/orbit quotient and signed RotationSphere give the complete geometric family, and its metric assembly proves primal GlobalAtMostOne from actual dual nonpercolation. FK phase/strong uniqueness/exact-one remain open.
 
+- [Canonical crossed free-DLR uniqueness](docs/CROSSED-FREE-DLR-UNIQUENESS.md): weak orientation-aligned nesting and Choquet plus prime-compactness give full nonempty singleton of the changing-face class for prime-subcritical parameters, and arbitrary-exterior primal identification. Not general enhanced phase.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

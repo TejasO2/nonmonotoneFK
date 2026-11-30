@@ -1631,3 +1631,19 @@ configurationwise uniqueness component. It does not complete discrete FK limit
 uniqueness, primal exact-one, crossed free-DLR singleton, or Theorem 1.11, whose
 phase arguments remain separate. See
 [the all-rectangle/global uniqueness guide](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
+
+## Canonical crossed free-DLR singleton and arbitrary-exterior limits
+
+`FK.CrossedFreeDLRUniqueness` proves full nonemptiness and uniqueness of
+`DLRMeasures stageDualCrossFamily.exh stageDualCrossData.free` in the prime-
+subcritical window. Weak orientation-aligned nested embeddings restrict crossed
+free-DLR laws to every ordinary vertex exhaustion, identify extremal laws with
+ordinary source limits and use Choquet for the whole class. Independently,
+prime-dominated compactness supplies a member and restores all omitted stages.
+The resulting `stageDualCrossLaw_spec` eliminates the former canonical DLR-
+singleton premise and identifies arbitrary-exterior free-primal limits. The
+first-moment interval `4p'<1` is proved using a strictly larger nonpercolating
+parameter, so equality at the unknown critical point is not silently assumed.
+This completes a genuine discrete uniqueness window, not the general enhanced
+supercritical phase or overall Theorem 1.11. See
+[the crossed-DLR uniqueness guide](CROSSED-FREE-DLR-UNIQUENESS.md).
