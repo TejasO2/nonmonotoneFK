@@ -773,8 +773,14 @@ boxes, with a robust coexistence witness at rayConfig. Arbitrary finite patches
 also get positive cylinders with a coexistence point. Robust arms, positive
 coexistence mass and criticality remain unproved.
 
-Current release check: **9,669 build jobs**, **5,561 audited declarations**, and
-**539 documented FK modules**.
+The [finite max-rate refresh obstruction](results/fk-qcritical/docs/MAX-RATE-REFRESH-OBSTRUCTION.md)
+computes the free parallel-edge partition 7/16 and open marginal 4/7 at
+q=p=1/2, but 2/3 after an unconditional p' refresh, a discrepancy 2/21. The
+auxiliary-open/closed rates 1/2 versus 2/3 identify the required state-dependent
+FK heat bath; valid state-dependent invariance is not contradicted.
+
+Current release check: **9,670 build jobs**, **5,570 audited declarations**, and
+**540 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

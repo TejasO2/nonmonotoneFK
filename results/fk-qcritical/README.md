@@ -350,6 +350,8 @@ theorem whose name resembles a result in the paper.
 
 - [Finite mixed-contact critical cylinder](docs/FINITE-CONTACT-CERTIFICATE.md): a genuine six-bond Bernoulli(1/2) cylinder of mass 1/64 whose every member realizes bounded primal and honest-dual alternating contact in separate boxes, with a robust coexistence witness at rayConfig. Arbitrary finite Boolean patches also get positive cylinders with a coexistence point, not global robust arms or critical threshold.
 
+- [Constant-max-rate refresh obstruction](docs/MAX-RATE-REFRESH-OBSTRUCTION.md): actual free parallel-edge FK partition 7/16 and open mass 4/7 versus unconditional prime-refresh mass 2/3, exact difference 2/21 and off-edge conditional dichotomy 1/2 versus 2/3. Finite counterexample to constant-max resampling, not to FK Glauber invariance.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

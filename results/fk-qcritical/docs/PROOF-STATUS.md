@@ -2092,6 +2092,30 @@ zero/one threshold conclusion or FK phase. It complements the precise robust-
 straight-ray nullity: bounded contact can be positive even though full literal
 robust arms are Bernoulli-null. See
 [the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).
+
+## Constant maximum-rate refresh is not FK-invariant
+
+`FK.MaxRateRefreshObstruction` computes the literal two-vertex/two-parallel-edge
+free FK model at $q=p=1/2$. All-closed has weight $1/16$; each of the three
+other configurations has weight $1/8$. Thus $Z=7/16$, and the distinguished
+first edge has normalized open mass exactly $4/7$.
+
+An unconditional refresh using public `Glauber.edgeUpdate` at
+$p'=p/(p+q(1-p))=2/3$ produces marginal $2/3$, not $4/7$, with
+$2/3-4/7=2/21$. Therefore it does not leave the exact normalized finite FK law
+invariant. Independently the code proves the real conditional update rate is
+$1/2$ when the auxiliary other parallel edge is open and $2/3$ when it is closed,
+by explicitly solving the off-edge endpoint connection. Constant maximum-rate
+replacement precisely deletes that state dependence.
+
+This is a finite quantitative obstruction to a naive stationary enhanced-FK
+construction: a BBR/generic max-rate outer rewrite need not respect the FK
+stationary distribution. It does not contradict the proved
+`Glauber.FKBridge.fk_modifiedJump_invariant` using exact off-edge conditionals,
+give any source/singleton or phase, assert that an overlay is FK, or set a
+critical value. See
+[the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).
+[the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).
 [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
 (EXPLICIT-PEIERLS.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

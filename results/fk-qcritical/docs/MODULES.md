@@ -654,6 +654,8 @@ order. Read the actual imports when editing.
 
 | `FiniteContactCertificate` | Arbitrary finite Boolean pattern has exact Bernoulli(1/2) mass (1/2)^card, with patched-ray CriticalCoexistence witnesses in its cylinder. Exact common six-bond contact cylinder of mass 1/64 forcing primal row-zero alternating contact and separate shifted dual north-contact. Bounded event only, not robust arms or positive coexistence mass/RSW. |
 
+| `MaxRateRefreshObstruction` | Exact free two-parallel-edge model at q=p=1/2: Z=7/16 and stationary marginal 4/7; one unconditional p'=2/3 update gives 2/3, discrepancy 2/21, so not FK-invariant. Auxiliary-open/closed conditional rates 1/2 versus 2/3 prove state dependence. Finite obstruction only; no contradiction to state-dependent FK Glauber invariance. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

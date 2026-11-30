@@ -5746,3 +5746,12 @@ import FK.ExteriorMarkov
 #print axioms FK.CriticalSelfDuality.FiniteContactCertificate.measure_mixedContactEvent_half
 #print axioms FK.CriticalSelfDuality.FiniteContactCertificate.shiftedDualAlternatingContact_of_mixedContactEvent
 #print axioms FK.CriticalSelfDuality.FiniteContactCertificate.positive_mixed_boundedContacts_with_criticalCoexistence_witness
+#print axioms FK.MaxRateRefreshObstruction.partitionFunction_half
+#print axioms FK.MaxRateRefreshObstruction.parallelLaw_open_false
+#print axioms FK.MaxRateRefreshObstruction.endpointsConnectedWithout_other_open
+#print axioms FK.MaxRateRefreshObstruction.openRate_other_open
+#print axioms FK.MaxRateRefreshObstruction.not_endpointsConnectedWithout_other_closed
+#print axioms FK.MaxRateRefreshObstruction.openRate_other_closed
+#print axioms FK.MaxRateRefreshObstruction.refreshed_open_false
+#print axioms FK.MaxRateRefreshObstruction.refresh_discrepancy
+#print axioms FK.MaxRateRefreshObstruction.primeRefresh_not_invariant
