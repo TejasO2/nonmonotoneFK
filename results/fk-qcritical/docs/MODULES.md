@@ -826,6 +826,8 @@ order. Read the actual imports when editing.
 
 | `HighSourceFrontierCollision` | Arbitrary actual high-source μ in ordinary-pc<p and 4(1-p)<1 windows has finite JointInfinite lower product-arm bound and positive normalizer; exact-one makes JointInfinite⊂PairwiseConnected, raw and conditional collision masses exact (normalized prob 1, including empty set). On every induced region, compatible partitions equal sourceComponents a.e. and normalized conditional probabilities are canonical via real DLR+FK full support. No exterior marginal/tail agreement, high singleton or main theorem. |
 
+| `PcSquareNineSecondMoment` | Actual Measure.count origin cluster, extended N² moment and exact Tonelli sum over ordered connection pairs, including infinite clusters. Joint≤sqrt(marginal product) uses no independence/FKG. Nine-block yields K sigma^(lvl x)sigma^(lvl y), summable pair probabilities and exact K((1+sigma)/(1-sigma))^4 raw-moment bound for every source-FK at 11025 upperRate^9 incl q=1/2,p=711/3289. Second raw moment finite/ne_top/real/ofReal; no higher moment/pc/uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

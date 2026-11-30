@@ -1061,8 +1061,10 @@ Two new accepted packages strengthen different quantitative aspects without clos
 
 [HighSourceFrontierCollision](results/fk-qcritical/docs/HIGH-SOURCE-FRONTIER-COLLISION.md) proves actual normalized finite-frontier collisions for every high source law: joint-infinite events have positive lower-Bernoulli bounds, and exact-one makes their conditional pairwise-connection probability one. Its exterior-fibre results identify compatible source partitions and normalized conditional FK probability laws with canonical exterior components almost everywhere, using genuine DLR disintegration and finite FK full support. These are not arbitrary sources' marginal/tail identities: common conditional probabilities can still integrate to different masses under different exterior marginals. High-source singleton, strong Theorem 1.10/1.11 and Theorem 5.1 remain open.
 
-Current release check: **9,761 build jobs**, **6,861 audited declarations**, and
-**629 documented FK modules**.
+This batch concludes with [PcSquareNineSecondMoment](results/fk-qcritical/docs/PC-SQUARE-NINE-SECOND-MOMENT.md), which proves a genuine finite second raw open-cluster moment—not merely a two-point susceptibility restatement. Its actual counting-measure cluster cardinality is integrated in ENNReal, and Tonelli gives the exact ordered-pair connection sum without truncating infinite clusters. The square-root marginal-product inequality uses no independence or FKG. Every actual source law under $11025\,\mathrm{upperRateNN}^9<1$ inherits finite $N^2$ expectation and an explicit closed-form bound. No higher moment, enhanced-phase or uniqueness claim is made.
+
+Current release check: **9,762 build jobs**, **6,885 audited declarations**, and
+**630 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

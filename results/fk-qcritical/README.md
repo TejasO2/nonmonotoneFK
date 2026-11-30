@@ -495,6 +495,8 @@ theorem whose name resembles a result in the paper.
 
 - [High-source frontier collisions and exterior conditionals](docs/HIGH-SOURCE-FRONTIER-COLLISION.md): for every actual high source law, joint-infinite finite frontiers have positive lower-product normalizers and conditional pairwise collision probability one. On every induced region, exact-one plus actual DLR disintegration makes compatible boundary partitions and normalized FK conditionals agree with canonical source components almost everywhere. No different-law/tail equality or high singleton follows: exterior marginals still differ in general.
 
+- [Finite second raw open-cluster moment](docs/PC-SQUARE-NINE-SECOND-MOMENT.md): actual Measure.count cluster cardinality squared has ENNReal expectation exactly equal by Tonelli to ordered-pair connection masses, even for infinite clusters. No independence/FKG is needed for joint≤sqrt(marginal product); nine-block then gives summability and explicit K((1+sqrt rho)/(1-sqrt rho))^4 bounds. Every actual source law in the nine-block window, including q=1/2,p=711/3289, inherits finite second moment. Not higher moments or a new critical/DLR result.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

@@ -3752,3 +3752,21 @@ normalized conditional `ProbabilityMeasure`. This gives finite-region
 conditional agreement but not equality of the potentially different exterior
 marginals or tails. It is therefore not high-source singleton, strong 1.10/1.11 or
 Theorem 5.1. See [the frontier guide](HIGH-SOURCE-FRONTIER-COLLISION.md).
+
+
+## Genuine second raw open-cluster moment in the nine-block window
+
+`FK.PcSquareNineSecondMoment` proves that the extended N² expectation of the
+actual open origin cluster, defined by counting measure, equals the sum over all
+ordered pairs of origin-connection probabilities. Counting measure, ENNReal
+indicators and Tonelli deal with infinite clusters directly; no toReal-infinity
+collapse enters the exact identity. Real pair summability therefore implies the
+raw extended moment is not top.
+
+For intersection probability, only monotonicity and min≤sqrt(ab) are used. The
+nine-block prefactor square root and ordered-lattice product have exact sum
+K((1+sqrt rho)/(1-sqrt rho))^4. Hence the actual raw second moment has summability,
+real and ofReal bounds, including the q=1/2,p=711/3289 arbitrary-source instance.
+No independence, negative association or FKG premise is added. This is not a high
+moment, enhanced-phase, critical identity, source uniqueness or main theorem. See
+[the second-moment guide](PC-SQUARE-NINE-SECOND-MOMENT.md).

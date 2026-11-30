@@ -625,3 +625,4 @@ import FK.RepeatedOpenGlobalMixture
 import FK.NormalizedFrontierResidual
 import FK.CoarseStoppedFibre
 import FK.HighSourceFrontierCollision
+import FK.PcSquareNineSecondMoment
