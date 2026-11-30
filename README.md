@@ -427,8 +427,24 @@ particular Følner marker cannot be instantiated on Z² at all; exterior-separat
 geometry or a different analytic support is required. This is not a
 Burton–Keane counterexample.
 
-Current release check: **9,581 build jobs**, **4,014 audited declarations**, and
-**451 documented FK modules**.
+Two subsequent checked scoped components extend the coordinate theorem to
+[ergodicity of every nonzero square-grid translation](results/fk-qcritical/docs/ARBITRARY-GRID-TRANSLATION.md)
+and repair the old unit-square exterior-cell obstruction with a
+[globally embedded five-cell, exterior-wired dual](results/fk-qcritical/docs/GRID-SQUARE-CELL-REPAIR.md).
+The former gives invariant zero/one laws and exactly-two exclusion, not a
+third-cluster/count-constancy result. The latter proves exact finite FK weight
+and normalized PMF equalities, but cannot discard its exterior wiring and does
+not create cofinal geometry or a dual phase/strong-uniqueness theorem.
+
+Three more freshly built scoped packages add a
+[finite domino planar assembly](results/fk-qcritical/docs/DOMINO-ASSEMBLY.md),
+a [bridged square comb for axis-supported counting](results/fk-qcritical/docs/COMB-ENCOUNTER.md),
+and a [periodized-mixture componentwise bound and mean-rate counterexample](results/fk-qcritical/docs/PERIODIZED-MEAN-OBSTRUCTION.md).
+They retain their finite/axis/endpoint scopes; none closes the stopped-conditional,
+general FK enhancement, global planar or three-cluster theorem.
+
+Current release check: **9,586 build jobs**, **4,070 audited declarations**, and
+**456 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

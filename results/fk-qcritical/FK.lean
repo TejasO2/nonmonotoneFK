@@ -444,3 +444,8 @@ import FK.GridCellularRectangleObstruction
 import FK.ExteriorSeparatedTrifurcation
 import FK.BernoulliShift
 import FK.SquarePatchedEncounterObstruction
+import FK.ArbitraryGridTranslation
+import FK.GridSquareCellRepair
+import FK.DominoAssembly
+import FK.CombEncounter
+import FK.PeriodizedMeanObstruction

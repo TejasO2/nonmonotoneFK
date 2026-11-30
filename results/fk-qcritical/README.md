@@ -226,7 +226,13 @@ theorem whose name resembles a result in the paper.
 - [Geometric active comparisons](docs/GEOMETRIC-ACTIVE-COMPARISONS.md): canonical finite-box containment, eventual activation, both DLR sandwich directions and actual quasi-transitive packings.
 - [Generalized theta duality](docs/GENERALIZED-THETA.md): exact bundled-cycle certificates for $K(2,|\iota|)$.
 - [Arbitrary-length theta families](docs/ARBITRARY-LENGTH-THETA.md): exact positive branch lengths and subdivision-chain graphic duality.
+- [Every nonzero square-grid translation](docs/ARBITRARY-GRID-TRANSLATION.md): genuine ordinary-Bernoulli translation ergodicity from an additive endpoint-coordinate wandering bound, exact invariant-event zero/one laws and exactly-two exclusion. No all-count constancy, third-cluster or FK-phase conclusion.
+- [Exterior-wired five-cell square](docs/GRID-SQUARE-CELL-REPAIR.md): an actual globally embedded cell pair with four distinct wired exterior cells; exact dual FK component, weight, partition and normalized PMF calculations. The free certificate is impossible at Euler obstruction $5+4=1+1+4$; arbitrary rectangles, cofinality and Theorem 1.11 remain open.
 - [Third-party sources](THIRD_PARTY.md): vendored code and exact commits.
+
+- [Finite domino assembly](docs/DOMINO-ASSEMBLY.md): exact continuous embedding, three actual complement regions and shared-arc spherical face separation on two unit squares; not a global atlas.
+- [Explicit square combs](docs/COMB-ENCOUNTER.md): genuine bridges, simultaneous axis-centre arms and boundary-leaf bookkeeping including the exact marked-count/Følner instantiation; only axis-supported events, not general Burton–Keane.
+- [Periodized Bernoulli mean obstruction](docs/PERIODIZED-MEAN-OBSTRUCTION.md): componentwise common-upper/nonpercolation bound alongside a translation-invariant small-mean percolating row mixture using endpoint profiles; not an FK phase conclusion.
 
 ## Verify the code
 

@@ -69,3 +69,8 @@ ended. I freshly rebuilt its entire source with Lean 4.35/default heartbeats
 and audited the six principal declarations above. Every report contains only
 `propext`, `Classical.choice`, and `Quot.sound`; the file has no placeholder,
 custom axiom or proof/timing override.
+
+`FK.ArbitraryGridTranslation` now extends the east-shift argument to every
+nonzero square-grid translation. See [the arbitrary translation guide](ARBITRARY-GRID-TRANSLATION.md).
+The stronger extension still does not supply third-cluster exclusion or repair
+the raw patched-encounter Følner obstruction.

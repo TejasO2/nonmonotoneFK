@@ -858,3 +858,76 @@ for the exactly-two event using the existing deterministic patch merge and
 Bernoulli insertion tolerance. This does not solve the separate three-cluster,
 full count constancy or FK-exterior-Følner obligations. See
 [the Bernoulli shift guide](BERNOULLI-SHIFT.md).
+
+## Every nonzero square-grid translation is ergodic
+
+`FK.ArbitraryGridTranslation` replaces the minimum-first-coordinate argument
+with an arbitrary additive endpoint functional. For any lattice vector on
+which the functional is nonzero, a sufficiently long inverse translation
+separates every finite bond set from itself. Choosing a nonzero coordinate
+proves `ergodic_translation_percolation` for every nonzero $\mathbb Z^2$
+translation and every ordinary Bernoulli rate. Every strictly invariant
+measurable event for one prescribed shift consequently has probability zero
+or one. `measure_exactlyTwoInfiniteClusters_eq_zero_percolation_of_translation`
+uses the already-proved finite-patch merge and interior Bernoulli insertion
+tolerance, not a new multi-cluster theorem. It does not prove general count
+constancy, repair the raw patched-encounter Følner obstruction, or establish
+an FK critical/AG conclusion. See
+[the translation guide](ARBITRARY-GRID-TRANSLATION.md).
+
+## A globally embedded, exterior-wired five-cell unit-square dual
+
+The spherical unit square's exterior-cell mismatch is now repaired at finite
+scope. `FK.GridSquareCellRepair` constructs four distinct exterior cells and
+a genuine `LabelledDualPairEmbedding cellPair gridGraph gridDual
+gridCrossEquiv`. Its exterior boundary setoid wires precisely those cells,
+leaving the interior singleton. Regardless of the dual configuration, its
+component count is the same two-case count as the free spherical dual. It
+therefore gives **exact normalized FK weight, partition-function and PMF
+equalities** at arbitrary $q>0$, $p\le1$, and also transports component counts
+for complemented genuine global square restrictions. This is not a free
+certificate: `no_free_graphicDualCertificate` gives the Euler obstruction
+$5+4=1+1+4$ to discarding the exterior boundary. The theorem is a bounded
+square repair, not arbitrary rectangles, cofinality, dual nonpercolation,
+enhanced phase transport or Theorem 1.11. See
+[the cell repair guide](GRID-SQUARE-CELL-REPAIR.md).
+
+## A genuine finite two-square planar assembly
+
+`FK.DominoAssembly` constructs a seven-arc continuous embedding of the
+six-vertex domino graph and rules out crossing by actual segment-coordinate
+calculations. Its full plane complement has the two bounded open squares and
+one unbounded exterior component, all proved path connected. An explicit
+fourteen-dart spherical rotation has three real face-traversal orbits, the
+identity $3+6=7+2$, and its common arc separates both combinatorial and
+geometric faces. This gives exact finite face incidence, not a general cellular
+gluing algorithm, continuous global atlas or cofinal dual construction. See
+[the domino guide](DOMINO-ASSEMBLY.md).
+
+## An explicit comb nonisolated encounter forest
+
+`FK.CombEncounter` meets the remaining forest-interface bookkeeping only on a
+concrete model: its vertical columns and horizontal-axis path are all bridges
+via unique-edge cuts, all its axis centres have degree at least three, and every
+leaf belongs to the actual square perimeter. Any configuration-indexed family
+of events supported on the horizontal axis therefore has marked count at most
+the real square perimeter and at most $8n+4$ in every window. The existing
+`HomogeneousEvents` structure gives a zero root mass corollary for such an
+axis-supported family. It does not instantiate the intended positive-density
+FK/Bernoulli three-cluster event, build a forest on arbitrary configurations,
+repair the raw all-open marker, address cyclic multi-centre geometry or prove
+Burton–Keane. See [the comb guide](COMB-ENCOUNTER.md).
+
+## Periodized nonpercolation needs componentwise control
+
+The additional `FK.PeriodizedMean` contrast is exact. A common Bernoulli
+majorant at rate below $p_c$ does force any finite uniform mixture of
+inhomogeneous product laws to be nonpercolating. But a periodic small-mean
+average by itself does not: an explicit finite uniform mixture chooses a
+modulo-$k$ row, opens only its horizontal edges, and each component percolates
+almost surely. The uniform mixture is invariant under every real $\mathbb Z^2$
+translation, has mass one percolation and horizontal edge mass $1/\!k$, with
+some $k$ making this less than $p_c>0$. This is a correct endpoint-profile
+no-go for the mean-rate shortcut, not an interior FK deactivation result or a
+counterexample to BBR essential enhancement. See
+[the periodized-mean guide](PERIODIZED-MEAN-OBSTRUCTION.md).

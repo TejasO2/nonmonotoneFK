@@ -40,3 +40,10 @@ sealing interface. None of those is constructed in this module, and the
 counterexample does not assert that a particular new interface necessarily
 works. All three principal declarations are axiom-clean under the standard
 Lean 4.35 default heartbeats.
+
+The specific bounded-square repair is now in `FK.GridSquareCellRepair`: four
+distinct global exterior cells embed in `gridDual`, followed by exterior
+wiring. This exactly preserves the spherical dual FK weights and normalized
+PMF. It does not produce a free `GraphicDualCertificate`, an arbitrary
+rectangle or global planar theorem. See
+[the five-cell repair guide](GRID-SQUARE-CELL-REPAIR.md).
