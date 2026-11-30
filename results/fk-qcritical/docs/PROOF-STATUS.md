@@ -2067,5 +2067,31 @@ Burton–Keane and of critical-coexistence input from m5's specialized nullity.
 It does not refute weaker bounded/probabilistic arms or prove Harris/pc/RSW.
 The deterministic split-ray witnesses and finite-patch coexistence stability
 are unaffected. See [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
+
+## Positive finite mixed-contact cylinder
+
+`FK.FiniteContactCertificate` supplies an explicit finite Bernoulli-$1/2$
+cylinder of mass exactly $1/64$ containing real alternating-contact geometry.
+Three open positive-ray bonds yield a nonempty `PrimalAlternatingContact` in the
+row-zero public grid box. Three separate horizontal bonds at $x=-1$ are closed,
+yielding three open north steps in the actual complementary dual, packaged as
+`ShiftedDualAlternatingContact (-2,-1) ω 1 2` in a separate positive-height
+box. These different frames are not relabelled as one collision event.
+
+The common event has exactly six distinct prescribed coordinates; arbitrary
+Boolean patterns at half have product mass $(1/2)^{|F|}$. Its positivity and the
+real path-support bounds are proved, not estimated via actual graph data. `rayConfig` belongs to it and is an actual CriticalCoexistence witness at
+a point, not a conclusion that every member of the cylinder coexists or that
+there is positive coexistence probability. Arbitrary finite patches also have
+positive patched-ray cylinders with such existential witnesses, carrying no
+positive-model stationarity requirement.
+
+This is a useful finite contact computation, not a robust all-box arm, a
+positive-mass root cluster event, a critical nonpercolation result, RSW, root
+zero/one threshold conclusion or FK phase. It complements the precise robust-
+straight-ray nullity: bounded contact can be positive even though full literal
+robust arms are Bernoulli-null. See
+[the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).
+[the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
 (EXPLICIT-PEIERLS.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

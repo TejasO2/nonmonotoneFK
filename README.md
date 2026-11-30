@@ -766,8 +766,15 @@ proves literal RobustLeftArm is exactly the full straight west ray via height-
 zero cuts, giving fixed/contact/four-arm Bernoulli-null events at every p<1.
 Alternative bounded or probabilistic arms remain necessary.
 
-Current release check: **9,668 build jobs**, **5,551 audited declarations**, and
-**538 documented FK modules**.
+The [finite mixed-contact certificate](results/fk-qcritical/docs/FINITE-CONTACT-CERTIFICATE.md)
+constructs a genuine six-bond Bernoulli(1/2) cylinder of mass 1/64 whose every
+member has bounded primal and complementary-dual contact packages in separate
+boxes, with a robust coexistence witness at rayConfig. Arbitrary finite patches
+also get positive cylinders with a coexistence point. Robust arms, positive
+coexistence mass and criticality remain unproved.
+
+Current release check: **9,669 build jobs**, **5,561 audited declarations**, and
+**539 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

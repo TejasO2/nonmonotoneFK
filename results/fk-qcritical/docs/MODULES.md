@@ -652,6 +652,8 @@ order. Read the actual imports when editing.
 | `HighParameterSourceDLR` | Selected high primal law is in every geometric SourceDLRMeasures and SourceFKMeasures class at 0<q<1 with pc<p and 4(1-p)<1, via closed-exterior free identity, eventual small-box weak-nested DLR, global finite-energy uniqueness and noncoherent closure. All arbitrary vertex exhaustions and conventions, with positive window existence. Not singleton/all-source strong uniqueness. |
 | `RobustArmNull` | Height-zero rectangles force RobustLeftArm iff the full straight west ray is open, even allowing backtracking walks. Fixed and countable-contact arm mass≤p^N→0 for p<1, so all-four robust events are null at every p<1, including 1/2. No threshold, coexistence or Harris theorem. |
 
+| `FiniteContactCertificate` | Arbitrary finite Boolean pattern has exact Bernoulli(1/2) mass (1/2)^card, with patched-ray CriticalCoexistence witnesses in its cylinder. Exact common six-bond contact cylinder of mass 1/64 forcing primal row-zero alternating contact and separate shifted dual north-contact. Bounded event only, not robust arms or positive coexistence mass/RSW. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

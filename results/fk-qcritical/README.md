@@ -348,6 +348,8 @@ theorem whose name resembles a result in the paper.
 - [Selected high primal law in all source-DLR conventions](docs/HIGH-PARAMETER-SOURCE-DLR.md): closed-exterior approximation and weak nesting/finite-energy closure place the selected law in every compatible all-region SourceDLRMeasures, hence SourceFKMeasures, with nonvacuous supercritical window. Membership only, not class singleton or arbitrary-source strong uniqueness.
 - [Literal robust-arm nullity](docs/ROBUST-ARM-NULL.md): height-zero rectangles force robustLeftArm to be the entire straight west ray, yielding p^N bounds and zero fixed/countable-contact/all-four robust-event mass for p<1. A precise degeneracy of the proposed route, not a critical threshold or FK theorem.
 
+- [Finite mixed-contact critical cylinder](docs/FINITE-CONTACT-CERTIFICATE.md): a genuine six-bond Bernoulli(1/2) cylinder of mass 1/64 whose every member realizes bounded primal and honest-dual alternating contact in separate boxes, with a robust coexistence witness at rayConfig. Arbitrary finite Boolean patches also get positive cylinders with a coexistence point, not global robust arms or critical threshold.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
