@@ -595,6 +595,8 @@ order. Read the actual imports when editing.
 | `FullMassClosedStages` | Actual finite-box one-edge FK/DLR law and interior marginal, same-source exchangeable product–join full-mask exhaustion with proper 8/9 initial stage and all-cylinder selected equality. Finite positive-cofinal example, not infinite/general source-DLR uniqueness. |
 | `FullMassTwoEdgeStages` | Distinct finite nonexchangeable sources with new pointwise-cofinal full-mask stages and selected equality only for interiorOpenEvent; initial 1/6 and retained complement 5/6 explicit. One finite cylinder, not all-region/DLR/uniqueness. |
 
+| `SignedRectangleTwoByTwo` | Genuine 24-dart RotationSphere on the 2x2-cell rectangle with explicit local/face orbit proofs, five-face quotient and Euler 5+9=12+2, exact signed incidence and actual translated whole-grid coverage. One example only; no all-rectangle/split/cofinal assembly. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

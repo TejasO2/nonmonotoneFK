@@ -574,8 +574,13 @@ finite-box DLR law for all cylinders, the other distinct finite sources on one
 cylinder. Both become universal from stage one, so the infinite adaptive
 cofinality and all-region source-DLR construction remain open.
 
-Current release check: **9,630 build jobs**, **4,988 audited declarations**, and
-**500 documented FK modules**.
+A direct [signed two-by-two rectangular rotation](results/fk-qcritical/docs/SIGNED-RECTANGLE-TWO-BY-TWO.md)
+now constructs a genuine 24-dart `RotationSphere`, proves its five face cycles
+and signed incidence, and instantiates whole-grid coverage at every translation.
+It is a nonvacuous finite example, not the all-rectangle or global assembly.
+
+Current release check: **9,631 build jobs**, **4,994 audited declarations**, and
+**501 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

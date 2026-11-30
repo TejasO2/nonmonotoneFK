@@ -5173,3 +5173,9 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.PositiveCofinalTwoEdgeFK.jointInteriorOpen_measureReal_eq
 #print axioms FKLimit.JointStoppedKernel.PositiveCofinalTwoEdgeFK.firstMasked_closedStage
 #print axioms FKLimit.JointStoppedKernel.PositiveCofinalTwoEdgeFK.secondMasked_closedStage
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.sphere
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.combFaceEquiv
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.faceEquiv_signedDualSource
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.faceEquiv_signedDualTarget
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.exists_exteriorAvoiding_vertex
+#print axioms FK.PlaneTopology.SignedRectangleTwoByTwo.exteriorAvoidingCoverage

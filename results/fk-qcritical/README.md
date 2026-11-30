@@ -293,6 +293,8 @@ theorem whose name resembles a result in the paper.
 
 - [Nondegenerate full-mass examples](docs/FULL-MASS-CLOSED-STAGES.md): actual finite one-edge DLR/finite FK exchangeable all-cylinder instance and separate distinct-source one-cylinder instance. Both instantiate residual recovery but are universal from stage one; no infinite adaptive cofinality or main uniqueness claim.
 
+- [Actual signed two-by-two rotation](docs/SIGNED-RECTANGLE-TWO-BY-TWO.md): explicit 24-dart RotationSphere with five-face quotient, Euler computation, exact signed source/target formulas and instantiated whole-grid coverage. One nonvacuous example; larger/split/cofinal constructions remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

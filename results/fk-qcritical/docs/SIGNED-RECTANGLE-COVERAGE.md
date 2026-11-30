@@ -51,3 +51,7 @@ cofinality and the sealed-region assembly must still be rebuilt; the unsigned
 assembly cannot simply be renamed. Actual configurationwise dual
 nonpercolation, `GlobalAtMostOne`, enhanced phases and Theorem 1.11 are not
 asserted.
+
+For a nonvacuous instantiation of this interface, see the subsequent
+[actual two-by-two-cell signed rotation](SIGNED-RECTANGLE-TWO-BY-TWO.md). The
+arbitrary-rectangle and split/sealed requirements above remain open.

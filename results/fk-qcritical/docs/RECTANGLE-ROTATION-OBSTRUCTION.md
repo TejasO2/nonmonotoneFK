@@ -44,4 +44,6 @@ all-rectangle rotation data, nonempty strict interiors and cofinality; it is
 not enough to rename a `CellularSphere` or reuse the unrelated square/domino
 examples. The subsequent [signed coverage adapter](SIGNED-RECTANGLE-COVERAGE.md)
 now proves the whole-grid coverage condition from that side convention. The
-compatible rotation/family and signed split/sealed assembly are still missing.
+compatible all-rectangle rotation/family and signed split/sealed assembly are
+still missing. A subsequent [actual signed two-by-two RotationSphere](SIGNED-RECTANGLE-TWO-BY-TWO.md)
+provides a nonvacuous finite example with exact incidence and coverage.

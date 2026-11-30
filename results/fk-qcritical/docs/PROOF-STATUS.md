@@ -1454,3 +1454,16 @@ $5/6$ initial/complement masses, proving selected equality only for
 families are universal from stage one, so neither provides an infinite adaptive
 cofinality construction, all-regions source DLR law, distinct-source all-cylinder
 theorem or Theorem 5.1. See [the full-mass examples guide](FULL-MASS-CLOSED-STAGES.md).
+
+## A nonvacuous signed two-by-two rectangular rotation
+
+`FK.SignedRectangleTwoByTwo` constructs a genuine `RotationSphere
+(rectanglePrimal 1 1)`, with an explicit 24-dart rotation and inverse, local
+same-cycle witnesses, orbit-invariant face labels, a five-face quotient and
+Euler $5+9=12+2$. Its exact signed source/target formulas hold on every edge,
+so the previously proved exterior-avoiding coverage theorem instantiates this
+actual example at every integer translation. The elementary square/domino
+vacuity is thereby bypassed, but only at this size. All-rectangle rotations,
+signed split/sealed/cofinal windows, dual nonpercolation and global uniqueness
+remain unconstructed. See
+[the two-by-two rotation guide](SIGNED-RECTANGLE-TWO-BY-TWO.md).
