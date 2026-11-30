@@ -140,6 +140,7 @@ import FK.AGTree.BaseNonpercolation
 import FK.AGTree.ShiftThreshold
 import FK.AGTree.SharpThreshold
 import FK.AGTree.TwoRateCritical
+import FK.AGTree.TwoRateCorner
 import FK.AGTree.ThresholdExamples
 import FK.AGTree.Aut
 import FK.AGTree.Transitive

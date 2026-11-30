@@ -11,11 +11,7 @@ finite FK model, finite Theorem 1.2, enhanced dynamics, substantial
 infinite-volume transport, finite duality, and critical-window components are
 implemented; the whole-paper Theorems 1.4, 1.10, and 1.11 are not yet proved.
 
-The two-class reduced-word tree now has an [exact two-rate critical curve](results/fk-qcritical/docs/AG-TWO-RATE-CRITICAL.md):
-$2b+s+4bs<1$ gives nonpercolation, the reverse inequality gives positive open-cluster
-percolation, and equality with $b>0$ gives nonpercolation. The critical base rate is
-$(1-s)/(2+4s)$, strictly decreasing for positive activation. The corner $(0,1)$ is
-excluded; this tree theorem is not the paper's general AG, FK-window or uniqueness result.
+The two-class reduced-word tree now has a [complete two-rate critical criterion](results/fk-qcritical/docs/AG-TWO-RATE-CORNER.md). With $D=2b+s+4bs$, positive open-cluster percolation holds exactly when $D>1$ or $D=1,b=0$. Its previously excluded corner $(0,1)$ is proved to have probability one by an almost-sure alternating activation ray. The critical base curve remains $(1-s)/(2+4s)$; this is the Bernoulli tree model, not the paper's general AG, FK-window or uniqueness result.
 
 The explicit Husimi triangle cactus now has an [exact homogeneous criticality and
 direct-bond penalty window](results/fk-qcritical/docs/CACTUS-EFFECTIVE.md) on its actual
@@ -998,7 +994,7 @@ additive bound $(1/2)^{2^{m+1}-1}$—not fixed multiplicative RSW.
 
 The next three checked packages add [anchored block/external-arm certificates](results/fk-qcritical/docs/ANCHORED-BLOCK-LIMIT.md), a [selected high-primal dual and cluster-count window](results/fk-qcritical/docs/HIGH-PARAMETER-COUNT-WINDOW.md), and [dependent stopped FK mixtures](results/fk-qcritical/docs/DEPENDENT-STOPPED-MIXTURE.md). The first has exact cofinal mass limits and fixed-support Bernoulli factorization—not RSW. The second removes primal supercriticality from selected-law at-most-one and compatible DLR membership, and bounds its ergodic cluster count by zero or one without choosing the branch or proving all-source uniqueness. The third preserves regional interchange under shared-latent mixtures and computes a genuine finite dependence defect of $1/972$, without constructing an arbitrary-dominant or cofinal uniqueness theorem.
 
-Current release check: **9,713 build jobs**, **6,265 audited declarations**, and
+Current release check: **9,714 build jobs**, **6,272 audited declarations**, and
 **583 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom

@@ -71,21 +71,21 @@ probability `s = r 1`, independently; `Perc` = "some vertex lies in an infinite 
 
 ## What this settles in the tree model class
 
-* The paper's AG input (`hAG`: a strict shift of the enhanced critical parameter) is here a
-  **theorem with the exact curve** `2b + s + 4bs = 1` — not a hypothesis, and not merely the
-  previously known positivity at `(3/10, 1/2)`. The base threshold `1/2` is recovered as
-  `critBase 0`, and essential activation (strict decrease for every `s > 0`) is proved with
-  the explicit decrement `s/4`.
+* A **model-specific AG-style reference strict shift** is a theorem with the exact curve
+  `2b + s + 4bs = 1`, not a hypothesis and not merely the previously known positivity at
+  `(3/10, 1/2)`. The base threshold `1/2` is recovered as `critBase 0`, and strict decrease
+  for every `s > 0` is proved with the explicit decrement `s/4`. This is not the paper's
+  general bounded-range `hAG`, which belongs to a different model.
 * No general quasi-transitive/bounded-range AG theorem is claimed: this is the tree model
   class only. The quasi-transitivity of the same tree is a separate direction.
 
 ## Precise remaining hypotheses / open cases
 
-1. The single critical point `(b, s) = (0, 1)` is not decided by `two_rate_criterion_full`
-   (it percolates deterministically: every activation edge is open and every activation
-   vertex has an activation child, so the alternating activation path is open a.s.; that
-   path argument is elementary but not formalised here). All other points of the curve
-   `2b + s + 4bs = 1`, i.e. all with `b > 0`, are decided.
+1. The single critical point `(b, s) = (0, 1)` is not decided by
+   `two_rate_criterion_full` **in this module**. The follow-up
+   [TwoRateCorner](AG-TWO-RATE-CORNER.md) formalizes the alternating activation-ray
+   argument and proves probability one; the full parameter square is now decided.
+   All other points of `2b + s + 4bs = 1` have `b > 0` and zero probability.
 2. Nothing here covers the FK-parameter `hAG` of `FK/AGWindow.lean`, which concerns
   decrement-profile laws of `FKLimit.bernoulliProduct` on an abstract countable edge type —
   a different model; no statement of this file is an instance of it.

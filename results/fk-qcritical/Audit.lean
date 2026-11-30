@@ -6450,3 +6450,10 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.DependentMixture.openTriple_dependence_defect
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.DependentMixture.mixedLaw_ne_independentProductJoin
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.DependentMixture.mixedLaw_map_fullSwap_ne
+#print axioms Ultra.ae_allActivationOpen
+#print axioms Ultra.chainOpen_activationWord
+#print axioms Ultra.pr_cluster_root_eq_one_of_activation_one
+#print axioms Ultra.percolation_one_of_activation_one
+#print axioms Ultra.percolation_at_degenerate_corner
+#print axioms Ultra.two_rate_criterion_complete
+#print axioms Ultra.percolation_pos_iff_two_rate
