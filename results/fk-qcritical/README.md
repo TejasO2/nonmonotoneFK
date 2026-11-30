@@ -251,6 +251,11 @@ theorem whose name resembles a result in the paper.
 - [Stationary upper-row profile](docs/UPPER-ROW-PERIODIZATION.md): actual configured upper weights, arbitrary lattice translation invariance, exact mean-rate decrement, and the two homogeneous-limit percolation conclusions; no middle-range or DLR/FK inference.
 
 - [Quantitative finite-block resampling](docs/BLOCK-RESAMPLING.md): exact FK block conditional law, likelihood balance, exterior factorization and actual DLR insertion-floor bound at fixed finite block and interior $q,p$; no exhaustion-uniform floor or main-theorem claim.
+- [Disjoint trifurcation tiles](docs/TRIFURCATION-BOX-FOLNER.md): finite-box enlargement, fixed-square selection and explicit disjoint translates with the exact Følner reduction. The disjoint-clump bound remains input.
+- [One-box contraction](docs/BOX-COMPONENT-CONTRACTION.md): exact incidence-avoiding lifts, last-exit attachments and degree-three spanning forests; no simultaneous terminal-window count or Burton–Keane theorem.
+- [Likelihood posteriors](docs/POSITIVE-BLOCK-POSTERIOR.md): exact local and averaged DLR normalizers, conditioned block probability and two-law ratio. Stopped selection and full residual-tail recovery remain unproved.
+- [Quasi-transitive orbit covers](docs/QUASI-TRANSITIVE-ORBIT-COVER.md): bounded-radius edge-orbit covering and exact finite-product shared-support/covariant-star pivot bounds. No general critical shift or BBR sphere argument.
+- [Finite nonexchangeable coupling](docs/NONEXCHANGEABLE-CLOSED-FRONTIER.md): exact ordered join marginals and closed-exterior conditional identity $3/4$, with a positive-mass open-exterior noncofinal witness. No global tail/uniqueness theorem.
 
 ## Verify the code
 

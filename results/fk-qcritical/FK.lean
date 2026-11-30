@@ -462,3 +462,8 @@ import FK.GridRectangleCellRepair
 import FK.SourceTheorem19
 import FK.GridRectangleCofinal
 import FK.SquareLatticeStarInterval
+import FK.TrifurcationBoxFolner
+import FK.PositiveBlockPosterior
+import FK.BoxComponentContraction
+import FK.QuasiTransitiveOrbitCover
+import FK.NonexchangeableClosedFrontier

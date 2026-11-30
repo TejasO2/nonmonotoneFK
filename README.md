@@ -489,8 +489,10 @@ also proves ordinary-zero versus enhanced-positive root percolation throughout
 $0<p<1/4$, with exact marginals and pointwise ordering; it is not an FK
 critical-window theorem.
 
-Current release check: **9,599 build jobs**, **4,296 audited declarations**, and
-**469 documented FK modules**.
+Five further scoped components are documented for [disjoint-tile normalization](results/fk-qcritical/docs/TRIFURCATION-BOX-FOLNER.md), [one-box contraction](results/fk-qcritical/docs/BOX-COMPONENT-CONTRACTION.md), [exact block posteriors](results/fk-qcritical/docs/POSITIVE-BLOCK-POSTERIOR.md), [quasi-transitive pivot bounds](results/fk-qcritical/docs/QUASI-TRANSITIVE-ORBIT-COVER.md), and [nonexchangeable finite coupling](results/fk-qcritical/docs/NONEXCHANGEABLE-CLOSED-FRONTIER.md). The last model really has unequal FK source marginals and a non-swap joint PMF, local closed-history agreement $3/4$, and explicit positive-mass loss of cofinality on open exteriors. The disjoint-clump count, enhanced phase, general AG and tail recovery remain open.
+
+Current release check: **9,604 build jobs**, **4,504 audited declarations**, and
+**474 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

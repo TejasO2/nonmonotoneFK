@@ -1130,3 +1130,41 @@ bounded-range Bernoulli/device enhancement results with nontrivial ordinary
 parameters; no FK upper-path profile compatibility, stationarity or general
 strict critical-window conclusion is asserted. See
 [the star interval guide](SQUARE-LATTICE-STAR-INTERVAL.md).
+
+## Further checked scoped components
+
+`FK.TrifurcationBoxFolner` proves genuine finite enlargement of trifurcation
+boxes, fixed-square selection from positive global mass, disjoint positive-mass
+sparse translates, exact window containment and the Følner first-moment
+reduction. The remaining input is the actual simultaneous disjoint-clump
+count, not the old all-open patched marker; see
+[the tile normalization guide](TRIFURCATION-BOX-FOLNER.md). The companion
+`FK.BoxComponentContraction` constructs exact incidence-avoiding embedding and
+last-exit attachments for arbitrary disconnected boxes, degree at least three
+for every reachability-preserving subgraph and even an infinite acyclic
+reachability-preserving forest. Its terminal finite-window/multiple-clump
+bound remains genuinely separate; see
+[the one-box contraction guide](BOX-COMPONENT-CONTRACTION.md).
+
+`FK.QuasiTransitiveOrbitCover` proves finite edge-orbit star covers, bounded
+line-graph range, self-covering activation-pivot transport and exact covariant
+vertex-star finite-product pivot bounds. These are actual supporting estimates
+for an enhancement proof, not an AG sphere argument, strict critical shift or
+FK weak-limit derivation. See [the orbit-cover guide](QUASI-TRANSITIVE-ORBIT-COVER.md).
+
+`FK.PositiveBlockPosterior` supplies exact finite-block likelihoods and
+normalizers, DLR-averaged identities, normalized positive-event conditioning
+and a two-law cross-multiplied ratio for genuinely different exterior weights.
+The full-measure residual specialization is explicit, but fixed-box
+stopped-stratum identification, tail-triviality and the selected cofinal
+recovery remain unresolved. See [the posterior guide](POSITIVE-BLOCK-POSTERIOR.md).
+
+`FK.NonexchangeableClosedFrontier` proves exact ordered product-join
+marginals, local fibre-symmetric conditional equality and a genuine finite FK
+model with free interior and different free/wired exterior laws. The source
+swap fails globally. At positive closed stages, actual stopped conditionals
+agree; a carefully calculated history has mass $4/27$ with numerator $1/9$,
+giving exact conditional value $3/4$ for both candidates. Positive-mass open
+exterior events meet explicit noncofinality, preventing a global tail or
+Theorem 5.1 conclusion. See
+[the nonexchangeable finite coupling guide](NONEXCHANGEABLE-CLOSED-FRONTIER.md).

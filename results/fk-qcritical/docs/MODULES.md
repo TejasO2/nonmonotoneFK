@@ -548,6 +548,12 @@ order. Read the actual imports when editing.
 
 | `SourceTheorem19` | Exterior-support bridge from actual source boundary classes, source Proposition 1.8(2) with all-region DLR membership for every member of the source family under global at-most-one, and classical strong-uniqueness singleton in every compatible source convention. Ordinary-upper nonpercolating, zero-$(\theta)$ and strict-$p_c$ regimes; not enhanced or Thm 1.10/1.11. |
 
+| `TrifurcationBoxFolner` | Finite enlargement preserves genuine trifurcations, positive box event selects fixed square and pairwise-disjoint positive-mass sparse translates with exact window and first-moment Følner normalization. Simultaneous tile count remains an explicit missing input. |
+| `BoxComponentContraction` | Exact arbitrary-box contraction with incidence-avoiding walk equivalence and last-exit attachments, degree $\ge3$ in every reachability-preserving subgraph, and nonvacuous infinite acyclic reachability-preserving forest. Not simultaneous clump counts or Burton–Keane. |
+| `PositiveBlockPosterior` | Exact fixed-block FK likelihoods/normalizers and actual DLR positive-event conditioning, unit normalization and cross-weighted two-law posterior equivalence including full-measure residual case. No stopped-region/tail partition or coupling conclusion. |
+| `QuasiTransitiveOrbitCover` | Finite edge-orbit star covering with bounded radius, matched non-disjoint shared-support activation pivots at double-ray special edges, and exactly covariant vertex-star finite-product pivot comparison. Not general AG, infinite-limit derivative or strict critical shift. |
+| `NonexchangeableClosedFrontier` | Exact ordered product-join marginals, local fibre-symmetric condExp theorem and actual non-swap finite FK two-component example with common interior $3/4$ closed-frontier computation. Cofinality holds only on closed exterior; positive-mass noncofinality is explicit. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
