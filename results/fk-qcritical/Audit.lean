@@ -5568,3 +5568,15 @@ import FK.ExteriorMarkov
 #print axioms FK.OrdinaryRectangleSelfDualCrossing.one_le_swapped_primal_mass_add_primal_mass_half
 #print axioms FK.OrdinaryRectangleSelfDualCrossing.primalCrossing_mass_ge_half_of_le_height
 #print axioms FK.OrdinaryRectangleSelfDualCrossing.primalCrossing_mass_ge_half_doubleHeight
+#print axioms FK.ForestUpperDefect.primeLaw_eq_globalBernoulli_upperRate_q_lt_one
+#print axioms FK.ForestUpperDefect.primeLaw_dominates_sourceFKMeasure_q_lt_one
+#print axioms FK.ForestUpperDefect.isLabelledForest_regionBox
+#print axioms FK.ForestUpperDefect.regionFreeMeasure_primeLaw
+#print axioms FK.ForestUpperDefect.stratumTerm_primeLaw_eq_region
+#print axioms FK.ForestUpperDefect.hasUnitStratumTotals_primeLaw
+#print axioms FK.ForestUpperDefect.totalDefect_primeLaw_eq_zero
+#print axioms FK.ForestUpperDefect.UltraExample.prime_lt_critical
+#print axioms FK.ForestUpperDefect.UltraExample.primeLaw_nonPercolating
+#print axioms FK.ForestUpperDefect.UltraExample.totalDefect_zero
+#print axioms FK.ForestUpperDefect.UltraExample.unitTotals
+#print axioms FK.ForestUpperDefect.UltraExample.exists_sourceFK_dominating_pair

@@ -1825,3 +1825,24 @@ RSW amplitude or a hard wide-orientation result. No reverse event identity,
 percolation block construction, Kesten proof, FK phase or source uniqueness is
 claimed. The coexistence exclusion and independent supercritical directions
 remain exactly as before. See [the rectangle guide](RECTANGLE-SELF-DUAL.md).
+
+## Exact zero upper-frontier defect on forests
+
+`FK.ForestUpperZeroDefect` derives the missing upper-law stratum normalization
+for prime Bernoulli products on acyclic graphs. At $0<q$ and $0<p<1$, a finite
+region's free FK law is exactly the prime product through the labelled-forest
+identity. Consequently `stratumTerm_primeLaw_eq_region` identifies each full
+stratum term with the literal product probability of the corresponding random
+region. For an almost-surely nonpercolating prime product, its finite-region
+strata sum to one, so the actual adaptive-frontier `totalDefect` is zero at every
+finite base. Neither arbitrary-boundary DLR membership nor unit totals is
+assumed for the upper product.
+
+The ordinary source upper comparison is identified exactly when $q<1$, and an
+actual Ultra.G source weak-limit with its prime-product dominant is constructed
+at $q=1/2$, $p=1/8$, $p'=2/9<1/4$, with ordinary root subcriticality proved. This
+supplies a positive-$q<1$ zero-defect source pair, not source uniqueness. The
+finite-free-FK/Bernoulli identity requires a forest: cyclic graphs, the enhanced
+inhomogeneous cactus upper law, arbitrary upper laws and general Theorem 5.1
+remain outside its scope. No new enhanced critical shift is claimed. See
+[the forest-zero-defect guide](FOREST-UPPER-ZERO-DEFECT.md).

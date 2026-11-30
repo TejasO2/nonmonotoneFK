@@ -635,6 +635,8 @@ order. Read the actual imports when editing.
 
 | `RectangleSelfDual` | Arbitrary-dimension quarter-turn/complement cell/primal transport and swapped-rectangle Bernoulli bound P_p(Cross_{n,k})+P_{1-p}(Cross_{k,n})≥1. At 1/2, swapped sum≥1 and long orientation 0<k≤n crossing≥1/2, including n=2k. Inclusion from square only, not hard-aspect RSW/gluing/percolation or pc=1/2. |
 
+| `ForestUpperZeroDefect` | Exact prime-product stratumTerm=region-mass for every acyclic ambient graph using labelled-forest FK/Bernoulli splitting. Nonpercolation gives unit frontier totals and totalDefect=0 for the literal prime product. Strict q<1 source-FK comparison with all members and genuine Ultra.G q=1/2,p=1/8,p'=2/9 witness. Forests only; no cyclic/cactus enhanced product or general dominant uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

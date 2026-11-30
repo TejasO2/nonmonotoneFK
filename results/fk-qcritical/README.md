@@ -330,6 +330,8 @@ theorem whose name resembles a result in the paper.
 
 - [Arbitrary-rectangle self-dual transport](docs/RECTANGLE-SELF-DUAL.md): quarter-turn/complement bijections on general public grid boxes yield P_p(Cross_{n,k})+P_{1-p}(Cross_{k,n})≥1 and a self-dual swapped-sum bound. The k≤n and n=2k critical crossing bounds use only the long-orientation square inclusion; no wide-RSW or Kesten claim.
 
+- [Forest prime-product zero defects](docs/FOREST-UPPER-ZERO-DEFECT.md): labelled-forest free FK gives exact prime-product region-fibre formula and unit totals under nonpercolation, with zero defects and a positive q<1 Ultra.G upper/source witness. Forests only; no cyclic enhanced product or general source uniqueness.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

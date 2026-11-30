@@ -705,8 +705,14 @@ proves exact swapped-dimension complementary crossing bounds and a $1/2$ bound f
 long rectangles with $0<k\le n$, including $n=2k$. These are valid one-sided
 inclusion results, not the missing hard wide-aspect RSW estimate.
 
-Current release check: **9,657 build jobs**, **5,383 audited declarations**, and
-**527 documented FK modules**.
+The [forest upper-law fibre computation](results/fk-qcritical/docs/FOREST-UPPER-ZERO-DEFECT.md)
+proves prime-product stratum terms equal actual random-region probabilities on
+acyclic graphs, yielding zero adaptive-frontier defect from nonpercolation. A
+positive-parameter $q=1/2$ tree instance and source-FK dominant pair are genuine.
+Cyclic/enhanced products, source-FK singleton and general Theorem 5.1 stay separate.
+
+Current release check: **9,658 build jobs**, **5,395 audited declarations**, and
+**528 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
