@@ -547,3 +547,4 @@ import FK.WideRectangleGeometry
 import FK.HighParameterSourceFamily
 import FK.RecurrentScaleContact
 import FK.SourceDetourBridge
+import FK.WideCrossingJunctionObstruction

@@ -2436,3 +2436,27 @@ detour. Hence a nonclosed source boundary still has exact free partition and
 $\operatorname{prime}(q,p)$ all-open mass. This broadens, and does not repeat,
 the prior three-sided detour obstruction. Arbitrary-source singleton and
 full Theorem 5.1 remain unproved. See [the detour-bridge guide](SOURCE-DETOUR-BRIDGE.md).
+
+
+## Positive-mass obstruction to naive wide-box gluing
+
+`FK.WideCrossingJunctionObstruction` constructs for every $n>0$ a horizontal
+crossing of the left half-square (on its bottom), one of the horizontally
+translated right half-square (on its top), and a vertical crossing of the
+whole wide box (on its far-right wall), but no wide horizontal crossing.
+Full classification of open-bond endpoints and reachability from either kind
+of left-wall point proves the non-inclusion exactly on actual grid bonds.
+
+The imported planar horizontal/vertical junction is not contradicted: it has
+specific cell-chain/separation structure absent from the naive three-event
+premise. In particular, a vertical crossing somewhere in the wide box can
+join only the right-hand segment, so it need not touch the selected left
+component.
+
+New support-local translation lemmas prove shifted crossing measurability
+and monotonicity. Two applications of genuine ordinary-product FKG and three
+public critical $1/2$ crossing bounds give premise mass $\ge1/8$ for
+$n\ge2$. Hence this is a positive-probability geometric missing selection,
+not a null exception or mass-escape argument. It rules out only the stated
+naive inclusion; no rightmost/reflection/RSW/Harris/Kesten claim follows.
+See [the wide-junction obstruction guide](WIDE-CROSSING-JUNCTION-OBSTRUCTION.md).

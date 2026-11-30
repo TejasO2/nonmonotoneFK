@@ -681,6 +681,8 @@ order. Read the actual imports when editing.
 
 | `SourceDetourBridge` | Exact iff between no exterior path joining distinct finite-box vertices and canonical exterior partition=freeBoundary, with normalized law equality, downward stability, eventual-limit and cofinal selection bridges. q≥1 actual free/source/wired stochastic sandwiches on same exteriors and weak limits. Real square/wide instantiations with new genuine primal wide source embedding; two-open-spoke nonclosed boundary stays free. No automatic detour-free, q<1 sandwich or source singleton. |
 
+| `WideCrossingJunctionObstruction` | At every n>0, actual left-half bottom and right-half top horizontal crossings plus far-right wide vertical crossing but no wide horizontal crossing. Exact endpoint/reachability classification is robust; shifted finite-support measurability/monotonicity and true half-rate FKG give naive premise mass ≥1/8 at n≥2. Rules out that naive junction only, not RSW/rightmost crossing/Harris/Kesten or any source theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

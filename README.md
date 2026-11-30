@@ -863,8 +863,14 @@ actual nonclosed two-spoke boundary that remains free. Detour-freeness is an
 explicit additional geometric hypothesis, not a consequence inferred from
 any uniqueness or percolation statement.
 
-Current release check: **9,684 build jobs**, **5,755 audited declarations**, and
-**554 documented FK modules**.
+The [wide-crossing junction obstruction](results/fk-qcritical/docs/WIDE-CROSSING-JUNCTION-OBSTRUCTION.md)
+shows two half-box horizontal crossings and a broad vertical crossing need not
+glue into a horizontal crossing. Exact endpoint analysis gives this at every
+positive scale, and FKG gives premise mass at least $1/8$ for $n\ge2$. It is
+an obstruction to that naive shortcut only, not to a selected-path RSW proof.
+
+Current release check: **9,685 build jobs**, **5,767 audited declarations**, and
+**555 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
