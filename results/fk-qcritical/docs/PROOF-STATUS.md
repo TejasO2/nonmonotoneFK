@@ -1496,3 +1496,17 @@ percolation is positive while the left-spoke deactivated product has zero
 percolation. This is a genuine new strict independent-bond AG interval on the
 named cactus, not an FK/DLR phase, source package, BBR identity or general
 quasi-transitive theorem. See [the left-spoke guide](CACTUS-LEFT-SPOKE.md).
+
+## Repaired generic signed split/sealed assembly
+
+`FK.SignedSplitAssembly` carries the geometric source/target darts explicitly and
+converts to the sound old split interface by swapping structural endpoints
+exactly on side=true. It transports restrictions, preconnectedness and closure
+saturation, builds full rectangular split windows and right-exterior cuts, and
+adds the southwest cell needed for all four signed strict-vertex cases. The
+result is a genuine generic `GlobalAtMostOne` theorem from actual dual
+nonpercolation and an all-rectangle signed `RotationSphere`/face-equivalence
+family. Unlike the refuted unsigned wrapper, coverage is proved internally.
+That all-rectangle family is still missing: the `m=n=1` example is not enough,
+so no unconditional Theorem 1.11 follows. See
+[the signed split assembly guide](SIGNED-SPLIT-ASSEMBLY.md).

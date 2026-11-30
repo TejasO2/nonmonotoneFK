@@ -46,4 +46,6 @@ examples. The subsequent [signed coverage adapter](SIGNED-RECTANGLE-COVERAGE.md)
 now proves the whole-grid coverage condition from that side convention. The
 compatible all-rectangle rotation/family and signed split/sealed assembly are
 still missing. A subsequent [actual signed two-by-two RotationSphere](SIGNED-RECTANGLE-TWO-BY-TWO.md)
-provides a nonvacuous finite example with exact incidence and coverage.
+provides a nonvacuous finite example with exact incidence and coverage. The
+[generic signed split/sealed assembly](SIGNED-SPLIT-ASSEMBLY.md) now repairs the
+orientation interface, while retaining its all-rectangle rotation-family input.

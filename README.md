@@ -541,7 +541,9 @@ The subsequent [rectangular orientation obstruction](results/fk-qcritical/docs/R
 proves the first package's exact incidence premises inconsistent, so its Global
 AtMostOne implication is vacuous. A later [signed coverage adapter](results/fk-qcritical/docs/SIGNED-RECTANGLE-COVERAGE.md)
 proves the required whole-grid exterior-avoiding coverage condition, but the
-compatible rotation and signed split-window assemblies are still missing. The
+compatible all-rectangle rotation family is still missing, while the
+[generic signed split/sealed assembly](results/fk-qcritical/docs/SIGNED-SPLIT-ASSEMBLY.md)
+now proves the repaired conditional `GlobalAtMostOne` interface. The
 second genuinely constructs fixed connected clumps, sparse disjoint translates
 and finite arm data. The subsequent [fixed-clump Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
 now proves three-cluster exclusion for translation-invariant probability
@@ -588,8 +590,8 @@ product has zero percolation. The comparison uses an exact penalty window and
 one-sided product domination, not a mean rate or cactus pivot surgery; it is
 not a general FK/DLR phase theorem.
 
-Current release check: **9,634 build jobs**, **5,027 audited declarations**, and
-**504 documented FK modules**.
+Current release check: **9,635 build jobs**, **5,047 audited declarations**, and
+**505 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

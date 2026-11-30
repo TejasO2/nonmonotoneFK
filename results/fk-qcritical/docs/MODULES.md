@@ -602,6 +602,8 @@ order. Read the actual imports when editing.
 | `CactusLeftSpokeDevice` | Genuine separated three-edge triangles pivoting on leftSpoke, distinct/disjoint from base/right spokes with exact incidence and cardinality. Geometry only; no pivot surgery or source package. |
 | `CactusLeftSpoke` | Exact left-spoke effective penalty, constructed strict zero window above pc0, one-sided product domination, root/global DeactivationShift and homogeneous-positive/deactivated-zero interval contrast. Model-specific; not general AG or FK phase. |
 
+| `SignedSplitAssembly` | Oriented geometric-side split dual windows with exact structural endpoint swap on side=true, full signed rectangular representation/restriction/saturation, exterior cuts, four-cell strict interiors and generic cofinal GlobalAtMostOne from dual nonpercolation plus explicit all-rectangle signed rotation data. Family construction remains. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

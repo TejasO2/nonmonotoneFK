@@ -297,6 +297,8 @@ theorem whose name resembles a result in the paper.
 
 - [Left-spoke strict deactivation window](docs/CACTUS-LEFT-SPOKE.md): genuine separated left-spoke triangle devices, exact effective penalty, root/global shifts and homogeneous-positive/deactivated-zero interval on the explicit cactus. Independent-bond scope only; no source package or general AG/FK phase.
 
+- [Generic signed split/sealed assembly](docs/SIGNED-SPLIT-ASSEMBLY.md): correct structural endpoint swapping, signed rectangular windows, saturation and exterior cuts, four-cell strict interiors and cofinal GlobalAtMostOne from dual nonpercolation plus a genuine all-rectangle signed rotation family. Family construction remains open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

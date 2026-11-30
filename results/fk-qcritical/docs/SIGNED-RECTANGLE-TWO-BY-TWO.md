@@ -39,7 +39,7 @@ previously proved interface to this constructed rotation and face equivalence.
 ## Scope
 
 This is a fully nonvacuous example with a nonempty strict primal interior, but
-only at `m=n=1`. There is no all-rectangle rotation family, no signed
-`SplitDualRegionWindow`/saturation/sealed/cofinal assembly, no dual nonpercolation
-or `GlobalAtMostOne`, and no Theorem 1.11. Larger rectangles and compatible split
-constructions remain necessary.
+only at `m=n=1`. The subsequent [generic signed split assembly](SIGNED-SPLIT-ASSEMBLY.md)
+can use these signed data at that size, but the all-rectangle family required by
+its final theorem and actual dual nonpercolation remain unsupplied. No
+configurationwise `GlobalAtMostOne` or Theorem 1.11 follows from this example.

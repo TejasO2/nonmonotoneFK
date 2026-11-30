@@ -456,6 +456,7 @@ import FK.GridSquareCellRepair
 import FK.GridSquareSplitWindow
 import FK.GridDualExteriorAssembly
 import FK.SignedRectangleCoverage
+import FK.SignedSplitAssembly
 import FK.SignedRectangleTwoByTwo
 import FK.RectangleRotationObstruction
 import FK.DominoAssembly
