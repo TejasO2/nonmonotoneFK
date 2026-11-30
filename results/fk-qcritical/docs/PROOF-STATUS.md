@@ -3188,3 +3188,29 @@ root positivity and almost-sure GlobalExactlyOne on the corresponding open
 sqrtRate window, and pc≤sqrt(168/169)<sqrt(169/170). This is a strict improvement
 in the same coarse-shell route, not an endpoint or Harris/Kesten statement.
 See [the scaled-axis guide](PEIERLS-SCALED-AXIS.md).
+
+
+## Exterior first-height caps factor with exact p³ mass
+
+`FK.FirstCrossingExteriorCap` constructs two exterior risers and one roof above
+every selected column's top dart. All three bonds are distinct and outside the
+whole attachment box, so actual Bernoulli support independence gives stratum cap
+mass p³; capped rightmost-column strata remain disjoint and sum with the same
+factor. The capped event is included in FirstCrossingHeight and has exact p³
+conditional formulas on positive stratum or whole event. The top dart plus cap
+is an actual length-four closed walk, not a claimed simple cycle. A patch of
+topTwoOnly on those external coordinates proves nonvacuity. No arbitrary random
+contour resampling, RSW, pc or FK theorem is inferred. See
+[the exterior-cap guide](FIRST-CROSSING-EXTERIOR-CAP.md).
+
+## Two-rate finite-level extinction is the least nonnegative fixed point
+
+`FK.AGTree.TwoRateIteration` explicitates the actual class survival recursions
+with offspring counts (2,2) and (3,1), and the root recursion with (3,2).
+Extinction at level n is the nth iterate of the two-type offspring generating
+map from zero. Monotone level limits recover actual extinction. Any nonnegative
+fixed point dominates all finite iterates, so actual extinction is the least
+nonnegative fixed point. Complementing gives greatest actual survival among
+fixed points bounded above by one; supercritical all-extinct remains possible.
+Root infinite-time equations are included. No closed-form survival, rate, FK or
+grid theorem is claimed. See [the iteration guide](AG-TWO-RATE-ITERATION.md).

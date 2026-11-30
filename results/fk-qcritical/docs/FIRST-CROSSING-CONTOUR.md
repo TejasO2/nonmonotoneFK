@@ -84,3 +84,13 @@ Kesten, $p_c=1/2$, FK/DLR or enhanced theorem.
 See [the first-height roots](FIRST-CROSSING-HEIGHT.md) and
 [the naive crossing-gluing obstacle](WIDE-CROSSING-JUNCTION-OBSTRUCTION.md)
 for what already exists and what remains missing.
+
+## An explicit capped exterior attachment
+
+The follow-up [FirstCrossingExteriorCap](FIRST-CROSSING-EXTERIOR-CAP.md) supplies
+three actual exterior bonds above each selected top dart. Because all their
+coordinates avoid the whole attachment box, there is exact Bernoulli $p^3$
+independence per stratum and after summing the disjoint column strata. It also
+constructs an actual closed length-four walk, but not an `IsCycle`, RSW or
+infinite-arm statement, and it does not create arbitrary random-contour
+independence.

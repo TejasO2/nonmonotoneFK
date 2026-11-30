@@ -755,6 +755,10 @@ order. Read the actual imports when editing.
 | `SourceDualExactWindow` | Complementing source upper μ≼Ber(p+) gives Ber(1-p+)≼dual μ for every source law at q<1. Upper primal nonpercolation plus reverse planar gives dual at-most-one; nonzero lower complementary root supplies existence, hence all-source dual exact-one. Discharged by 3p'<1 and sqrt(169/170)<1-p', explicit q=1/2,p=1/1000. Not a dual FK/DLR identification or coexistence. |
 | `PeierlsScaledAxis` | Keeps AxisOpen in every shell cylinder: intersection is empty or probability p^(N+1)(1-p)^|S|. Bad mass≤p^(N+1)T_N; cancellation yields theta0≥p^(N+1)(1-T_N), so ||r||<1 alone gives positivity. Site window 168/169<s, ordinary root/global exact-one on sqrtRate, and pc≤sqrt(168/169)<sqrt(169/170). No endpoint positivity or critical identity. |
 
+
+| `FirstCrossingExteriorCap` | Three distinct explicit cap bonds above each selected attachment top dart avoid all attachment-box edges, giving exact stratum∩cap mass μ(A_i)p³, capped first-height p³ sum and conditional p³ identities, plus actual length-four closed cap walk. Patched topTwoOnly nonvacuity. Deterministic selected supports, not general contour independence/RSW. |
+| `AGTree.TwoRateIteration` | Actual class finite-level survival/extinction obeys offspring counts (2,2),(3,1); root (3,2). Level extinction is the nth iterate from the zero vector, monotone to actual cluster extinction and the least nonnegative fixed point of explicit two-type map; class survival is greatest among fixed points e≤1. No nonzero uniqueness formula, FK or grid result. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

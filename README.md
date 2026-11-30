@@ -1004,8 +1004,10 @@ The last package in this batch, [QuantitativeStoppedMixture](results/fk-qcritica
 
 Two further packages close additional honest windows. [SourceDualExactWindow](results/fk-qcritical/docs/SOURCE-DUAL-EXACT-WINDOW.md) combines upper-comparison reversal with reverse planar geometry and dual supercriticality to prove **every source law's actual dual pushforward is almost-surely exact-one** in the explicit prime-rate phase window, including $q=1/2,p=1/1000$; it does not identify that dual with an FK/DLR law. [PeierlsScaledAxis](results/fk-qcritical/docs/PEIERLS-SCALED-AXIS.md) retains and cancels the forced-axis mass in every shell cylinder, removes the old $r<p$ requirement, and improves the explicit ordinary upper bound again to $p_c\le\sqrt{168/169}$. The endpoint is only an upper estimate, not a positivity claim.
 
-Current release check: **9,723 build jobs**, **6,373 audited declarations**, and
-**592 documented FK modules**.
+Two more checked packages add [exterior first-height caps](results/fk-qcritical/docs/FIRST-CROSSING-EXTERIOR-CAP.md), whose three explicitly box-disjoint bonds have exact $p^3$ stratum and union mass with modified realizations and a true four-edge closed walk, and [finite-level two-rate iteration](results/fk-qcritical/docs/AG-TWO-RATE-ITERATION.md), whose actual class extinction is the least nonnegative generating-map fixed point and actual survival is greatest among fixed points bounded by one. Neither closes an RSW, unique-supercritical or paper-main-theorem gap.
+
+Current release check: **9,725 build jobs**, **6,401 audited declarations**, and
+**593 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

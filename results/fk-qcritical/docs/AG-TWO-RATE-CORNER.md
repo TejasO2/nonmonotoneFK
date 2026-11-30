@@ -48,3 +48,12 @@ positive-density `hAG`, FK/DLR statement, lattice result, or proof of Theorem
 1.4/1.10/1.11/5.1, and does not solve Harris–Kesten $p_c=1/2$.
 See [the original two-rate critical curve](AG-TWO-RATE-CRITICAL.md) for the
 branching recursion and the strict shift.
+
+## Finite-level generating iteration
+
+The follow-up [TwoRateIteration](AG-TWO-RATE-ITERATION.md) proves exact finite-
+level class and root recursions. Finite class extinctions are the iterates of the
+two-type generating map from zero, monotone to actual infinite-time extinction,
+which is its least nonnegative fixed point. Actual class survival is greatest
+among survival fixed points bounded by one; there is no supercritical uniqueness
+or closed-form nonzero survival formula claimed.
