@@ -546,3 +546,4 @@ import FK.ScaleContactCertificate
 import FK.WideRectangleGeometry
 import FK.HighParameterSourceFamily
 import FK.RecurrentScaleContact
+import FK.SourceDetourBridge

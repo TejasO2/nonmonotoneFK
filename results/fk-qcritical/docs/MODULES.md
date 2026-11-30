@@ -679,6 +679,8 @@ order. Read the actual imports when editing.
 
 | `RecurrentScaleContact` | General mutual independence of pairwise-disjoint finite-support events under arbitrary infinite products, instantiated for separated horizontal translates of the true scaleContactCylinder. Second Borel–Cantelli gives full-mass infinitely recurring actual bounded four-arm blocks at every N and all scales, with unbounded-index ae form. No fixed-root infinite arm, coexistence mass, uniform RSW or Harris/Kesten. |
 
+| `SourceDetourBridge` | Exact iff between no exterior path joining distinct finite-box vertices and canonical exterior partition=freeBoundary, with normalized law equality, downward stability, eventual-limit and cofinal selection bridges. q≥1 actual free/source/wired stochastic sandwiches on same exteriors and weak limits. Real square/wide instantiations with new genuine primal wide source embedding; two-open-spoke nonclosed boundary stays free. No automatic detour-free, q<1 sandwich or source singleton. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

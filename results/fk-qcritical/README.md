@@ -369,6 +369,7 @@ theorem whose name resembles a result in the paper.
 
 - [Common high-param source specification](docs/HIGH-PARAMETER-SOURCE-FAMILY.md): every actual source FK law at supercritical p and 4(1-p)<1 has ae at-most-one and belongs to every compatible source-DLR convention, giving exact family/class equality across conventions. Strong singleton is equivalent to common exterior-tail trims, which remain unproved; shared membership is not law equality.
 - [Recurrent bounded alternating contacts](docs/RECURRENT-SCALE-CONTACT.md): genuine finite-support mutual independence and separated grid blocks give full-mass infinitely recurring actual bounded arms at each N and across all scales. Spatially separated finite contacts only; no fixed infinite arm, coexisting cluster probability, uniform RSW or Harris/Kesten claim.
+- [Detour-sensitive source/free bridges](docs/SOURCE-DETOUR-BRIDGE.md): exact source partition=free iff no external path connects distinct box vertices; normalized law equality and eventual/cofinal bridges follow. Separate q≥1 free/source/wired sandwiches retain all detours, and real two-open-spoke boundary stays free despite nonclosedness. No automatic detour-free or q<1 sandwich claim.
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

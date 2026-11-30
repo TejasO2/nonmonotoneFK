@@ -855,8 +855,16 @@ proving almost-sure infinitely recurring bounded alternating arms at each
 finite scale and all scales jointly. It is a recurrence of separated finite
 boxes, not positive coexistence, fixed infinite arms, or RSW.
 
-Current release check: **9,683 build jobs**, **5,731 audited declarations**, and
-**553 documented FK modules**.
+The [detour-sensitive source bridge](results/fk-qcritical/docs/SOURCE-DETOUR-BRIDGE.md)
+identifies exactly when the canonical external-component source partition is
+free, then derives normalized law equality and cofinal/eventual comparison.
+It also gives same-exterior free–source–wired comparisons for $q\ge1$ and an
+actual nonclosed two-spoke boundary that remains free. Detour-freeness is an
+explicit additional geometric hypothesis, not a consequence inferred from
+any uniqueness or percolation statement.
+
+Current release check: **9,684 build jobs**, **5,755 audited declarations**, and
+**554 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

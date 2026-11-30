@@ -2406,3 +2406,33 @@ The bonds in the different bounded contacts are not asserted connected to
 each other or to one fixed infinite cluster. This is not positive mass of
 `CriticalCoexistence`, a fixed infinite arm, uniform RSW, Harris/Kesten or
 $p_c=1/2$. See [the recurrent-contact guide](RECURRENT-SCALE-CONTACT.md).
+
+
+## The exact detour-sensitive source/free bridge
+
+`FK.SourceDetourBridge` proves that the canonical external-component
+partition of a genuine embedded finite box is `freeBoundary` exactly iff no
+`closeInside`-open path joins distinct box-vertex labels. The equivalence is
+direct and permits infinitely many open exterior edges. The normalized global
+conditional law is therefore exact free on that same exterior, and closing
+edges preserves the condition.
+
+Eventual detour-freeness yields equality of source and constant-free weak
+limits and of limit existence; frequent detour-freeness selects a genuine
+strictMono cofinal subsequence with exact pointwise law equality. These
+consequences are obtained from explicit eventual/frequent geometric inputs,
+not from nonpercolation or DLR membership. They do not discard omitted
+cofinal stages gratuitously.
+
+Independently, for $1\le q$ and $0<p<1$ the module gives full measurable
+increasing-event free/source/wired sandwiches on the same exteriors and three
+appropriately converging weak-limit sequences. No $q<1$ order is inferred,
+and none of these limits is manufactured from nothing.
+
+Genuine primal wide-rectangle source data are also constructed and used in
+the exact bridge. On the actual one-bond unit-square grid, opening west and
+east spokes leaves two open boundary edges but no southwestern/southeastern
+detour. Hence a nonclosed source boundary still has exact free partition and
+$\operatorname{prime}(q,p)$ all-open mass. This broadens, and does not repeat,
+the prior three-sided detour obstruction. Arbitrary-source singleton and
+full Theorem 5.1 remain unproved. See [the detour-bridge guide](SOURCE-DETOUR-BRIDGE.md).
