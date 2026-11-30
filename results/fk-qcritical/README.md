@@ -430,6 +430,8 @@ theorem whose name resembles a result in the paper.
 
 - [Anchored block upper density](docs/ANCHORED-BLOCK-DENSITY.md): exact shift-invariant upper orbit frequency, stationarity integrals, reverse Fatou and first moment give a.e. μA≤upper frequency under ergodicity. Positive anchored seeds above pc have frequency at least their mass; no convergence, disjoint arms or coarse percolation.
 
+- [Open/empty FK region with exact residual](docs/OPEN-REGION.md): dominant-left-open whole-component selection is sealed/free; normalized component/mixture interchange holds exactly, and independent joint closure gives residual (1/3)²=1/9. Coefficient-one cylinder bound and zero defect are proved, with nonzero residual explicitly blocking any vanishing-uniqueness inference. Finite model only.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

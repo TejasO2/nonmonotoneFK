@@ -761,6 +761,8 @@ order. Read the actual imports when editing.
 
 | `AnchoredBlockDensity` | Orbit visit frequency is measurable and exactly shift-invariant via adjacent Birkhoff-sum errors ≤n^-1. Stationarity and bounded reverse Fatou give μA≤∫limsup frequency; first moment/ergodicity give μA≤upper frequency a.e., positive for μA>0. Anchored fixed seed above pc has lower frequency bound equal own mass. No convergence/disjoint arms/coarse percolation. |
 
+| `OpenRegion` | Select whole left summand if dominant e0 open, else empty; proved sealed/free and exact singleton enclosure. Actual disjoint-sum left FK restriction and independent product–join rectangles make nonenclosure product of both closed masses. Shared-latent q=p=1/2 FK mixture gets exact adaptive interchange, residual 1/9, coefficient-one cylinder bound and zero defect/nonzero residual. Finite model, no vanishing/equality theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

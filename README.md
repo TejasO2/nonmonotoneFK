@@ -1008,8 +1008,10 @@ Two more checked packages add [exterior first-height caps](results/fk-qcritical/
 
 The next checked package, [AnchoredBlockDensity](results/fk-qcritical/docs/ANCHORED-BLOCK-DENSITY.md), proves almost surely $\mu(A)\le L(f,A,x)$ for the upper orbit frequency under any measure-preserving ergodic transformation, using adjacent-average bounds, finite-time stationarity, reverse Fatou and a first-moment lemma. Applied to the fixed anchored seed above ordinary $p_c$, its actual positive Bernoulli mass lower-bounds its upper frequency along every nonzero grid translation. This is upper density without a frequency limit, arm disjointness or block percolation.
 
-Current release check: **9,726 build jobs**, **6,411 audited declarations**, and
-**594 documented FK modules**.
+The latest checked package, [OpenRegion](results/fk-qcritical/docs/OPEN-REGION.md), instantiates the quantitative residual estimate on a real shared-latent normalized finite FK model. Selecting the whole left summand only when the dominant left edge is open is proved sealed/free and exactly interchangeable. Since both independent left coordinates must close to defeat enclosure and each has mass $1/3$, the exact component and mixed residuals are $1/9$. Zero interchange defect and positive residual are both proved; no vanishing-residual, candidate equality, infinite-volume or Theorem 5.1 conclusion is made.
+
+Current release check: **9,727 build jobs**, **6,425 audited declarations**, and
+**595 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -3231,3 +3231,21 @@ surely. Above ordinary pc, a deterministic anchored seed has upper translation
 frequency lower-bounded by its actual positive Bernoulli mass along every nonzero
 grid vector. This is not full density, separation, joining or coarse percolation.
 See [the density guide](ANCHORED-BLOCK-DENSITY.md).
+
+
+## Exact residual 1/9 for a random sealed/free FK region
+
+`FK.OpenRegion` selects the entire left summand when dominant e0 is open and the
+empty region otherwise. It proves sealing and freeness, with singleton enclosure
+exactly at dominant e0 open. Actual disjoint-sum FK restriction and independent
+product–join rectangles identify failed singleton enclosure with two closed left
+coordinates.
+
+At the existing q=p=1/2 shared-latent three-component model, componentwise
+normalized FK factorization gives exact component and mixed interchange under
+this new region. Both left closed masses are 1/3 in every latent regime, so the
+component and mixed residuals are exactly 1/9. The resulting coefficient-one
+left-open cylinder bound is explicit, global interchange defect is zero, and the
+residual is nonzero. Hence this discharges a genuine finite instantiation but
+does not satisfy residual-vanishing, identify full marginals, or prove general
+Theorem 5.1. See [the open-region guide](OPEN-REGION.md).

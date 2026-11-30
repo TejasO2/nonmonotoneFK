@@ -61,3 +61,12 @@ source singleton, phase window or critical threshold. No approximate-mixture
 extension or numbered paper theorem is claimed. See the underlying
 [dependent stopped mixture](DEPENDENT-STOPPED-MIXTURE.md) and
 [stopped FK assembly](STOPPED-FK-ASSEMBLY.md).
+
+## A genuine FK region residual: exactly 1/9
+
+The follow-up [OpenRegion](OPEN-REGION.md) instantiates the residual calculation
+on the shared-latent three-component normalized FK model with a whole-left/empty
+region selected by the dominant left edge. The region is sealed/free, exact
+component and mixed interchange hold, and the singleton nonenclosure mass is
+$(1/3)^2=1/9$. This is a real nonzero example with zero interchange defect, not
+a vanishing-residual uniqueness construction.
