@@ -4425,3 +4425,13 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_partitionFunction
 #print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_fkPMF_apply
 #print axioms FK.PlaneTopology.GridRectangleCellRepair.global_dualRestriction_componentCount
+
+/-! ## Classical source uniqueness and every compatible convention -/
+#print axioms FK.SourceUniqueness.globalAtMostOne_of_nonPercolating
+#print axioms FK.SourceUniqueness.externallySupportedOn_sourceBoundaryClasses
+#print axioms FK.SourceUniqueness.mem_sourceDLRMeasures_of_mem_sourceFKMeasures_of_globalAtMostOne
+#print axioms FK.SourceUniqueness.mem_sourceDLRMeasures_of_mem_sourceFKMeasures_of_nonpercolating
+#print axioms FK.SourceUniqueness.sourceDLRMeasures_eq_singleton_of_sourceFKMeasures_singleton
+#print axioms FK.SourceUniqueness.sourceFKMeasures_singleton_and_freeCoherent_of_nonpercolating_upper_all
+#print axioms FK.SourceUniqueness.sourceFKMeasures_singleton_and_freeCoherent_of_zero_percolationProb_upper_all
+#print axioms FK.SourceUniqueness.sourceFKMeasures_singleton_and_freeCoherent_of_lt_criticalProb

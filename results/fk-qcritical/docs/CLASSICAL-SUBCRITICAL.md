@@ -136,15 +136,41 @@ root-independence to obtain product nonpercolation. This includes the paper's
 $\theta_o(p_c)=0$, without any strict inequality below $p_c$ or any AG input.
 The strict theorem above is a direct consequence of this general statement.
 
+## DLR membership for every compatible source convention
+
+The follow-up `FK.SourceTheorem19` completes the arbitrary-source-boundary
+support bridge. If a nonreflexively merged pair had an endpoint whose star was
+entirely internal, `HasSourceBoundaryClass` would force that pair to be
+reflexive. Hence the source boundary class itself supplies the required
+exterior witnesses and the nested outer-stage close applies directly.
+
+Consequently `mem_sourceDLRMeasures_of_mem_sourceFKMeasures_of_globalAtMostOne`
+gives actual all-finite-region DLR membership for every source-FK member under
+almost-sure global at-most-one. The three
+`sourceFKMeasures_singleton_and_freeCoherent_*` variants then upgrade the
+classical singleton results to both `SourceFKMeasures = {μ}` and
+`SourceDLRMeasures Φ = {μ}` for **every** compatible `SourceConvention`.
+
+These are the source statement of Proposition 1.8(2) and the classical
+Theorem 1.9, including the allowed zero-$\theta$ critical case. The source
+structure's finite-FK compatibility and the merge/separate geometric boundary
+conditions are precisely retained, rather than allowing arbitrary raw setoids.
+[The completed guide](SOURCE-THEOREM-19.md) records the bridge and parameter
+scope. It does not discharge the enhanced window or the arbitrary-dominant
+conditional assumptions of Theorems 1.10 and 5.1.
+
 ## Exact limits of the result
 
-The all-$q$ classical source-family result is not an enhanced critical-window
-or an arbitrary-convention theorem. The strict and critical inputs are exactly
+The all-$q$ classical source-family result does not extend beyond ordinary
+percolation to arbitrary non-source or noncoherent boundary assignments. The strict and critical inputs are exactly
 as displayed; nonpercolation at unit rate is not automatic on an infinite
 graph. No conclusion goes beyond $p_c$ or derives $\theta(p_c)=0$ from other
 assumptions. Nor does it prove general AG, Theorem 1.4 or 1.10, an arbitrary
 common-dominant Theorem 5.1, a planar/supercritical theorem, or strong
 uniqueness for arbitrary non-source boundary conventions.
+
+The follow-up `FK.SourceTheorem19` contributes eight further fully checked
+principal declarations for the same classical source program.
 
 The 24 principal declarations across the two branch modules, the all-$q$
 assembly, the nonpercolating-upper wrapper and the all-parameter endpoint

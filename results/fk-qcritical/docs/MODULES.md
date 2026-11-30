@@ -543,6 +543,8 @@ order. Read the actual imports when editing.
 | `BlockResampling` | Exact arbitrary finite-block FK conditional weight law, likelihood balance, exterior factorization, positive conditional block floor and quantitative actual DLR pattern insertion at interior $q,p$. Fixed finite-block scope only; floor is not asserted exhaustion-uniform. |
 | `GridRectangleCellRepair` | Arbitrary finite rectangular primal grids with explicit F2 cellular sphere and verified normalized spherical FK duality, plus exterior-wired distinct-cell model with actual whole-grid primal/dual embeddings and exact normalized mass transport. No translated cofinal family, external-equation (12) or global uniqueness conclusion. |
 
+| `SourceTheorem19` | Exterior-support bridge from actual source boundary classes, source Proposition 1.8(2) with all-region DLR membership for every member of the source family under global at-most-one, and classical strong-uniqueness singleton in every compatible source convention. Ordinary-upper nonpercolating, zero-$(\theta)$ and strict-$p_c$ regimes; not enhanced or Thm 1.10/1.11. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

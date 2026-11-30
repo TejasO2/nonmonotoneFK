@@ -334,6 +334,15 @@ proved at every bounded rate. The unit-rate family is exactly the all-open
 singleton; its nonpercolation is only used when genuinely assumed. Enhanced
 windows and non-source conventions remain outside this scope.
 
+The subsequent [source Proposition 1.8(2) and Theorem 1.9 completion](results/fk-qcritical/docs/SOURCE-THEOREM-19.md)
+now proves the actual exterior-support bridge for arbitrary source-boundary
+schedules. Consequently, every source-family member with almost-sure global
+at-most-one belongs to every compatible geometric source convention, and the
+classical source singleton is also the unique DLR law for each such convention.
+This handles the allowed zero-$\theta$ critical case as well as strict
+$\max(p,p')<p_c$, without an enhanced window or arbitrary raw non-source
+setoids. No FKG inference is needed, including for $q<1$.
+
 The [continuous arc transport package](results/fk-qcritical/docs/CONTINUOUS-REPARAMETRIZATION.md)
 proves segment-range coverage by an intermediate-value argument and transports
 exact carriers/actual faces through range-preserving Jordan parametrizations,
@@ -474,8 +483,8 @@ proves the explicit F2 cellular sphere, normalized spherical dual and exact
 exterior-wired whole-grid model for all positive rectangle dimensions. It does
 not yet construct translated/cofinal windows or global dual uniqueness.
 
-Current release check: **9,596 build jobs**, **4,250 audited declarations**, and
-**466 documented FK modules**.
+Current release check: **9,597 build jobs**, **4,258 audited declarations**, and
+**467 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
