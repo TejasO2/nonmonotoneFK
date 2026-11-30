@@ -36,5 +36,7 @@ exactly compatible, not merely morally related.
 
 This module does not itself prove weak convergence of `upperLaw`, nonpercolation
 of source weak limits, a source uniqueness theorem, general AG or an enhanced FK
-phase. Those belong to the later source-window composition, which can now use a
-real device package instead of an unmatched `D.Scycle` premise.
+phase within this device module alone. The subsequent
+[actual source weak-limit window](CACTUS-SOURCE-WINDOW.md) now performs that
+composition for the constructed cactus; all-source-DLR and general enhanced
+conclusions remain separate.

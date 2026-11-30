@@ -311,6 +311,7 @@ import FK.CactusShift
 import FK.CactusGeometry
 import FK.CactusDeactivationShift
 import FK.CactusSourceDevices
+import FK.CactusSourceWindow
 import FK.GraphConnectionTransport
 import FK.NestedStageConnection
 import FK.StageEscapeGeometry
@@ -476,6 +477,7 @@ import FK.QuasiTransitiveOrbitCover
 import FK.QuasiTransitiveTrace
 import FK.NonexchangeableClosedFrontier
 import FK.RectangleExternalDuality
+import FK.StageDualLimits
 import FK.ConnectedTrifurcationCore
 import FK.TerminalForest
 import FK.SparseTileAssembly

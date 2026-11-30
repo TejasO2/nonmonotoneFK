@@ -1407,3 +1407,23 @@ deactivation-set match. This closes the source-device compatibility gap for
 that model. The upper-law/source weak-limit nonpercolation and uniqueness steps
 remain separate; no general FK phase follows merely from matching devices.
 See [the cactus source-device guide](CACTUS-SOURCE-DEVICES.md).
+
+## Actual cactus source weak-limit window and external dual convergence
+
+`FK.CactusSourceWindow` uses the exact canonical `Scycle = Set.range baseEdge`
+to connect the proved global deactivation shift, the analytic upper-law window
+and Proposition 4.2 domination. At shared interior `p,q` it proves a positive
+`pc0 + δ'` window in which every cactus source weak limit has zero global
+percolation and zero percolation at every root. This is a completed model-
+specific weak-limit result, not an all-source-DLR, uniqueness, general graph or
+full enhanced main-phase theorem. See
+[the cactus source-window guide](CACTUS-SOURCE-WINDOW.md).
+
+`FK.StageDualLimits` proves injective global rectangle labelling and constructs
+a genuine `BoxExhaustion`, reindexes normalized free-primal/exterior-wired-dual
+laws at the actual dual parameter, and transports arbitrary-exterior conditional
+weak limits to the dual configuration. Strong uniqueness on that constructed
+dual exhaustion does identify the primal limit, but is retained as an input.
+The source does not assert finite-law projectivity, arbitrary boundary
+conventions, strong dual uniqueness or Theorem 1.11. See
+[the stage dual-limit guide](STAGE-DUAL-LIMITS.md).

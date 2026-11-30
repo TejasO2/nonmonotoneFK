@@ -587,6 +587,9 @@ order. Read the actual imports when editing.
 | `FixedClumpBurtonKeane` | Constructed-count composition: TrifurcationBoxEvent nullity for every translation-invariant probability measure, and ThreeInfiniteClusters nullity with finite-pattern insertion tolerance; all-automorphism corollary. Not full at-most-one or an FK instance. |
 | `CactusSourceDevices` | Genuine Husimi cactus SourceEnhancementDevices with definitive Scycle=range baseEdge, Dcycle=triangleDevice, real packed star and direct cycle fields, plus matching global DeactivationShift. Source upper-law/weak-limit assembly remains separate. |
 
+| `CactusSourceWindow` | Upper-law zero-window from actual global cactus deactivation plus true canonical device/Proposition 4.2 domination, yielding global and root-uniform nonpercolation for every interior cactus source weak limit. Not all source DLR laws, uniqueness, general FK phase or q>=1. |
+| `StageDualLimits` | Injective global rectangular labels and actual BoxExhaustion, exact free-primal/exterior-wired finite duality at dualParameter, arbitrary-exterior conditional weak-limit transport and dual-uniqueness identification. Not law projectivity, arbitrary boundary conventions or supplied dual uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

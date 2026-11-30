@@ -556,10 +556,18 @@ described, without identifying the fixed event with the older square event.
 A separate [cactus source-device construction](results/fk-qcritical/docs/CACTUS-SOURCE-DEVICES.md)
 now supplies the actual `SourceEnhancementDevices` package with
 `Scycle = Set.range baseEdge`, exactly matching the proved cactus deactivation
-shift. The source upper-law and full enhanced phase require later assembly.
+shift. Its [source weak-limit window](results/fk-qcritical/docs/CACTUS-SOURCE-WINDOW.md)
+now proves global and root-uniform nonpercolation for the interior cactus
+weak-limit family. All-source-DLR uniqueness and the general enhanced FK phase
+remain separate.
 
-Current release check: **9,625 build jobs**, **4,909 audited declarations**, and
-**495 documented FK modules**.
+For rectangular duality, [the actual stage dual limits](results/fk-qcritical/docs/STAGE-DUAL-LIMITS.md)
+construct a global `BoxExhaustion` and transport free-primal/exterior-wired-dual
+conditional weak limits at the exact dual parameter. This is genuine external
+convergence, not arbitrary-convention projectivity or supplied dual uniqueness.
+
+Current release check: **9,627 build jobs**, **4,940 audited declarations**, and
+**497 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
