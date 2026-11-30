@@ -1006,8 +1006,10 @@ Two further packages close additional honest windows. [SourceDualExactWindow](re
 
 Two more checked packages add [exterior first-height caps](results/fk-qcritical/docs/FIRST-CROSSING-EXTERIOR-CAP.md), whose three explicitly box-disjoint bonds have exact $p^3$ stratum and union mass with modified realizations and a true four-edge closed walk, and [finite-level two-rate iteration](results/fk-qcritical/docs/AG-TWO-RATE-ITERATION.md), whose actual class extinction is the least nonnegative generating-map fixed point and actual survival is greatest among fixed points bounded by one. Neither closes an RSW, unique-supercritical or paper-main-theorem gap.
 
-Current release check: **9,725 build jobs**, **6,401 audited declarations**, and
-**593 documented FK modules**.
+The next checked package, [AnchoredBlockDensity](results/fk-qcritical/docs/ANCHORED-BLOCK-DENSITY.md), proves almost surely $\mu(A)\le L(f,A,x)$ for the upper orbit frequency under any measure-preserving ergodic transformation, using adjacent-average bounds, finite-time stationarity, reverse Fatou and a first-moment lemma. Applied to the fixed anchored seed above ordinary $p_c$, its actual positive Bernoulli mass lower-bounds its upper frequency along every nonzero grid translation. This is upper density without a frequency limit, arm disjointness or block percolation.
+
+Current release check: **9,726 build jobs**, **6,411 audited declarations**, and
+**594 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

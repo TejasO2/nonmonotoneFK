@@ -428,6 +428,8 @@ theorem whose name resembles a result in the paper.
 - [Exterior first-height caps](docs/FIRST-CROSSING-EXTERIOR-CAP.md): three explicit roof/riser bonds avoid the whole selected box, yielding p³ Bernoulli factorization for capped strata and their exact sum/conditional laws, plus actual length-four cap walk and a patched nonvacuity example. No simple-cycle, RSW, FK or general random-contour independence claim.
 - [Two-rate finite-level extinction iteration](docs/AG-TWO-RATE-ITERATION.md): actual class/root extinction recursions and monotone limits identify level extinction with the generating map from zero. Actual extinction is the least nonnegative fixed point; survival is greatest among fixed points bounded by one. No supercritical uniqueness or closed-form survival.
 
+- [Anchored block upper density](docs/ANCHORED-BLOCK-DENSITY.md): exact shift-invariant upper orbit frequency, stationarity integrals, reverse Fatou and first moment give a.e. μA≤upper frequency under ergodicity. Positive anchored seeds above pc have frequency at least their mass; no convergence, disjoint arms or coarse percolation.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

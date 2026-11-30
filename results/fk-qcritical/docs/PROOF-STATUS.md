@@ -3214,3 +3214,20 @@ nonnegative fixed point. Complementing gives greatest actual survival among
 fixed points bounded above by one; supercritical all-extinct remains possible.
 Root infinite-time equations are included. No closed-form survival, rate, FK or
 grid theorem is claimed. See [the iteration guide](AG-TWO-RATE-ITERATION.md).
+
+
+## Upper-frequency lower bound for anchored blocks
+
+`FK.AnchoredBlockDensity` defines actual orbit visit card/n and its limsup in
+ENNReal. Two Birkhoff-sum identities bound adjacent averages by one another plus
+n⁻¹, giving exact invariance of upper frequency. Measure preservation makes each
+nonzero finite-time average's integral μA; bounded reverse Fatou supplies
+μA≤∫upperFrequency. A first-moment lemma gives this inequality on positive mass,
+and ergodicity upgrades its invariant set to full measure. No pointwise limit is
+assumed.
+
+Every positive event consequently has positive upper orbit frequency almost
+surely. Above ordinary pc, a deterministic anchored seed has upper translation
+frequency lower-bounded by its actual positive Bernoulli mass along every nonzero
+grid vector. This is not full density, separation, joining or coarse percolation.
+See [the density guide](ANCHORED-BLOCK-DENSITY.md).

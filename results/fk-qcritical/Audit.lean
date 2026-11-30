@@ -6586,3 +6586,13 @@ import FK.ExteriorMarkov
 #print axioms Ultra.TwoRateIteration.rootSurvival_fixed
 #print axioms Ultra.TwoRateIteration.rootExtinction_fixed
 #print axioms Ultra.TwoRateIteration.clusterSurvival_isGreatest
+#print axioms FK.AnchoredBlockDensity.OrbitVisitCount
+#print axioms FK.AnchoredBlockDensity.OrbitVisitFrequency
+#print axioms FK.AnchoredBlockDensity.OrbitUpperFrequency
+#print axioms FK.AnchoredBlockDensity.orbitUpperFrequency_comp
+#print axioms FK.AnchoredBlockDensity.lintegral_orbitVisitAverage_succ
+#print axioms FK.AnchoredBlockDensity.ae_measure_le_orbitUpperFrequency_of_ergodic
+#print axioms FK.AnchoredBlockDensity.ae_orbitUpperFrequency_pos_of_ergodic
+#print axioms FK.AnchoredBlockDensity.ae_measure_le_fixedAnchoredBlockAt_upperFrequency
+#print axioms FK.AnchoredBlockDensity.ae_fixedAnchoredBlockAt_upperFrequency_pos
+#print axioms FK.AnchoredBlockDensity.SquareGrid.exists_fixedAnchoredBlockAt_positiveUpperFrequency_percolation

@@ -759,6 +759,8 @@ order. Read the actual imports when editing.
 | `FirstCrossingExteriorCap` | Three distinct explicit cap bonds above each selected attachment top dart avoid all attachment-box edges, giving exact stratum∩cap mass μ(A_i)p³, capped first-height p³ sum and conditional p³ identities, plus actual length-four closed cap walk. Patched topTwoOnly nonvacuity. Deterministic selected supports, not general contour independence/RSW. |
 | `AGTree.TwoRateIteration` | Actual class finite-level survival/extinction obeys offspring counts (2,2),(3,1); root (3,2). Level extinction is the nth iterate from the zero vector, monotone to actual cluster extinction and the least nonnegative fixed point of explicit two-type map; class survival is greatest among fixed points e≤1. No nonzero uniqueness formula, FK or grid result. |
 
+| `AnchoredBlockDensity` | Orbit visit frequency is measurable and exactly shift-invariant via adjacent Birkhoff-sum errors ≤n^-1. Stationarity and bounded reverse Fatou give μA≤∫limsup frequency; first moment/ergodicity give μA≤upper frequency a.e., positive for μA>0. Anchored fixed seed above pc has lower frequency bound equal own mass. No convergence/disjoint arms/coarse percolation. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

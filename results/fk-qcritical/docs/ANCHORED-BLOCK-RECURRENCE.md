@@ -43,3 +43,12 @@ percolation. Different translated arms may overlap and complete certificates
 are neither separated nor joined. There is no adaptive product formula,
 Følner count, FK/source/DLR conclusion, RSW or critical threshold identity.
 See the underlying [anchored block limit](ANCHORED-BLOCK-LIMIT.md).
+
+## Quantitative upper-frequency strengthening
+
+The follow-up [AnchoredBlockDensity](ANCHORED-BLOCK-DENSITY.md) proves more than
+Poincaré recurrence: under measure-preserving ergodicity, the event's mass is an
+almost-sure lower bound on its upper orbit frequency. Adjacent-average errors
+and bounded reverse Fatou avoid assuming pointwise Birkhoff convergence. The
+square-grid anchored seed therefore has positive upper frequency at least its
+Bernoulli mass. No frequency limit, disjoint arms or block percolation follows.
