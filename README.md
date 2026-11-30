@@ -398,9 +398,14 @@ stopped values are $2/3$ and retains exact defect $1/8$. It explicitly computes
 all attained/null fibres and the likelihood ratio producing a fair open fibre,
 while proving that global history weighting is an additional condition. This
 sharpens the missing joint-kernel input without proving or refuting Theorem 5.1.
+The follow-up [analytic stopped-kernel layer](results/fk-qcritical/docs/JOINT-STOPPED-KERNEL.md)
+now proves a genuine reverse joint filtration with actual Markov fibres and
+cofinal cylinder equalities whenever the joint stopped conditionals agree.
+This removes an analytic gap while leaving that DLR-specific agreement itself
+explicitly unproved.
 
-Current release check: **9,572 build jobs**, **3,897 audited declarations**, and
-**442 documented FK modules**.
+Current release check: **9,573 build jobs**, **3,929 audited declarations**, and
+**443 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

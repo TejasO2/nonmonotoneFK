@@ -767,3 +767,20 @@ weights. This is a local likelihood correction, not a global history-mixture
 or DLR theorem; another explicit condition remains for global recovery. All
 68 declarations were rebuilt and audit to the standard three axioms. See
 [the stopped-selection guide](STOPPED-SELECTION.md).
+
+## Joint stopped filtration and cofinal marginal equality
+
+`FK.JointStoppedKernel` now supplies the analytic joint stopping layer that
+those obstructions require. It retains the full dominant coordinate, computes
+later regions from it, and masks both candidates inside the region, yielding a
+genuinely antitone stopped filtration. `condExpKernel` provides normalized
+Markov fibres and exact `comp_trim` disintegration, proving the kernel masses
+are the actual joint conditional probabilities. Reverse convergence to the
+infimum history follows, and measurable increasing cofinal regions give
+cylinder equality once the support is enclosed. The final theorem concludes
+that the two exact candidate marginals agree on every finite-support cylinder
+when the genuine joint stopped conditionals agree there. This requires no
+product/order/tail assumption. It is not general Theorem 5.1 because that
+agreement is still an explicit model-specific input, not derived from DLR
+closures or unconditional frontier geometry. See
+[the joint-kernel guide](JOINT-STOPPED-KERNEL.md).

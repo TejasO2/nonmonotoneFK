@@ -4042,3 +4042,37 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedRegion.ConditionallyIndependentObstruction.selectedOpenLaw_eq_fairLaw
 #print axioms FKLimit.JointStoppedRegion.ConditionallyIndependentObstruction.selectedOpenJointWeight_eq_fair_mul_fair
 #print axioms FKLimit.JointStoppedRegion.ConditionallyIndependentObstruction.original_marginal_history_mixture_iff
+
+/-! ## Genuine joint stopped filtration, kernel and cofinal limit -/
+#print axioms FKLimit.JointStoppedKernel.Triple
+#print axioms FKLimit.JointStoppedKernel.mask
+#print axioms FKLimit.JointStoppedKernel.mask_apply_of_mem
+#print axioms FKLimit.JointStoppedKernel.mask_apply_of_not_mem
+#print axioms FKLimit.JointStoppedKernel.mask_mask_of_subset
+#print axioms FKLimit.JointStoppedKernel.measurable_mask
+#print axioms FKLimit.JointStoppedKernel.measurableSet_mem_randomRegion
+#print axioms FKLimit.JointStoppedKernel.firstMasked
+#print axioms FKLimit.JointStoppedKernel.secondMasked
+#print axioms FKLimit.JointStoppedKernel.measurable_firstMasked
+#print axioms FKLimit.JointStoppedKernel.measurable_secondMasked
+#print axioms FKLimit.JointStoppedKernel.history
+#print axioms FKLimit.JointStoppedKernel.advance
+#print axioms FKLimit.JointStoppedKernel.measurable_advance
+#print axioms FKLimit.JointStoppedKernel.history_advance
+#print axioms FKLimit.JointStoppedKernel.stoppedSigma
+#print axioms FKLimit.JointStoppedKernel.measurable_history
+#print axioms FKLimit.JointStoppedKernel.stoppedSigma_le
+#print axioms FKLimit.JointStoppedKernel.measurable_history_later_of_le
+#print axioms FKLimit.JointStoppedKernel.stoppedSigma_antitone
+#print axioms FKLimit.JointStoppedKernel.stoppedKernel
+#print axioms FKLimit.JointStoppedKernel.stoppedKernel_isMarkov
+#print axioms FKLimit.JointStoppedKernel.stoppedIndexMeasure
+#print axioms FKLimit.JointStoppedKernel.stoppedKernel_comp_trim
+#print axioms FKLimit.JointStoppedKernel.tendsto_ae_condExp_indicator_stoppedSigma
+#print axioms FKLimit.JointStoppedKernel.firstEvent
+#print axioms FKLimit.JointStoppedKernel.secondEvent
+#print axioms FKLimit.JointStoppedKernel.measureReal_jointCylinder_eq_of_eventuallyEq_stoppedCondExp
+#print axioms FKLimit.JointStoppedKernel.measureReal_jointCylinder_eq_of_stoppedCondExp_eq_on_support
+#print axioms FKLimit.JointStoppedKernel.stoppedKernel_real_ae_eq_condExp
+#print axioms FKLimit.JointStoppedKernel.CofinalJointStoppedAgreement
+#print axioms FKLimit.JointStoppedKernel.probabilityMeasure_eq_of_cofinalJointStoppedAgreement
