@@ -1647,3 +1647,20 @@ parameter, so equality at the unknown critical point is not silently assumed.
 This completes a genuine discrete uniqueness window, not the general enhanced
 supercritical phase or overall Theorem 1.11. See
 [the crossed-DLR uniqueness guide](CROSSED-FREE-DLR-UNIQUENESS.md).
+
+## Quadrilateral attachment and one-column signed rotations
+
+`FK.SignedCellAttachment` provides a separate inductive supplement to the
+completed direct rectangle family. It constructs a quadrilateral attachment to
+any non-loop edge with an explicit local dart permutation/inverse, exact
+`Option R.Face` quotient via unchanged old-face lifts and a first-hit splice, and
+Euler/connectedness preservation for `RotationSphere`. Flip-compatible graph
+isomorphisms transport rotations, face quotients and spheres exactly.
+
+On the real rectangular model, an explicit one-edge base and top-cell attachment
+step reindex to `rectanglePrimal 0 (n+1)`. The complete source/target boundary
+cases establish signed data for every one-cell-wide rectangle. This is a genuine
+generic attachment and `m=0` result only. It does not claim a second all-`m,n`
+family, strict-interior coverage, an infinite FK law, Theorem 1.11, or any AG or
+enhanced phase step. Those obligations remain as listed above. See
+[the attachment guide](SIGNED-CELL-ATTACHMENT.md).

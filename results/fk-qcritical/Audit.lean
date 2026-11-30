@@ -5439,3 +5439,15 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.lt_criticalProb_of_first_moment
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.stageDualCross_dlr_eq_singleton_of_first_moment
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.stage_free_primal_limit_of_first_moment
+#print axioms FK.PlaneTopology.SignedCellAttachment.FaceAttachment.sphere
+#print axioms FK.PlaneTopology.SignedCellAttachment.FaceAttachment.faceEquiv
+#print axioms FK.PlaneTopology.SignedCellAttachment.FaceAttachment.card_face
+#print axioms FK.PlaneTopology.SignedCellAttachment.Reindex.sphere
+#print axioms FK.PlaneTopology.SignedCellAttachment.Reindex.faceEquiv
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.baseData
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.stepData
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.data
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.sphere
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.faceEquiv
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.faceEquiv_signedDualSource
+#print axioms FK.PlaneTopology.SignedCellAttachment.SignedColumn.faceEquiv_signedDualTarget

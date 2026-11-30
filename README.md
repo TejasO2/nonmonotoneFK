@@ -645,8 +645,14 @@ completes nonemptiness and uniqueness on the actual changing-face exhaustion for
 identifies arbitrary-exterior primal limits. This is a genuine discrete unique
 window, not a general enhanced/supercritical phase or finished Theorem 1.11.
 
-Current release check: **9,647 build jobs**, **5,254 audited declarations**, and
-**517 documented FK modules**.
+The supplementary [quadrilateral attachment and one-column construction](results/fk-qcritical/docs/SIGNED-CELL-ATTACHMENT.md)
+proves a generic non-loop cell attachment with exact face quotient, sphere and
+flip-reindexing, then signed one-cell-wide `rectanglePrimal 0 n` rotations for
+every `n`. This is independent of the completed direct all-rectangle family and
+has no enhanced/FK-phase claim.
+
+Current release check: **9,648 build jobs**, **5,266 audited declarations**, and
+**518 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -317,6 +317,8 @@ theorem whose name resembles a result in the paper.
 
 - [Canonical crossed free-DLR uniqueness](docs/CROSSED-FREE-DLR-UNIQUENESS.md): weak orientation-aligned nesting and Choquet plus prime-compactness give full nonempty singleton of the changing-face class for prime-subcritical parameters, and arbitrary-exterior primal identification. Not general enhanced phase.
 
+- [Quadrilateral attachment and one-column rotations](docs/SIGNED-CELL-ATTACHMENT.md): exact face-quotient attachment and flip-reindexing give supplementary inductive signed data for every `rectanglePrimal 0 n`. This one-column (`m=0`) result does not replace the complete all-rectangle family and has no FK phase, strict-interior or general-width claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

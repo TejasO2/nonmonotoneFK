@@ -510,3 +510,4 @@ import FK.ProperInfiniteResidual
 import FK.NonexchangeableInfiniteResidual
 import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed
+import FK.SignedCellAttachment
