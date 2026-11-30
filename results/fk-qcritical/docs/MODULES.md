@@ -771,6 +771,10 @@ order. Read the actual imports when editing.
 
 | `FirstCrossingExteriorSimpleCycle` | The cap's four-edge closed walk is a genuine IsCycle: explicit detour has four pairwise-distinct vertices and base edge excluded from its three detour edges via exhaustive Sym2 cases. Both top-dart orientations and every capped first-height realization covered. Existing p³ mass unchanged; no RSW/FK/main-theorem statement. |
 
+
+| `RepeatedOpenRegion` | Select whole left when ANY dominant left edge is open else empty, sealed/free; whole nonempty finite support enclosure has exact same trigger. At stage n actual normalized n-free-one-edge FK with latent exterior gives each all-closed (1/3)^n, joint/latent residual (1/9)^n, zero defect. Enclosed masses exact; all supported-cylinder discrepancies/residuals→0 across growing finite graphs, not fixed-space candidate equality or DLR. |
+| `SourceDualScaledAxisWindow` | Uses Peierls pc≤sqrt(168/169) to enlarge all-source dual exact-one to 3p'<1 and scaled sqrt<1-p'. Single p'≤1/339 sufficient; q=1/2 formula 2p/(1+p) gives whole 0<p≤1/677 singleton primal nonpercolation and dual exact-one, including endpoint where old sqrt169/170 hypothesis is false. No dual FK/DLR identity. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

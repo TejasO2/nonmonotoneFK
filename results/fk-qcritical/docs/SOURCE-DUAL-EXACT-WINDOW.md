@@ -52,3 +52,12 @@ Theorem 1.11, or other numbered main theorem is supplied. See
 [reverse planar uniqueness](DUAL-GLOBAL-UNIQUENESS.md),
 [general source dual domination](GENERAL-SOURCE-HIGH-WINDOW.md), and
 [nonbacktracking first moments](PC-PRED.md).
+
+## Scaled-axis strengthening and a new explicit interval
+
+The follow-up [SourceDualScaledAxisWindow](SOURCE-DUAL-SCALED-AXIS-WINDOW.md)
+replaces the Peierls threshold by $\sqrt{168/169}$ and supplies the single
+$p'\le1/339$ sufficient condition. At $q=1/2$, the exact prime formula gives
+$0<p\le1/677$ throughout the primal singleton/nonpercolation and dual exact-one
+phase. The endpoint has $p'=1/339$, and the older $\sqrt{169/170}$ hypothesis is
+proved false there, so the improvement is substantive.

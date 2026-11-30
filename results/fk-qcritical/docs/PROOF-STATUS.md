@@ -3316,3 +3316,34 @@ all three exterior detour edges, with reverse orientation handled separately.
 top-dart orientation, and every capped first-height realization contains one.
 The previous p³ mass theorem is unchanged and no RSW, FK or criticality assertion
 is added. See [the simple-cycle guide](FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md).
+
+
+## Repeated open FK regions have vanishing residual
+
+`FK.RepeatedOpenRegion` builds any-open/empty whole-left sealed/free regions.
+Every left label is enclosed if any trigger opens, enclosing every nonempty
+finite left support exactly as by a singleton. Failure of enclosure requires
+both candidates to be all-left-closed. Actual sigmaDisjointSum FK factorization
+gives each such mass (1/3)^n; independent joins and shared-latent averaging
+leave exact residual (1/9)^n.
+
+Normalized component interchange is proved and the shared mixture has zero
+interchange defect. Enclosed masses agree exactly and every arbitrary left-
+supported cylinder has discrepancy at most (1/9)^n, tending to zero. These
+limits explicitly use growing finite graphs and labels; no fixed-space measure
+equality, exterior cylinder, infinite-volume DLR or full Theorem 5.1 follows.
+See [the repeated-region guide](REPEATED-OPEN-REGION.md).
+
+## Scaled-axis Peierls bound transports into the all-source dual phase
+
+`FK.SourceDualScaledAxisWindow` proves all-source dual exact-one with
+3p'<1 and sqrt(168/169)<1-p', using the known upper nonpercolation and lower
+existence decomposition. The separator sqrt(168/169)<338/339 makes the single
+prime≤1/339 condition sufficient, including 3prime<1 automatically.
+
+On q=1/2, prime=2p/(1+p), so every 0<p≤1/677 satisfies it. The package combines
+the existing primal singleton/nonpercolation theorem with actual dual exact-one
+across this closed range, including p=1/677 with prime=1/339; the old sqrt(169/170)
+hypothesis is proved false there. No dual FK/DLR identification, sharp curve,
+coexistence or main-theorem statement is added. See
+[the scaled-axis source-dual guide](SOURCE-DUAL-SCALED-AXIS-WINDOW.md).

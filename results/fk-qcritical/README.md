@@ -440,6 +440,9 @@ theorem whose name resembles a result in the paper.
 
 - [Simple first-height exterior cap cycles](docs/FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md): explicit detour vertices are pairwise distinct and base edge excluded from all cap edges, so the previous closed 4-walk is now a genuine IsCycle in either top-dart orientation and every capped realization. No change to the p³ mass formula, RSW or criticality.
 
+- [Repeated FK regions with vanishing residual](docs/REPEATED-OPEN-REGION.md): n independent free one-edge FK triggers give exact all-closed (1/3)^n per candidate and residual (1/9)^n before/after latent mixing, exact interchange and zero defect. Every nonempty finite left-support residual and arbitrary supported-cylinder discrepancy tends to zero across growing finite models. No fixed-space equality or infinite-volume DLR.
+- [Scaled-axis all-source dual window](docs/SOURCE-DUAL-SCALED-AXIS-WINDOW.md): replacing Peierls by sqrt(168/169) strengthens all-source dual exact-one. Single prime≤1/339 window; at q=1/2 this covers 0<p≤1/677 with primal singleton/nonpercolation and dual exact-one, including endpoint where old sqrt169/170 hypothesis is false. No dual FK/DLR identification.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

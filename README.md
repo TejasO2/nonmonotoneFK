@@ -1018,8 +1018,10 @@ The new [AlternatingZeroOne](results/fk-qcritical/docs/ALTERNATING-ZERO-ONE.md) 
 
 The subsequent [FirstCrossingExteriorSimpleCycle](results/fk-qcritical/docs/FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md) proves that each capped attachment really contains an `IsCycle` of length four, not just a closed walk. The three-edge detour has four pairwise-distinct vertices and the horizontal base is shown absent from its edges in either dart orientation. This strengthens deterministic geometry while leaving the exact $p^3$ Bernoulli mass identity, RSW and phase obligations unchanged.
 
-Current release check: **9,731 build jobs**, **6,468 audited declarations**, and
-**599 documented FK modules**.
+Two checked extensions address open routes. [RepeatedOpenRegion](results/fk-qcritical/docs/REPEATED-OPEN-REGION.md) uses $n$ independent normalized one-edge FK triggers to make exact nonenclosure $(1/9)^n$, preserving exact component/mixed interchange and zero defect. Left-supported residuals and cylinder discrepancies then tend to zero across growing finite models, not one fixed space. [SourceDualScaledAxisWindow](results/fk-qcritical/docs/SOURCE-DUAL-SCALED-AXIS-WINDOW.md) transports the stronger scaled-axis Peierls bound into all-source dual exact-one and proves the whole $0<p\le1/677$ phase interval at $q=1/2$, with primal singleton/nonpercolation. The endpoint's $p'=1/339$ falsifies the old $\sqrt{169/170}$ hypothesis, certifying genuine extension rather than repackaging.
+
+Current release check: **9,733 build jobs**, **6,505 audited declarations**, and
+**601 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

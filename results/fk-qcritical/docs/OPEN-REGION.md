@@ -57,3 +57,12 @@ infinite-volume DLR, source singleton or Theorem 5.1 conclusion follows. The two
 full mixed candidate marginals remain distinct. See the general
 [quantitative stopped mixture](QUANTITATIVE-STOPPED-MIXTURE.md) and the
 [dependent mixed FK model](DEPENDENT-STOPPED-MIXTURE.md).
+
+## Repeated triggers with vanishing residual
+
+The follow-up [RepeatedOpenRegion](REPEATED-OPEN-REGION.md) replaces one trigger
+by $n$ independent free one-edge FK components and selects the whole left graph
+when any trigger opens. Exact sigma-disjoint factorization and candidate joins
+make residual $(1/9)^n$, with zero defect. Arbitrary left-supported cylinder
+discrepancies then tend to zero across growing graph types. It still does not
+construct fixed-space equality or infinite volume.
