@@ -2356,3 +2356,30 @@ This is not an arbitrary exhaustion, arbitrary source-boundary, or whole
 `SourceFKMeasures` theorem. It does not bypass the source/free detour
 obstruction, prove an AG window, infer general unit totals, or establish
 Harris/Kesten. See [the wide-exhaustion guide](WIDE-RECTANGLE-GEOMETRY.md).
+
+
+## Exact common high-parameter source specification
+
+`FK.HighParameterSourceFamily` uses the all-source exact-one theorem at
+$0<q<1$, $\operatorname{criticalProb}<p$ and $4(1-p)<1$ to give almost-sure
+`GlobalAtMostOne` for **every** actual source-FK member. Source Proposition
+1.8(2) thus puts every source law, including arbitrary source weak-limit
+branches, in every compatible geometric all-region source-DLR class.
+
+Together with the reverse union membership this establishes genuine set
+equality
+$$
+
+ SourceFKMeasures=SourceDLRMeasures\;Φ,
+$$
+
+for every compatible $\Phi$, hence equality across all such conventions. The
+fixed wide singleton law also belongs to their common class.
+
+Within that framework, equality to `highPrimalStageLaw` is proved equivalent
+to equality of exterior-tail trims, and source-family singleton is equivalent
+to all source members sharing that trim with the selected law. These
+equivalence results are not tail-agreement or uniqueness proofs. The finite
+source/free detour obstruction is neither denied nor bypassed pointwise.
+No enhanced window, full Theorem 1.10/1.11 or $\operatorname{criticalProb}=1/2$
+follows. See [the common-class guide](HIGH-PARAMETER-SOURCE-FAMILY.md).

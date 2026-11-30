@@ -842,8 +842,15 @@ sequence convergence for $4(1-p)<1$ through exact rectangle duality and strict
 reindexing into the square crossed-DLR class. This remains one fixed free
 exhaustion, not arbitrary-source uniqueness.
 
-Current release check: **9,681 build jobs**, **5,714 audited declarations**, and
-**551 documented FK modules**.
+The [high-param common source specification](results/fk-qcritical/docs/HIGH-PARAMETER-SOURCE-FAMILY.md)
+identifies the entire `SourceFKMeasures` family with every compatible
+all-region source-DLR class in the supercritical first-moment regime. All
+such DLR classes are set-equal, and the wide free-limit member belongs to the
+common class. Strong uniqueness is reduced exactly to agreement of the
+exterior-tail trims; that agreement remains unproved.
+
+Current release check: **9,682 build jobs**, **5,724 audited declarations**, and
+**552 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

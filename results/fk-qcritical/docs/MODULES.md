@@ -675,6 +675,8 @@ order. Read the actual imports when editing.
 
 | `WideRectangleGeometry` | Actual fixed 2k×4k-cell rectangular boxes at (-k,-2k) with edge/face nesting, cofinality and genuine source-supported exterior-wired dual data. Exact arbitrary-m,n duality and strict-subsequence restriction to the original square crossed-DLR class prove convergence of every arbitrary-exterior constant-free sequence to highPrimalStageLaw at q<1 and 4(1-p)<1, with nonempty singleton and optional supercritical count-one. Not arbitrary exhaustion or source uniqueness. |
 
+| `HighParameterSourceFamily` | At 0<q<1, supercritical p and 4(1-p)<1, every actual source FK member has ae GlobalAtMostOne and belongs to every compatible geometric all-region source-DLR class. Hence literal SourceFKMeasures equals each such SourceDLRMeasures class and all those conventions agree as sets. Eq to selected highPrimalStageLaw iff common exterior tail; source singleton iff all source tail trims agree. Not actual law/tail agreement or pc=1/2. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

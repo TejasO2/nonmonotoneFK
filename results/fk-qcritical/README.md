@@ -367,6 +367,7 @@ theorem whose name resembles a result in the paper.
 - [Scale-bounded alternating contacts](docs/SCALE-CONTACT-CERTIFICATE.md): genuine one-box primal/dual arms with positive finite cylinder mass ≥2^{-(4N+10)} and one exact-one infinite-contact witness at every scale. Witness membership is existential; no positive coexistence mass, uniform RSW or Harris/Kesten claim.
 - [Countable-carrier dominant uniqueness](docs/COUNTABLY-SUPPORTED-DOMINATOR.md): intersect reverse-martingale good sets across countably many adaptive exhaustions, then choose closed subsequences to prove pairwise source-DLR equality and strong singleton forms from countable full-mass nonpercolating dominants. Not arbitrary-dominant Theorem 5.1.
 
+- [Common high-param source specification](docs/HIGH-PARAMETER-SOURCE-FAMILY.md): every actual source FK law at supercritical p and 4(1-p)<1 has ae at-most-one and belongs to every compatible source-DLR convention, giving exact family/class equality across conventions. Strong singleton is equivalent to common exterior-tail trims, which remain unproved; shared membership is not law equality.
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
