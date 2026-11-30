@@ -797,6 +797,8 @@ order. Read the actual imports when editing.
 
 | `PcSquareEight` | Depth-bounded self-avoiding-code DFS gives exactly 4067 for each incoming direction, checking all collision in predecessor/endpath incl 4-/6-/8-closures. Generic Nodup coverage gives Arm_{8k+1}≤4p(4067p^8)^k, pc≥1769/5000=0.3538 and source singleton for 4067 upperRate^8, including q=1/2,p=1769/8231 beyond six-block test. No connective-constant/sharp pc/main theorem. |
 
+| `PcSquareSixExponent` | Fills all residue distances from six-block bound: Arm_n≤4p*r^floor((n-1)/6), then ordinary exponential Kρ^n with ρ=(543p^6)^(1/6), K=max(1,4p/r). Diamond-level point-to-point paths yield Kρ^|x| and finite χ≤K(∑z ρ^|z|)^2. Every source-FK law under 543*upperRate^6<1 inherits via upper domination/q=1, no new DLR singleton. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

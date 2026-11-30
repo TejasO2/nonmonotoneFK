@@ -461,6 +461,8 @@ theorem whose name resembles a result in the paper.
 
 - [Eight-block square-lattice first moments](docs/PC-SQUARE-EIGHT.md): depth-bounded DFS computes exactly 4067 collision-free codes per incoming direction and actual whole-path coverage gives Arm_{8k+1}≤4p(4067p^8)^k. pc≥1769/5000=0.3538; actual source singleton when 4067*upperRate^8<1, including q=1/2,p=1769/8231 outside six-block test. No connective-constant or sharp threshold.
 
+- [Six-block exponential decay and finite susceptibility](docs/PC-SQUARE-SIX-EXPONENT.md): all residue classes get Kρ^n with r=543p^6, ρ=r^(1/6) and K=max(1,4p/r). Point-to-point ∈ diamond arms gives Kρ^|x|, finite χ≤K(∑z ρ^|z|)^2. Every actual source-FK law at 543*upperRate^6<1 inherits the same decay/summability by upper domination, not new DLR uniqueness.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

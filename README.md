@@ -1036,8 +1036,10 @@ Two new packages complete previously open analytic scopes. [ApproximateStoppedMi
 
 A genuine longer-block refinement now follows in [PcSquareEight](results/fk-qcritical/docs/PC-SQUARE-EIGHT.md). A depth-bounded collision-free DFS computes exactly **4067** codes for each incoming unit direction, with actual `Nodup` coverage through predecessor and endpoint. This gives $Arm_{8k+1}\le4p(4067p^8)^k$ and $p_c\ge1769/5000=0.3538$, another strictly stronger first-moment lower bound. The full source singleton/nonpercolation window relaxes to $4067\,upperRateNN^8<1$; at $q=1/2,p=1769/8231$, prime is $1769/5000$ and the preceding six-block test fails. No critical identity or endpoint result is inferred.
 
-Current release check: **9,744 build jobs**, **6,631 audited declarations**, and
-**612 documented FK modules**.
+The next analytic extension, [PcSquareSixExponent](results/fk-qcritical/docs/PC-SQUARE-SIX-EXPONENT.md), fills all residue classes of the six-block estimate and proves an ordinary sixth-root exponential bound with explicit prefactor. Graph-distance/diamond-level containment produces point-to-point exponential decay and finite susceptibility bounded by the product of two integer geometric series. The same statements hold for every actual source-FK law in the strict six-block upper-rate window, using the literal upper comparison and exact $q=1$ identification without introducing new source uniqueness.
+
+Current release check: **9,745 build jobs**, **6,643 audited declarations**, and
+**613 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

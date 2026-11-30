@@ -607,3 +607,4 @@ import FK.CrossCapRiserFork
 import FK.ApproximateStoppedMixture
 import FK.AlternatingFixedPoint
 import FK.PcSquareEight
+import FK.PcSquareSixExponent

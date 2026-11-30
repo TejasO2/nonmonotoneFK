@@ -3498,3 +3498,22 @@ in the same window, and the actual source singleton theorem transfers to
 prime=1769/5000 and the six-block criterion fails, so the full source family
 singleton is genuinely new. No connective-constant, sharp pc, endpoint or longer-
 block conclusion is claimed. See [the eight-block guide](PC-SQUARE-EIGHT.md).
+
+
+## Six-block exponential connectivity and finite susceptibility
+
+`FK.PcSquareSixExponent` first handles all residue classes: Arm_n≤4p*r^⌊(n-1)/6⌋
+with r=543p^6. Writing n=6k+(j+1), j<6 gives a real sixth-root bound
+Arm_n≤max(1,4p/r)*ρ^n with ρ=(543p^6)^(1/6). Distance zero and small-p nonuniformity
+are explicitly allowed.
+
+Level changes per unit edge force every origin-to-x connection into the arm at
+its diamond level, giving pointwise Kρ^|x|. Two integer geometric series imply
+finite summability and the explicit bound K(∑z ρ^|z|)^2. This is finite real
+susceptibility, not a higher cluster moment or expectation theorem.
+
+For any q>0 p<1 with 543*upperRate^6<1, every actual source-FK member inherits
+these pointwise and aggregate conclusions via the literal upper comparison for
+q≠1 and the exact Bernoulli identification q=1. No new source singleton, sharp pc,
+correlation length, enhanced/RSW or main paper result is added. See
+[the exponent guide](PC-SQUARE-SIX-EXPONENT.md).

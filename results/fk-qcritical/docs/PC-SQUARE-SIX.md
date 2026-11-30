@@ -73,3 +73,13 @@ $4p(4067p^8)^k$ and improve the critical lower bound to $1769/5000=0.3538$.
 At $q=1/2,p=1769/8231$, actual prime is $1769/5000$, so there is a new source
 singleton while the previous six-block criterion fails. No critical identity or
 endpoint result is added.
+
+## All-distance decay and finite susceptibility
+
+The continuation [PcSquareSixExponent](PC-SQUARE-SIX-EXPONENT.md) fills all
+residue classes, proving an ordinary sixth-root exponential bound rather than a
+subsequence-only arm bound. Point-to-point connection events are contained in the
+corresponding diamond-level arms, giving finite susceptibility and an explicit
+product of two geometric series. Upper Bernoulli domination transports the same
+pointwise and aggregate bounds to every actual source-FK law inside the six-block
+window, including $q=1/2,p=7/33$ when its proved arithmetic premise is supplied.
