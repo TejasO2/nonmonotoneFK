@@ -443,3 +443,4 @@ import FK.UpperProfilePeriodization
 import FK.GridCellularRectangleObstruction
 import FK.ExteriorSeparatedTrifurcation
 import FK.BernoulliShift
+import FK.SquarePatchedEncounterObstruction

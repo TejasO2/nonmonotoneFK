@@ -800,6 +800,18 @@ while still retaining root-transitivity, all-automorphism invariance, insertion
 tolerance and the actual multi-centre marked-count bound. No forest or
 Bernoulli ergodicity is constructed. See [the square-window guide](FOLNER-SQUARE-GRID.md).
 
+**The raw patched-encounter marked-count argument is itself obstructed on Z²,**
+not merely unfinished. `FK.BurtonKeane.SquareEncounterObstruction` constructs
+genuine all-scale three-way rays at every grid vertex in all-open, hence empty-
+patch encounters. The all-open marked count is exactly $(2n+1)^2$,
+contradicting every uniform zero-density sequence, every affine bound, the
+standard $8n+4$ bound and the actual boundary-card bound. All-open has one
+infinite cluster, so this is not contradictory to Burton–Keane. It means the
+public three-cluster wrapper **cannot be instantiated on gridGraph with this
+marker**, even though its conditional statement remains valid. A replacement
+must impose exterior-separated geometry or prove a different support/mean-
+parameter argument. See [the exact density obstruction](SQUARE-ENCOUNTER-OBSTRUCTION.md).
+
 `FK.UpperProfilePeriodization` produces an actual stationary ordered coupling
 whose lower marginal is ordinary Bernoulli$(p)$ and whose upper marginal is an
 explicit stationary average. Singleton enhancement is strict under nonempty

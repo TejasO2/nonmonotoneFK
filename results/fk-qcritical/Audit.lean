@@ -4162,3 +4162,12 @@ import FK.ExteriorMarkov
 #print axioms FK.BernoulliShift.SquareGrid.ergodic_eastTranslation_percolation
 #print axioms FK.BernoulliShift.SquareGrid.measure_eq_zero_or_one_of_eastInvariant
 #print axioms FK.BernoulliShift.SquareGrid.measure_exactlyTwoInfiniteClusters_eq_zero_percolation
+
+/-! ## Quadratic-density obstruction for patched-encounter markers -/
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.threeWayArms_grid_allOpen
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.patchedEncounterAt_grid_allOpen
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.markedCount_grid_allOpen
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.not_square_zero_density_bound_patchedEncounterAt
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.not_square_affine_bound_patchedEncounterAt
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.not_square_perimeter_bound_patchedEncounterAt
+#print axioms FK.BurtonKeane.SquareEncounterObstruction.not_square_boundary_bound_patchedEncounterAt

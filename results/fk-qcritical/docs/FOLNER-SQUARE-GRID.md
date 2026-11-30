@@ -40,9 +40,14 @@ bound. None of those is derived from the window construction.
 
 ## Remaining obligations
 
-The central geometry remains to produce a configuration-dependent multi-centre
-encounter forest satisfying one of those bounds. Edge translations and their
-ergodicity are likewise not constructed here, and no cluster-count constancy
-or new $q\ne1$ assertion is made. Ordinarily at most one cluster is not proved
-from these analytic windows alone. All 19 declarations across both modules
+The central geometry requires more than a configuration-dependent multi-centre
+forest: the follow-up [actual-grid density obstruction](SQUARE-ENCOUNTER-OBSTRUCTION.md)
+proves that every vertex has patched arms at every scale in the all-open
+configuration, with marked count $(2n+1)^2$. Thus no such zero-density, affine
+or square-boundary bound for this patched event exists at all. A viable
+replacement requires genuine exterior-cluster separation or an explicitly
+proved support/a.e. argument, not merely routine forest pruning. Edge
+translations are proved separately in `FK.BernoulliShift`; there is still no
+cluster-count constancy, no new $q\ne1$ assertion, and no closed ordinary-BK
+conclusion. All 19 declarations across both modules
 pass the standard-three-axiom audit at default Lean 4.35 heartbeats.

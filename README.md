@@ -420,9 +420,15 @@ compiled an abandoned worker's explicit [Bernoulli east-shift ergodicity proof](
 on the actual square grid. It gets general wandering-coordinate ergodicity,
 all constant product laws, and zero probability of exactly two clusters at
 interior rates; this does not establish the separate three-cluster theorem.
+A new [actual-grid encounter-density obstruction](results/fk-qcritical/docs/SQUARE-ENCOUNTER-OBSTRUCTION.md)
+further proves that all-open supplies genuine all-scale arms at every vertex,
+making the patched marked count quadratic rather than sublinear. Thus that
+particular Følner marker cannot be instantiated on Z² at all; exterior-separated
+geometry or a different analytic support is required. This is not a
+Burton–Keane counterexample.
 
-Current release check: **9,580 build jobs**, **4,007 audited declarations**, and
-**450 documented FK modules**.
+Current release check: **9,581 build jobs**, **4,014 audited declarations**, and
+**451 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
