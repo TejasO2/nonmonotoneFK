@@ -1024,8 +1024,10 @@ The new [AnchoredBlockSeparatedPairs](results/fk-qcritical/docs/ANCHORED-BLOCK-S
 
 The next package, [RiserTower](results/fk-qcritical/docs/RISER-TOWER.md), uses fresh riser coordinates proved disjoint from both the attachment box and the original cap to construct arbitrary finite exterior continuations. Exact Bernoulli independence gives $p^n$ joint and already-capped conditional masses, including for the enlarged event, with explicit injective tower paths and positive nonvacuity. This is a finite supported joining extension, not an infinite arm or uniform RSW estimate.
 
-Current release check: **9,735 build jobs**, **6,534 audited declarations**, and
-**603 documented FK modules**.
+The new [SourceDualDLRIdentification](results/fk-qcritical/docs/SOURCE-DUAL-DLR-IDENTIFICATION.md) establishes true dual/source membership for a selected family, rather than only a dual phase comparison. For $4(1-r)<1$ and low primal $p=\operatorname{dualParameter}(q,r)$, every source law dualizes exactly to `highPrimalStageLaw(q,r)` after low-primal singleton uniqueness and a rigorously cancelled $(-1,-1)$ double-cross translation. The pushforward therefore belongs to compatible high source-DLR/source-FK classes, and is exact-one when the additional Peierls inequality holds. At $q=1/2,r=999/1001$, the primal rate is exactly $1/1000$. Arbitrary high-source uniqueness and tail agreement remain open.
+
+Current release check: **9,736 build jobs**, **6,544 audited declarations**, and
+**604 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -61,3 +61,13 @@ $p'\le1/339$ sufficient condition. At $q=1/2$, the exact prime formula gives
 $0<p\le1/677$ throughout the primal singleton/nonpercolation and dual exact-one
 phase. The endpoint has $p'=1/339$, and the older $\sqrt{169/170}$ hypothesis is
 proved false there, so the improvement is substantive.
+
+## A selected case of true dual source-DLR identification
+
+The follow-up [SourceDualDLRIdentification](SOURCE-DUAL-DLR-IDENTIFICATION.md)
+goes beyond mass and domination in the low-primal singleton window
+$p=\operatorname{dualParameter}(q,r)$. Every such source law has actual dual
+pushforward exactly the selected high law and is therefore in compatible high
+source-DLR/source-FK classes. The double-cross translation and its cancellation
+are proved. The broader non-identification scope above still applies to the
+other source laws and regimes; no general dual identification is inferred.

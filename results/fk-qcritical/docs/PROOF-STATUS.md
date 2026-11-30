@@ -3380,3 +3380,23 @@ length n+1, length n, or length n+1 including the original riser, including n=0.
 All bounds are finite-support only: p^n tends to zero, so no infinite arm,
 uniform joining probability, RSW, FK/DLR or main-theorem implication is claimed.
 See [the riser-tower guide](RISER-TOWER.md).
+
+
+## Genuine selected dual/source-DLR identification
+
+`FK.SourceDualDLRIdentification` gives a new phase membership step rather than
+another comparison. For 0<q<1 and high r with 4(1-r)<1, assigning primal rate
+p=dualParameter(q,r) makes the selected crossed law a real low source member and
+low source family a singleton. Hence EVERY low source law actually equals that
+crossed law. Dualizing forward twice yields the diagonal translation (-1,-1),
+which is cancelled by the proved selected high law's translation invariance.
+The map is therefore exactly highPrimalStageLaw.
+
+Consequently every low primal source law's actual forward dual belongs to every
+compatible high-rate SourceDLR class and the high source-FK family. Low source
+compactness realizes the theorem. With extra sqrt(169/170)<r it has almost-sure
+GlobalExactlyOne; q=1/2,r=999/1001 computes low p=1/1000 as an explicit combined
+instance. This is only the selected low-primal singleton image, not arbitrary
+high-source uniqueness or tail agreement, finite-rectangle assembly, general
+strong planar uniqueness or Theorem 1.11. See
+[the selected identification guide](SOURCE-DUAL-DLR-IDENTIFICATION.md).

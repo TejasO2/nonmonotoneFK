@@ -47,3 +47,12 @@ FK/source/DLR class, tail agreement, strong uniqueness outside that class,
 critical threshold identity, endpoint positivity, Harris–Kesten, RSW or
 Theorem 1.11 is asserted. See the preceding
 [source dual exact-one window](SOURCE-DUAL-EXACT-WINDOW.md).
+
+## From a phase inequality to actual dual class membership
+
+In a related selected low-primal window, the further
+[SourceDualDLRIdentification](SOURCE-DUAL-DLR-IDENTIFICATION.md) identifies the
+actual forward dual with `highPrimalStageLaw` using low-primal singleton
+uniqueness and the explicit $(-1,-1)$ double-cross translation. It therefore has
+true high source-DLR/FK membership, not merely the exact-one phase above. The
+new explicit point is $q=1/2,r=999/1001$, with low $p=1/1000$.

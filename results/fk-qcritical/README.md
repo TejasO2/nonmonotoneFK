@@ -447,6 +447,8 @@ theorem whose name resembles a result in the paper.
 
 - [Cap post-processing with arbitrary finite riser towers](docs/RISER-TOWER.md): fresh risers avoid attachment box and cap, giving exact conditional/joint p^n mass after the already capped event, actual simple vertical paths of lengths n/n+1, and positive explicit examples at interior p. No uniform-in-n bound, infinite arm or RSW.
 
+- [Selected true dual/source-DLR identification](docs/SOURCE-DUAL-DLR-IDENTIFICATION.md): in the complementary first-moment window, every source law at low p=dualParameter q r dualizes exactly to highPrimalStageLaw q r. Low source singleton plus double-cross translation and invariance give real high source-DLR/FK membership, with exact-one under additional Peierls inequality and explicit q=1/2,r=999/1001. Still not arbitrary high uniqueness or tail agreement.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

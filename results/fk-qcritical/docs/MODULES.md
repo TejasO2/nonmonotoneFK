@@ -779,6 +779,8 @@ order. Read the actual imports when editing.
 
 | `RiserTower` | Finite fresh risers above a cap are injective and disjoint from its attachment box/original cap. Exact unconditional and already-capped joint/conditional mass p^n with nonvacuity discharged. Explicit injective tower vertices give IsPath of length n, or n+1 including original riser, every n including zero. Finite supports only; p^n decays, no infinite arm/RSW. |
 
+| `SourceDualDLRIdentification` | For 0<q<1, 4(1-r)<1, low p=dualParameter q r has source singleton by prime-subcriticality. Every low source μ dualizes exactly to highPrimalStageLaw q r after explicit double-cross translation (-1,-1) and its invariance; hence genuine membership in compatible high source-DLR/FK. Peierls sqrt gives dual exact-one; explicit q=1/2,r=999/1001 vs p=1/1000. Not arbitrary high uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
