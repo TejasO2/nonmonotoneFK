@@ -576,6 +576,9 @@ order. Read the actual imports when editing.
 
 | `WeightedResidualReverse` | Exact selected-plus-ordinary residual identity, `≤2 μ(Cᶜ)` posterior error, full-mass conditional recovery, two-family/source and joint-tail wrappers, plus complete selected stopped-history mixture. Requires real full-mass exhaustion and vanishing selected-posterior deviation; not Theorem 5.1. |
 
+| `GridDualExteriorAssembly` | Split-region restrictions, extremal enclosing rectangles/right exterior cuts, full rectangular split windows and four adjacency lifts, strict-vertex pair cofinality through metric dual exhaustion, yielding genuine GlobalAtMostOne from dual nonpercolation plus explicit arbitrary rectangular rotation/face/coverage data. Those finite data remain unconstructed; not Theorem 1.11. |
+| `DisjointTrifurcationClumps` | Construct finite internally open-connected genuine trifurcation hulls, select a positive fixed clump type, sparse pairwise-disjoint translates, induced-window separated arms and simultaneous terminal branching via actual FixedClumpTileData. Marked clumpTileEvent differs from older Følner event; adapter/count remains. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

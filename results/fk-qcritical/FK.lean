@@ -450,6 +450,7 @@ import FK.SquarePatchedEncounterObstruction
 import FK.ArbitraryGridTranslation
 import FK.GridSquareCellRepair
 import FK.GridSquareSplitWindow
+import FK.GridDualExteriorAssembly
 import FK.DominoAssembly
 import FK.CombEncounter
 import FK.PeriodizedMeanObstruction
@@ -476,6 +477,7 @@ import FK.RectangleExternalDuality
 import FK.ConnectedTrifurcationCore
 import FK.TerminalForest
 import FK.SparseTileAssembly
+import FK.DisjointTrifurcationClumps
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual

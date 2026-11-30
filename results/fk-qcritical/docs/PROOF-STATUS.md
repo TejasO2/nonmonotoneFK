@@ -1340,3 +1340,29 @@ mixture before adding the ordinary residual. The FK closed-stage/full-mass
 exhaustion and model-specific vanishing posterior deviation remain genuine
 unconstructed inputs, so this is not Theorem 5.1 or source-DLR uniqueness. See
 [the residual recovery guide](WEIGHTED-RESIDUAL-REVERSE.md).
+
+## Cofinal split assembly and constructed disjoint clumps
+
+`FK.GridDualExteriorAssembly` proves the exhaustion side of the exterior-forced
+planar argument: restriction of genuine split windows, extremal rectangles with
+an actual outside right neighbour, all four adjacency lifts, region exterior
+cuts, and strict-vertex containment of any two primal vertices through the real
+metric dual closed-boundary exhaustion. It concludes genuine `GlobalAtMostOne`
+from dual nonpercolation together with explicitly supplied arbitrary
+`RotationSphere`s, exact face equivalences/endpoints and exterior-avoiding
+coverage. Those rectangular finite-window data remain unconstructed; the empty-
+strict-interior square/domino examples do not instantiate them, so this is not
+unconditional Theorem 1.11. See
+[the exterior assembly guide](GRID-DUAL-EXTERIOR-ASSEMBLY.md).
+
+`FK.DisjointTrifurcationClumps` constructs finite internally open-preconnected
+genuine trifurcation hulls, fixed positive-mass clump witnesses, sparse pairwise-
+disjoint translations and actual induced-window boundary arms, including
+`FixedClumpTileData` and simultaneous terminal branching. Restricting first to an
+ambient open cluster preserves all three incidence separations; first-exit
+attachments avoid the original roots and retain finite support. This resolves
+the previously missing finite connected-clump geometry. Its event is the fixed
+`clumpTileEvent D`, not the earlier `squareTileTrifurcationEvent N`, and this
+file does not perform the event-reindexed count or Følner normalization. Burton–
+Keane therefore remains open pending that probabilistic adapter. See
+[the disjoint-clump guide](DISJOINT-TRIFURCATION-CLUMPS.md).

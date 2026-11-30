@@ -534,8 +534,16 @@ tend to one and complete positive-stage stopped-history mixtures. Full-mass
 closed-stage exhaustion and vanishing posterior deviation remain explicit FK
 inputs; this does not complete Theorem 5.1.
 
-Current release check: **9,618 build jobs**, **4,815 audited declarations**, and
-**488 documented FK modules**.
+Two further checked packages now add the [cofinal exterior planar assembly](results/fk-qcritical/docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md)
+and [constructed disjoint trifurcation clumps](results/fk-qcritical/docs/DISJOINT-TRIFURCATION-CLUMPS.md).
+The first proves genuine GlobalAtMostOne from dual nonpercolation plus arbitrary
+rectangular rotation/face/coverage data, which remain unconstructed. The second
+constructs connected fixed clumps, sparse disjoint translations and finite arm
+data; its fixed-clump event still needs reindexing and Følner normalization, so
+neither Theorem 1.11 nor Burton–Keane is complete.
+
+Current release check: **9,620 build jobs**, **4,876 audited declarations**, and
+**490 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

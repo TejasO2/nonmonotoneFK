@@ -279,6 +279,9 @@ theorem whose name resembles a result in the paper.
 
 - [Weighted residual recovery](docs/WEIGHTED-RESIDUAL-REVERSE.md): exact selected/residual identities, a `2μ(Cᶜ)` error bound and full-mass recovery for two distinct candidate stage families, plus complete stopped-history mixtures. Almost-sure exhaustion and vanishing posterior deviation remain open.
 
+- [Cofinal exterior planar assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md): split restriction, extremal exterior cuts, full rectangular representations and strict-pair cofinality through real dual exhaustion. Arbitrary rotation/face/coverage data remain explicit inputs; no unconditional uniqueness.
+- [Disjoint connected trifurcation clumps](docs/DISJOINT-TRIFURCATION-CLUMPS.md): constructed positive fixed clumps, sparse disjoint translations, induced-window separated arms and simultaneous branching. The distinct clumpTileEvent still needs count/Følner reindexing; not Burton–Keane.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
