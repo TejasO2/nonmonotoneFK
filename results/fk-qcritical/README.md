@@ -453,6 +453,9 @@ theorem whose name resembles a result in the paper.
 
 - [Exact high-source dual preimage](docs/HIGH-SOURCE-DUAL-PREIMAGE.md): the actual inverse image of low SourceFKMeasures is exactly {highPrimalStageLaw}, by low identification plus diagonal translation injectivity and reverse selected membership. High dual-compatible laws form a singleton; full high uniqueness is equivalent to every high dual being low source, still missing. Not arbitrary tail agreement.
 
+- [Scaled-axis dual source-DLR phase](docs/SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md): low-prime singleton plus selected identification puts every low source dual in high source-DLR/FK, and sqrt(168/169)<r adds actual exact-one. At q=1/2,r=338/339 the low rate is 1/677 and compatible DLR/FK membership is new, while old sqrt169/170 fails. No arbitrary high uniqueness or tail agreement.
+- [Cross-cap forks](docs/CROSS-CAP-RISER-FORK.md): left/right fresh risers are mutually disjoint and avoid cap/box, exact conditional fork p^(m+n), and an actual simple path length m+1+n between branch tips, coexisting with cap's simple four-cycle. Finite supports only; no infinite arm or normalized FK.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

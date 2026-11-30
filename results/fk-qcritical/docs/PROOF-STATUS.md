@@ -3438,3 +3438,23 @@ missing condition that every high source law has actual dual in the low source
 family. That clause is still unresolved, and no arbitrary-high tail agreement or
 bounded-rectangle transport is asserted. See
 [the dual preimage guide](HIGH-SOURCE-DUAL-PREIMAGE.md).
+
+
+## Scaled dual source-DLR identification and a cross-cap fork
+
+`FK.SourceDualScaledDLRIdentification` combines exact low-prime singleton
+nonpercolation with the actual selected dual identification. Under
+4(1-r)<1 every low source law dualizes into both high source-DLR and source-FK;
+scaled-axis Peierls also gives GlobalExactlyOne. At q=1/2,r=338/339 its low
+primal is 1/677, adding DLR/FK to the old explicit phase endpoint while the
+older sqrt(169/170) hypothesis is false. See
+[the scaled identification guide](SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md).
+
+`FK.CrossCapRiserFork` proves distinct fresh left/right riser supports,
+including separation from complete capped support, with exact three-piece
+mass p^(3+m+n) and conditional fork mass p^(m+n). The cross-branch event is
+increasing and positive, and its support cardinalizes exactly. Reverse-left/roof/
+right gives an actual IsPath between branch tips, with distinct vertical lines
+and no duplicate roof point; the genuine four-cycle also remains. Only finite
+supported joining, not increasing capped history, disjoint infinite arms, RSW
+or normalized FK is claimed. See [the cross-cap guide](CROSS-CAP-RISER-FORK.md).

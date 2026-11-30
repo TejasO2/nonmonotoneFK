@@ -53,3 +53,12 @@ arm, disjoint infinite arms, coarse-grained percolation, RSW, FK/DLR or critical
 claim. No independence for an arbitrary random contour is asserted. See the
 underlying [cap](FIRST-CROSSING-EXTERIOR-CAP.md) and its
 [simple-cycle strengthening](FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md).
+
+## Two independent riser branches joined across the cap
+
+The follow-up [CrossCapRiserFork](CROSS-CAP-RISER-FORK.md) adds fresh right
+risers disjoint from the left risers, box and cap. A three-piece cylinder has
+exact mass $p^{3+m+n}$, and $p^{m+n}$ after the capped attachment. Realizing a
+genuine cross-cap path uses the reversed left tower, cap roof and right tower,
+not another one-branch tower; the exact old four-cycle can coexist with it.
+Finite support masses still decay, so no uniform RSW or infinite arms follow.

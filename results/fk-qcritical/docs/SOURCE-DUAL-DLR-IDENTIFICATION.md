@@ -68,3 +68,12 @@ measures. The diagonal translation's injectivity is decisive. Dual-compatible
 high sources are therefore a singleton, while unrestricted high uniqueness is
 equivalent to the still-missing assertion that every high-source dual lies in
 the low-primal source family.
+
+## Scaled-axis exact-one and the 1/677 endpoint
+
+The follow-up [SourceDualScaledDLRIdentification](SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md)
+uses $\sqrt{168/169}<r$ to add exact-one to the selected DLR/FK membership. The
+low-primal source family is singleton and nonpercolating in the same first-moment
+window. At $q=1/2,r=338/339$, its low primal rate is $1/677$, and this stronger
+phase carries actual compatible high DLR/FK membership; the previous
+$\sqrt{169/170}$ hypothesis is false there, so this is a new endpoint.

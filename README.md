@@ -1030,8 +1030,10 @@ The final accepted package of this batch is a genuine six-block strengthening in
 
 The next [HighSourceDualPreimage](results/fk-qcritical/docs/HIGH-SOURCE-DUAL-PREIMAGE.md) package proves that the **whole inverse image** of the low-primal source family under the actual face-dual map is exactly `{highPrimalStageLaw}`. Double dualization gives a diagonal translation whose injectivity determines every preimage element, while the selected crossed law supplies the reverse witness. Dual-compatible high sources are therefore a singleton. Unrestricted high uniqueness is now exactly equivalent to the remaining premise that every high source dual belongs to the low source family; that transport is still open.
 
-Current release check: **9,739 build jobs**, **6,562 audited declarations**, and
-**607 documented FK modules**.
+Two checked extensions connect earlier results. [SourceDualScaledDLRIdentification](results/fk-qcritical/docs/SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md) combines low-primal singleton nonpercolation with the true dual source-DLR/FK identification and scaled-axis exact-one. At $q=1/2,r=338/339$ it adds actual DLR/FK membership to the previous $1/677$ phase endpoint, while falsifying the older square-root premise. [CrossCapRiserFork](results/fk-qcritical/docs/CROSS-CAP-RISER-FORK.md) constructs mutually disjoint left and right risers with exact $p^{m+n}$ conditional mass, positive explicit examples, and a genuine simple path of length $m+1+n$ connecting their tips across the cap. The selected cap cycle coexists, but no uniform RSW, infinite arm or arbitrary-contour inference follows.
+
+Current release check: **9,741 build jobs**, **6,587 audited declarations**, and
+**609 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

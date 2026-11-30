@@ -787,6 +787,10 @@ order. Read the actual imports when editing.
 
 | `HighSourceDualPreimage` | Actual dual preimage of low-primal source family is exactly {highPrimalStageLaw} over arbitrary high-side probability measures: low identification twice gives D²ν=H and diagonal translation injectivity forces ν=H. Reverse uses selected crossed member. High dual-compatible subclass is singleton; unrestricted singleton iff every high dual is low source, still missing. No arbitrary tail agreement. |
 
+
+| `SourceDualScaledDLRIdentification` | For 4(1-r)<1, prime(q,dualParameter q r)=1-r gives low source singleton/nonpercolation. Every low source dual belongs to high source-DLR/FK, and sqrt(168/169)<r adds actual GlobalExactlyOne. New q=1/2,r=338/339 with low p=1/677 adds DLR/FK to old phase endpoint and proves old sqrt169/170 premise false. Not arbitrary high uniqueness. |
+| `CrossCapRiserFork` | Fresh left/right risers have pairwise-disjoint support and avoid attachment box/cap. Increasing three-part cylinder has 3+m+n mass p^(3+m+n); capped fork gets exact joint p^(m+n) and conditional p^(m+n), positive public realization. Reversed left, roof, right make IsPath length m+1+n between tips; cap four-cycle coexists. No uniform joining/RSW. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
