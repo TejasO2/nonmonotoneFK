@@ -791,6 +791,10 @@ order. Read the actual imports when editing.
 | `SourceDualScaledDLRIdentification` | For 4(1-r)<1, prime(q,dualParameter q r)=1-r gives low source singleton/nonpercolation. Every low source dual belongs to high source-DLR/FK, and sqrt(168/169)<r adds actual GlobalExactlyOne. New q=1/2,r=338/339 with low p=1/677 adds DLR/FK to old phase endpoint and proves old sqrt169/170 premise false. Not arbitrary high uniqueness. |
 | `CrossCapRiserFork` | Fresh left/right risers have pairwise-disjoint support and avoid attachment box/cap. Increasing three-part cylinder has 3+m+n mass p^(3+m+n); capped fork gets exact joint p^(m+n) and conditional p^(m+n), positive public realization. Reversed left, roof, right make IsPath length m+1+n between tips; cap four-cycle coexists. No uniform joining/RSW. |
 
+
+| `ApproximateStoppedMixture` | PMF.bind real expansion and summable latent-weighted error bound actual map/interchange defects, giving residual+weighted-defect adaptiveSwap estimate and mixed marginals equality under vanishing residuals/defects. [0,1]-bounded pointwise defects suffice by dominated convergence. Fair good/bad Dirac full-swap example attains residual 0 and bound 1/2. No approximate FK realization or Theorem 5.1. |
+| `AlternatingFixedPoint` | Actual alternating class/root finite-level recursions give extinction as generating-map iterate, least extinction/greatest survival. Eliminated scalar extinction is strictly convex through strictly monotone convex powers, so at most one scalar fixed point below 1. Every unit-square survival fixed point is zero or actual survival, collapsing to zero for 6ps≤1; no closed form/FK/general hAG. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

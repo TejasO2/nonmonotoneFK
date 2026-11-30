@@ -46,3 +46,13 @@ retained forest, FK/DLR identification, derivative comparison, general hAG or
 main paper theorem follows. Different vertices need not be percolating on a
 single common sample merely because each event has positive probability.
 See the underlying [sharp alternating phase](ALTERNATING-ONE-SHOT.md).
+
+## Complete unit-square survival fixed-point set
+
+The follow-up [AlternatingFixedPoint](ALTERNATING-FIXED-POINT.md) builds exact
+finite-level iterates and least/greatest fixed points. Crucially, the eliminated
+scalar failure equation is strictly convex, so it has only one scalar solution
+below one. Consequently every unit-square survival fixed point is either zero or
+the actual cluster survival vector: two distinct elements above $6ps=1$, and
+just $\{0\}$ below or at it. This is a classification, not a closed-form survival
+or FK generalization.

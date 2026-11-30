@@ -604,3 +604,5 @@ import FK.PcSquareSix
 import FK.HighSourceDualPreimage
 import FK.SourceDualScaledDLRIdentification
 import FK.CrossCapRiserFork
+import FK.ApproximateStoppedMixture
+import FK.AlternatingFixedPoint

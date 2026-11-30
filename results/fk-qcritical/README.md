@@ -456,6 +456,9 @@ theorem whose name resembles a result in the paper.
 - [Scaled-axis dual source-DLR phase](docs/SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md): low-prime singleton plus selected identification puts every low source dual in high source-DLR/FK, and sqrt(168/169)<r adds actual exact-one. At q=1/2,r=338/339 the low rate is 1/677 and compatible DLR/FK membership is new, while old sqrt169/170 fails. No arbitrary high uniqueness or tail agreement.
 - [Cross-cap forks](docs/CROSS-CAP-RISER-FORK.md): left/right fresh risers are mutually disjoint and avoid cap/box, exact conditional fork p^(m+n), and an actual simple path length m+1+n between branch tips, coexisting with cap's simple four-cycle. Finite supports only; no infinite arm or normalized FK.
 
+- [Approximate stopped mixtures](docs/APPROXIMATE-STOPPED-MIXTURE.md): actual PMF.bind expansion makes mixed interchange defect latent-weighted, giving residual+weighted-TV bound and candidate equality from vanishing residual/defects. Bounded pointwise fibre defects suffice; sharp example has zero residual and total bound 1/2. No normalized FK approximate model or Theorem 5.1.
+- [Complete alternating survival fixed points](docs/ALTERNATING-FIXED-POINT.md): finite-level recursions and actual least/greatest fixed points, with strict-convex eliminated scalar closure ruling out distinct solutions below one. Unit-square fixed set is exactly {0,clusterSurvival}, singleton zero for 6ps≤1. Reference tree only, no closed form or FK/hAG.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

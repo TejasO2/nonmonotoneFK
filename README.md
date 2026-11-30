@@ -1032,8 +1032,10 @@ The next [HighSourceDualPreimage](results/fk-qcritical/docs/HIGH-SOURCE-DUAL-PRE
 
 Two checked extensions connect earlier results. [SourceDualScaledDLRIdentification](results/fk-qcritical/docs/SOURCE-DUAL-SCALED-DLR-IDENTIFICATION.md) combines low-primal singleton nonpercolation with the true dual source-DLR/FK identification and scaled-axis exact-one. At $q=1/2,r=338/339$ it adds actual DLR/FK membership to the previous $1/677$ phase endpoint, while falsifying the older square-root premise. [CrossCapRiserFork](results/fk-qcritical/docs/CROSS-CAP-RISER-FORK.md) constructs mutually disjoint left and right risers with exact $p^{m+n}$ conditional mass, positive explicit examples, and a genuine simple path of length $m+1+n$ connecting their tips across the cap. The selected cap cycle coexists, but no uniform RSW, infinite arm or arbitrary-contour inference follows.
 
-Current release check: **9,741 build jobs**, **6,587 audited declarations**, and
-**609 documented FK modules**.
+Two new packages complete previously open analytic scopes. [ApproximateStoppedMixture](results/fk-qcritical/docs/APPROXIMATE-STOPPED-MIXTURE.md) proves latent-weighted interchange errors, residual-plus-weighted-defect estimates, mixed-marginal criteria, and nonuniform pointwise convergence by dominated convergence. Its fair Dirac example attains total error $1/2$ with zero nonenclosure. [AlternatingFixedPoint](results/fk-qcritical/docs/ALTERNATING-FIXED-POINT.md) proves the entire unit-square survival fixed-point set is exactly `{0, clusterSurvival}`, using finite-level generating iteration and strict convexity of the eliminated scalar extinction equation. It collapses to zero at $6ps\le1$. Both are scoped analytic advances, not Theorem 5.1 or general hAG.
+
+Current release check: **9,743 build jobs**, **6,612 audited declarations**, and
+**611 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

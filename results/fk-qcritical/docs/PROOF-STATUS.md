@@ -3458,3 +3458,25 @@ right gives an actual IsPath between branch tips, with distinct vertical lines
 and no duplicate roof point; the genuine four-cycle also remains. Only finite
 supported joining, not increasing capped history, disjoint infinite arms, RSW
 or normalized FK is claimed. See [the cross-cap guide](CROSS-CAP-RISER-FORK.md).
+
+
+## Approximate shared-latent mixtures and full alternating fixed points
+
+`FK.ApproximateStoppedMixture` expands PMF.bind real measures and bounds actual
+pushforward/absolutely summable errors by latent-weighted defects. Its stopped
+result is exact residual plus weighted interchange defect, without assuming
+candidate independence or exact invariance. Bounded pointwise fibre defects tend
+to zero by dominated convergence with fixed PMF weights and require no uniform
+latent rate. Marginal equality still needs every finite-support residual to
+vanish. A fair invariant/defective Dirac example makes discrepancy=weighted defect
+=total bound 1/2 with zero residual, certifying sharpness without claiming an FK
+model. See [the approximate-mixture guide](APPROXIMATE-STOPPED-MIXTURE.md).
+
+`FK.AlternatingFixedPoint` proves actual extinction iterates and least/greatest
+fixed points, then classifies the full unit-square survival fixed set. The scalar
+eliminated generating map is strictly convex, via increasing strictly convex
+powers and a chord rule from a putative smaller fixed point to one. Supercritical
+unique nonzero survival follows, and any nonzero survival fixed point must be
+supercritical. Hence its unit-square set is {0,actual survival}, two points if
+6ps>1 and the singleton zero at/below. No closed form or FK/general hAG shortcut is
+inferred. See [the fixed-point guide](ALTERNATING-FIXED-POINT.md).

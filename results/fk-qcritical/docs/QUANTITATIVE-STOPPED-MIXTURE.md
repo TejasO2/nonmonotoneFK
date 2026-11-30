@@ -70,3 +70,13 @@ region selected by the dominant left edge. The region is sealed/free, exact
 component and mixed interchange hold, and the singleton nonenclosure mass is
 $(1/3)^2=1/9$. This is a real nonzero example with zero interchange defect, not
 a vanishing-residual uniqueness construction.
+
+## Approximate shared-latent interchange now supplied
+
+The previous “No approximate-mixture extension” boundary is removed by
+[ApproximateStoppedMixture](APPROXIMATE-STOPPED-MIXTURE.md). Actual weighted
+component defects and PMF.map_bind give residual plus latent-weighted-TV-error.
+Nonuniform-in-latent pointwise defects are enough by dominated convergence, and a
+fair Dirac example attains the exact bound with zero nonenclosure and total error
+$1/2$. Normalized FK approximate realization and model-dependent residuals remain
+open.
