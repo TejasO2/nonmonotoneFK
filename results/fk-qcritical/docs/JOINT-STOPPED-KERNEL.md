@@ -45,6 +45,11 @@ cofinal regions, exact maps of the first two candidates, and the actual joint
 stopped agreement. It does not need a product coupling, stochastic order,
 conditional independence, or tail zero–one law.
 
+The follow-up `FK.FiniteClosedRegion` proves an exact finite normalized-fibre
+conditional disintegration theorem and a positive uniform exchangeable model
+for this criterion; see [its guide](FINITE-CLOSED-REGION.md). It does not remove
+the separate nonexchangeable FK coupling obligation.
+
 ## Remaining model-specific premise
 
 `CofinalJointStoppedAgreement` remains explicit. If $A$ depends on the finite

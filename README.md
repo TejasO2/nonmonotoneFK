@@ -441,10 +441,15 @@ Three more freshly built scoped packages add a
 a [bridged square comb for axis-supported counting](results/fk-qcritical/docs/COMB-ENCOUNTER.md),
 and a [periodized-mixture componentwise bound and mean-rate counterexample](results/fk-qcritical/docs/PERIODIZED-MEAN-OBSTRUCTION.md).
 They retain their finite/axis/endpoint scopes; none closes the stopped-conditional,
-general FK enhancement, global planar or three-cluster theorem.
+general FK enhancement, global planar or three-cluster theorem. A further
+[finite exchangeable closed-region package](results/fk-qcritical/docs/FINITE-CLOSED-REGION.md)
+proves correct stopped-condition transport, general finite normalized-fibre
+disintegration, and a positive uniform model satisfying the stopped-agreement
+premise. Its independent main and audit rebuilds are clean; it is not an
+infinite-volume FK or nonexchangeable Theorem 5.1 construction.
 
-Current release check: **9,586 build jobs**, **4,070 audited declarations**, and
-**456 documented FK modules**.
+Current release check: **9,587 build jobs**, **4,083 audited declarations**, and
+**457 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

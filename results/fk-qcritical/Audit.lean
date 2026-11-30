@@ -4231,3 +4231,18 @@ import FK.ExteriorMarkov
 #print axioms FK.PeriodizedMean.small_mean_not_subcritical_certificate
 #print axioms FK.PeriodizedMean.exists_small_mean_not_subcritical_certificate
 #print axioms FK.PeriodizedMean.exists_translationInvariant_smallMean_percolating
+
+/-! ## Exact finite exchangeable stopped-region fibres -/
+#print axioms FKLimit.JointStoppedKernel.ExchangeableFinite.condExp_first_comp_swap_ae_eq_second
+#print axioms FKLimit.JointStoppedKernel.ExchangeableFinite.condExp_first_eq_second_ae_on_full
+#print axioms FKLimit.JointStoppedKernel.ExchangeableFinite.historyCond_first_eq_second_of_full
+#print axioms FKLimit.JointStoppedRegion.FiniteHistory.fibreAverage_ae_eq_condExp
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.firstMasked_eq_false_of_mem
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.secondMasked_eq_false_of_mem
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.uniform_cofinalJointStoppedAgreement
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.stageZero_full_probability
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.commonStage_first_ae_eq_condExp
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.commonStage_second_ae_eq_condExp
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.condExp_first_singleOpen_at_sample
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.condExp_second_singleOpen_at_sample
+#print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.source_marginals_equal

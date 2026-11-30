@@ -931,3 +931,17 @@ some $k$ making this less than $p_c>0$. This is a correct endpoint-profile
 no-go for the mean-rate shortcut, not an interior FK deactivation result or a
 counterexample to BBR essential enhancement. See
 [the periodized-mean guide](PERIODIZED-MEAN-OBSTRUCTION.md).
+
+## Finite exchangeable stopped fibres
+
+`FK.FiniteClosedRegion` proves source-swap equivariance for genuine stopped
+conditional expectations, equality after full-region masking, and normalized
+full-fibre equality including null fibres. Its separate general finite-history
+decomposition identifies normalized fibre averages with actual conditional
+expectations on the comap history. A concrete uniform two-coordinate stochastic
+closed-region family constructs all `CofinalJointStoppedAgreement` premises,
+with a genuine random stage-zero full/empty choice and a computed $1/2$ common
+conditional value at positive mass. The resulting two candidate marginals
+coincide, as exchangeability already forces: this is an exact finite mechanism
+instance, not a nonexchangeable DLR construction or Theorem 5.1. See
+[the finite closed-region guide](FINITE-CLOSED-REGION.md).

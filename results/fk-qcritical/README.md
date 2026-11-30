@@ -234,6 +234,8 @@ theorem whose name resembles a result in the paper.
 - [Explicit square combs](docs/COMB-ENCOUNTER.md): genuine bridges, simultaneous axis-centre arms and boundary-leaf bookkeeping including the exact marked-count/Følner instantiation; only axis-supported events, not general Burton–Keane.
 - [Periodized Bernoulli mean obstruction](docs/PERIODIZED-MEAN-OBSTRUCTION.md): componentwise common-upper/nonpercolation bound alongside a translation-invariant small-mean percolating row mixture using endpoint profiles; not an FK phase conclusion.
 
+- [Finite stopped-region conditional fibres](docs/FINITE-CLOSED-REGION.md): genuine source-swap stopped conditional transport and exact finite-fibre disintegration, with a positive uniform instantiation of the joint agreement condition; not a nonexchangeable FK DLR theorem.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

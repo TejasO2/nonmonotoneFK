@@ -449,3 +449,4 @@ import FK.GridSquareCellRepair
 import FK.DominoAssembly
 import FK.CombEncounter
 import FK.PeriodizedMeanObstruction
+import FK.FiniteClosedRegion
