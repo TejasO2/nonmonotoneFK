@@ -397,6 +397,8 @@ theorem whose name resembles a result in the paper.
 - [High-primal translation ergodicity](docs/HIGH-PARAMETER-ERGODICITY.md): wandering coordinate shifts plus finite-modification-tail zero-one are ergodic on arbitrary BoxExhaustion without independence. Crossed-DLR singleton supplies tail triviality, proving ergodicity under every nonzero square translation of highPrimalStageLaw; cluster count is a.e.-constant but not identified. No all-source pc/Harris claim.
 - [Supercritical block-contact limits](docs/SUPERCRITICAL-BLOCK-LIMIT.md): cofinal common infinite contact blocks exactly exhaust infinite-cluster existence, so classes approach mass one. CommonExit continues those k+1 contacts to one exterior z∉S at any finite ambient schedule, exact identity and bad-block mass →0. Uses ordinary pc<p; no crossing or Harris result.
 
+- [Finite stopped FK interchange and cofinal assembly](docs/STOPPED-FK-ASSEMBLY.md): sealed/free dominant-selected regions factor FK weights into own-exterior×common-free, so the full independent product–join is interchangeable. Normalized stopped-history fibres yield CofinalJointStoppedAgreement and finite source equality under monotone cofinal regions. Outer-cluster seal/free/wired instance included, but no arbitrary dominant or general DLR proof.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

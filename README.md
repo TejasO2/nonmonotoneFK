@@ -954,8 +954,16 @@ under every nonzero translation, with a still-unidentified cluster-count
 constant. Block common-contact/exit probabilities tend to one above the
 ordinary critical point, not at a computed critical value.
 
-Current release check: **9,703 build jobs**, **6,076 audited declarations**, and
-**573 documented FK modules**.
+The [stopped FK assembly](results/fk-qcritical/docs/STOPPED-FK-ASSEMBLY.md)
+now proves global interchange invariance for finite independent FK product–join
+laws on sealed/free selected regions. Its complete normalized stopped-history
+fibres preserve the same interchange, producing cofinal conditional agreement
+and—when those regions are increasing and edge-cofinal a.s.—equality of the two
+finite FK PMFs. A true nonexchangeable model confirms the symmetry is regional,
+not source exchange. General arbitrary-dominant Theorem 5.1 remains open.
+
+Current release check: **9,704 build jobs**, **6,106 audited declarations**, and
+**574 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

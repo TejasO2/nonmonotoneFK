@@ -2814,3 +2814,32 @@ to one and complementary real mass to zero for arbitrary finite ambient
 blocks S_n. Ordinary criticalProb<p uses ReferenceBaseline; actual centered
 squareWindow cofinality is computed. These are not crossing RSW or critical pc
 statements. See [the block limit guide](SUPERCRITICAL-BLOCK-LIMIT.md).
+
+
+## Actual finite stopped-FK interchange and conditional assembly
+
+`FK.StoppedFKAssembly` proves an exact global theorem for finite independent FK
+product–join laws. If a selected region has no upper-open external label
+incident with it and both boundary setoids are free inside, order passes seal
+to both lower configurations. Actual FK weight factorization is own exterior
+mass times common free-region weight; regional exchange permutes the two
+common factors with own exteriors retained, so the normalized PMF and joint law are
+invariant under adaptive `swapInside`. Canonical outer open cluster has the
+required frontier, including arbitrary labelled multigraphs.
+
+Because dominant and stopped masks are invariant, complete history restriction
+has the same invariance. That yields the full historyCond law identity, not
+only at null fibers but attained ones too. On cylinders inside the selected
+region, second/first event swapping and normalized conditional mass equality
+lead to actual joint condExp equality and the public
+`CofinalJointStoppedAgreement` premise.
+
+An increasing and almost-sure edge-cofinal family then gives equality of the
+two finite FK sources by the public finite assembly theorem. The upper seal,
+two free setoid assumptions, product–join independence and cofinality are not
+weakened. A free/wired disjoint-sum realization is not exchangeable under full
+source swap, though it admits the regional interchange, proving the new
+conclusion really lives in stopped structure. No arbitrary nonpercolating
+dominant, ordinary main-source inference, generic infinite-volume limit,
+Theorem 5.1, or DLR singleton is claimed. See
+[the stopped assembly guide](STOPPED-FK-ASSEMBLY.md).

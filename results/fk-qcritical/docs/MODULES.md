@@ -719,6 +719,8 @@ order. Read the actual imports when editing.
 
 | `SupercriticalBlockLimit` | CommonInfiniteContacts(s_n,k) unions exactly HasInfiniteCluster with monotone cofinal vertex cover, giving measure/real masses→1 whenever existence has full mass. BlockClusterCertificate adds one common exterior z outside arbitrary finite S and equals contacts(k+1). Ordinary criticalProb<p supplies target at actual centered square windows; no crossings/critical shift or new pc. |
 
+| `StoppedFKAssembly` | Genuine finite FK weight factorization on dominant-selected sealed/free regions yields global adaptive swap invariance of independent product–join. Canonical outer-open-cluster proves seal. Normalized complete stopped-history law invariance gives enclosed conditional-cylinder equality, then CofinalJointStoppedAgreement and FK PMF equality under increasing a.s.-edge-cofinal selections. Non-null free/wired example proves region != source exchange; no arbitrary dominant or general Theorem 5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

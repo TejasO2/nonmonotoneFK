@@ -566,3 +566,4 @@ import FK.ClusterCompletionObstruction
 import FK.ForestProjective
 import FK.HighParameterErgodicity
 import FK.SupercriticalBlockLimit
+import FK.StoppedFKAssembly
