@@ -338,6 +338,9 @@ theorem whose name resembles a result in the paper.
 - [FK-upper/essential-BBR reference bridge](docs/FK-BBR-ESSENTIAL-BRIDGE.md): an actual ordered probability coupling of the literal upper bond product to BBR essential bridge plus a cell overlay, with root nonpercolation at p'<1/4, strict selected-open decrement and computed strict zero/positive example. Not an FK overlay law or phase theorem.
 - [Literal-upper unit-total obstruction](docs/LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md): exact 7/6 upper-product stratum total on the two-vertex graph at q=p=1/2 disproves a universal normalization mechanism. Finite scoped example; does not settle the infinite cactus enhanced unit-total premise.
 
+- [Robust exact-one coexistence under finite patches](docs/RAY-COEXISTENCE-OBSTRUCTION.md): the positive primal ray and its complementary face dual each have exactly one infinite cluster, and every finite Boolean patch preserves both. This rules out a purely configurationwise coexistence exclusion, not stationary Harris geometry or p_c.
+- [Alternating-contact collision](docs/HARRIS-CONTACT-COLLISION.md): actual primal/complementary-dual walk localization and finite contact collision in all integer boxes, with a global collision from coexistence and four robust directional arms and nonvacuous split-ray arm example. No positive-probability arm estimate or Harris bound.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

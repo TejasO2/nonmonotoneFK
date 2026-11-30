@@ -1932,3 +1932,53 @@ triangle-cactus positive-window hypothesis in `CactusEnhancedUnitTotal`, nor
 refute source-FK uniqueness. No enhanced AG shift, class singleton,
 or paper main theorem follows. See
 [the literal upper-law counterexample](LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).
+
+## Robust primal/dual coexistence under every finite patch
+
+`FK.RayCoexistenceObstruction` constructs a configuration whose open primal
+edges are precisely a positive horizontal ray. It has exactly one infinite
+primal cluster, and its complementary canonical dual is the slit square grid;
+every dual vertex reaches a safe left column, hence exactly-one there as well.
+The actual `CriticalCoexistence` predicate therefore holds.
+
+The stronger theorem is that **every arbitrary finite Boolean coordinate patch**
+preserves both exact-one statements. A strict finite coordinate bound makes the
+far primal tail unchanged and proves one-endedness across any patch through
+incidence-avoiding infinite descendants. For the dual, explicit vertical and
+horizontal untouched paths bring every infinite component to a common far-left
+anchor. Coordinatewise `dualPatch` transports the patch through
+`gridCrossEquiv` with all assigned bits negated, and commutes with `dualConfig`.
+Thus every patched primal/dual pair still satisfies `CriticalCoexistence`.
+
+This is a real counterexample to a purely configurationwise finite-patch
+exclusion approach, not to standard Harris/Zhang probabilistic arguments: this
+one point is not a stationary law or a special positive-probability arm event.
+No threshold bound, arm positivity, RSW or FK theorem follows. See
+[the finite-patch robustness guide](RAY-COEXISTENCE-OBSTRUCTION.md).
+
+## Actual alternating-contact collision, with robust arms still supplied
+
+`FK.HarrisContactCollision` implements the finite geometric component of the
+Zhang argument using actual primal/open and complementary-dual walks. Three
+primal walks supply a left-to-right crossing; three complementary-dual walks
+supply bottom-to-top closed connection after collapsing exterior cell rows.
+The proof correctly erases horizontal steps along an exterior row, and the two
+crossings contradict already-proved finite-box noncrossing duality.
+
+The global theorem `not_criticalCoexistence_of_robustAlternatingArms` retains
+coexistence plus two primal and two dual infinite-cluster predicates, and four
+robust directional arms: from the named contact to the specified wall of each
+integer rectangle that contains it. The two at-most-one statements give genuine
+cluster connectors. Their finite support fixes a square in which the robust arm
+prefixes and translated collision apply. No connector support assumption,
+reverse square-crossing equation or all-box weak duality is introduced.
+
+The same split-ray configuration has all four robust arm predicates at once, via
+west/east primal rays and north/south complementary-dual rays, proving this is
+not a vacuous local interface. It has two separated primal infinite clusters
+and is not claimed as a CriticalCoexistence witness or positive-mass event. The
+missing remaining input is a positive-probability construction of the robust
+arms in the actual critical phase, so no Harris critical nonpercolation,
+criticality equality, RSW or source-FK theorem is proved. See
+[the Harris contact-collision guide](HARRIS-CONTACT-COLLISION.md).
+(LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

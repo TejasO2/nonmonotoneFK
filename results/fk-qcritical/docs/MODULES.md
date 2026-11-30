@@ -642,9 +642,10 @@ order. Read the actual imports when editing.
 
 | `FKBBREssentialBridge` | Products ordinary bonds with BBR's actual bridgeAtOrigin enhanced site law; cell overlays give ordered ordinary/enhanced exact bond marginals and root percolation transport. First marginal specializes literal FK upperLaw: p'<1/4 gives root zero and selected.open<prime. Fully computed q=1/2,p=1/16 example. Not an FK law/equality/phase/singleton. |
 | `LiteralUpperUnitTotalObstruction` | On the two-vertex complete graph at q=p=1/2, actual upperLaw is half-rate Bernoulli. Root unit-total sum is exactly 1/2+2/3=7/6, so HasUnitStratumTotals is false, using exact finite random-region/frontier and one-edge FK all-open 2/3. Finite obstruction only, not an infinite-cactus hypothesis verdict. |
+| `RayCoexistenceObstruction` | Primal positive ray and face dual have exact-one clusters, stable under every finite Boolean patch by tail/incidence avoidance and negated dualPatch. Finite-patch obstruction only; no stationary Harris exclusion or p_c result. |
+| `HarrisContactCollision` | Actual primal/complementary-dual walk localization, exterior-row collapse and alternating-contact collision in origin/translated boxes. Robust-arm/coexistence global collision plus simultaneous split-ray arm witness; positive critical arm probability and Harris bound remain absent. |
 
 ## Reused external code
-
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
 exploration and critical parameter interfaces.

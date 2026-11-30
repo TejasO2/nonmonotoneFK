@@ -734,8 +734,19 @@ computes a positive q<1 unit-total sum of exactly 7/6 on the complete two-vertex
 graph. This blocks a universal normalization argument for arbitrary upper
 products, but does not decide the infinite cactus hypothesis.
 
-Current release check: **9,662 build jobs**, **5,446 audited declarations**, and
-**532 documented FK modules**.
+The [finite-patch coexistence robustness theorem](results/fk-qcritical/docs/RAY-COEXISTENCE-OBSTRUCTION.md)
+proves exact-one primal and complementary-dual clusters on a real positive-ray
+configuration and after every arbitrary finite Boolean patch. It defeats a
+purely configurationwise Harris exclusion, not the probabilistic theorem.
+
+The [Harris contact-collision package](results/fk-qcritical/docs/HARRIS-CONTACT-COLLISION.md)
+proves actual alternating-contact collision in arbitrary integer boxes and a
+global obstruction for four robust directional arms, with simultaneous split-
+ray witnesses for those arms. No positive arm probability, RSW or critical bound
+has been derived.
+
+Current release check: **9,664 build jobs**, **5,519 audited declarations**, and
+**534 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

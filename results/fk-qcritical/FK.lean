@@ -525,3 +525,5 @@ import FK.HighParameterStageUniqueness
 import FK.CycleCutsetObstruction
 import FK.FKBBREssentialBridge
 import FK.LiteralUpperUnitTotalObstruction
+import FK.RayCoexistenceObstruction
+import FK.HarrisContactCollision
