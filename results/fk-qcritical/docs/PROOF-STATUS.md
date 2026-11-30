@@ -3364,3 +3364,19 @@ full infinite arms. Forward orbit visits map both certificates covariantly.
 The supercritical deterministic seed wrapper is nonvacuous. This is no disjoint/
 distinct arm, joining, frequency-limit, RSW, FK/DLR or coarse-block conclusion.
 See [the separated-pair guide](ANCHORED-BLOCK-SEPARATED-PAIRS.md).
+
+
+## Arbitrary finite capped riser towers with p^n mass
+
+`FK.RiserTower` creates n fresh risers above the original cap, with injective
+support disjoint from its attachment box and cap coordinates. Actual Bernoulli
+independence therefore gives joint mass μ(C)p^n and exact p^n conditionals for
+both the riser cylinder and enlarged joining event. Evidence positivity of the
+capped denominator is discharged by a preserved patched public realization and
+enlarged positive mass follows.
+
+The vertical tower vertices are injective, yielding genuine IsPath with support
+length n+1, length n, or length n+1 including the original riser, including n=0.
+All bounds are finite-support only: p^n tends to zero, so no infinite arm,
+uniform joining probability, RSW, FK/DLR or main-theorem implication is claimed.
+See [the riser-tower guide](RISER-TOWER.md).

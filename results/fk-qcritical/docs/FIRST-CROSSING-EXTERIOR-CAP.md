@@ -60,3 +60,11 @@ proves all four vertices of the canonical detour distinct and excludes the base
 edge from its edge list. `Walk.cons_isCycle_iff` therefore upgrades the closed
 four-walk above to an actual `IsCycle`, settling the simplicity gap left in this
 package without changing its exact $p^3$ mass identity.
+
+## Arbitrary finite post-cap continuations
+
+The follow-up [RiserTower](RISER-TOWER.md) adds $n$ fresh risers above the cap.
+They avoid both its attachment box and original cap, yielding exact $p^n$ joint
+and conditional masses against the already capped event. The tower is an actual
+simple open path, with a preserved public nonvacuity configuration and positive
+finite-support mass. No uniform-$n$ probability or infinite-arm conclusion follows.

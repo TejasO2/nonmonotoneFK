@@ -777,6 +777,8 @@ order. Read the actual imports when editing.
 
 | `AnchoredBlockSeparatedPairs` | Remote nonzero inverse translation yields disjoint incidence supports for two anchored cores. Ordinary FKG and measure preservation give positive complete pair mass≥μA², hence upper pair frequency≥μA² a.e. Exact near-field independence on disjoint supports; full arms not factored/disjoint and no coarse block or RSW inference. |
 
+| `RiserTower` | Finite fresh risers above a cap are injective and disjoint from its attachment box/original cap. Exact unconditional and already-capped joint/conditional mass p^n with nonvacuity discharged. Explicit injective tower vertices give IsPath of length n, or n+1 including original riser, every n including zero. Finite supports only; p^n decays, no infinite arm/RSW. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

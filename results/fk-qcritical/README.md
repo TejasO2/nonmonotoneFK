@@ -445,6 +445,8 @@ theorem whose name resembles a result in the paper.
 
 - [Separated anchored-block pairs](docs/ANCHORED-BLOCK-SEPARATED-PAIRS.md): a remote translate has disjoint incidence supports, ordinary FKG yields positive pair mass≥μA², and upper pair frequency has the same lower bound. Exact product holds only for near fields, not external arms. No arm disjointness, joining, limit frequency or coarse percolation.
 
+- [Cap post-processing with arbitrary finite riser towers](docs/RISER-TOWER.md): fresh risers avoid attachment box and cap, giving exact conditional/joint p^n mass after the already capped event, actual simple vertical paths of lengths n/n+1, and positive explicit examples at interior p. No uniform-in-n bound, infinite arm or RSW.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
