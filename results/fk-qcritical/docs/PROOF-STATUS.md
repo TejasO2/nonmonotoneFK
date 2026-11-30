@@ -3715,3 +3715,22 @@ No posterior convergence, upper sequence, selected stopped strata or family
 singleton is derived. The upper event-series reference is expressly not called
 an actual upper event probability. General Theorem 5.1 remains open. See
 [the normalized-residue guide](NORMALIZED-FRONTIER-RESIDUAL.md).
+
+
+## Coarse normalized stopped-fibre and tower interchange
+
+`FK.CoarseStoppedFibre` shows that any adaptive interchange acting inside a
+revealed stopped region leaves the whole history fibre unchanged. Given the
+explicit global measure-preservation premise, the fibre restriction and its
+original normalizer have the same pushforward identity. Hence the complete
+normalized coarse conditional law is invariant, including its zero null-fibre
+convention. Weighted reassembly exactly recovers the original finite law.
+
+Disjoint exchange maps commute and equal their union, yielding both composite
+law identities and exact history-weight residual formulas. Enclosed candidate
+cylinders have equal conditional mass. Repeated stages supply the analogous
+monotone tower. Genuine sealed-FK finite corollaries use normalized product–join
+laws and actual proved stopped-swap invariance, not an invented independent-
+stopped hypothesis or a Bernoulli-upper claim. These are finite coherence tools;
+no common-limit, DLR singleton or Theorem 5.1 conclusion follows. See
+[the coarse-fibre guide](COARSE-STOPPED-FIBRE.md).

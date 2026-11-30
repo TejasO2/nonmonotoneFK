@@ -822,6 +822,8 @@ order. Read the actual imports when editing.
 
 | `NormalizedFrontierResidual` | Positive upper defect normalizes nonnegative lower-minus-upper frontier gaps to a PMF(Finset V); unit lower total gives exact sum one. Normalized event gap ≤ full gap gives residual posteriors in [0,1] and explicit per-region conditional probabilities with zero-null convention and PMF disintegration. Exact μ−ν=defect*(posteriorμ−posteriorν); coequality/deviation→0 identifies finite-region canonical and geometric source-DLR laws below arbitrary nonpercolating non-DLR dominants. Posterior convergence is NOT derived; upper reference series not called an actual upper law. |
 
+| `CoarseStoppedFibre` | A measure-preserving adaptive R-swap with R inside revealed Tn acts inside the exact history fibre, hence preserves its entire normalized conditional law; original-weight residual recovery holds for every fibre incl null. Disjoint exchange maps commute/equal union, composites preserve the same law, enclosed first/second masses agree. Monotone towers and true finite sealed/free FK product–join corollaries incl disjoint selections; no independent fibre/Bernoulli-upper or infinite DLR/source uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -1057,8 +1057,10 @@ Two new accepted packages strengthen different quantitative aspects without clos
 
 [NormalizedFrontierResidual](results/fk-qcritical/docs/NORMALIZED-FRONTIER-RESIDUAL.md) supplies a new positive-defect replacement mechanism for arbitrary dominants. Lower-minus-upper frontier gaps are proved to form a normalized finite-region PMF, with explicit per-region conditional probabilities and exact posterior disintegration. For lower DLR laws $\mu,\nu$ under a common upper law, the exact identity $\mu(A)-\nu(A)=d(\mathrm{Posterior}_\mu-\mathrm{Posterior}_\nu)$ permits positive defects whose normalized residual deviations vanish. Actual geometric source-DLR wrappers admit arbitrary nonpercolating non-DLR dominants. The required posterior coequality/convergence is still an explicit unproved input, and no source singleton or Theorem 5.1 claim is made.
 
-Current release check: **9,759 build jobs**, **6,831 audited declarations**, and
-**627 documented FK modules**.
+[CoarseStoppedFibre](results/fk-qcritical/docs/COARSE-STOPPED-FIBRE.md) adds the actual normalized forest-fibre tower transport needed to control later stages. A subregion swap inside revealed $T_n$ preserves the exact history fibre, so any explicitly measure-preserving swap preserves the entire coarse conditional law and original-weight residual recovery. Disjoint swaps commute, compose as their union, and retain those identities; monotone stages have earlier-to-later coherence. Finite corollaries discharge the preservation premises via the actual sealed/free FK product–join law, including disjoint selections. No conditional-independence, Bernoulli-upper, infinite DLR or source uniqueness conclusion is added.
+
+Current release check: **9,760 build jobs**, **6,849 audited declarations**, and
+**628 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

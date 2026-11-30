@@ -491,6 +491,8 @@ theorem whose name resembles a result in the paper.
 
 - [Normalized frontier residual replacement](docs/NORMALIZED-FRONTIER-RESIDUAL.md): positive upper defect normalizes lower-minus-upper frontier gaps to an actual PMF over finite regions. Exact per-region [0,1] conditionals and PMF-weighted disintegration give μ(A)−ν(A)=defect·posterior-difference. Residual coequality/deviation→0 identifies actual source-DLR laws below arbitrary non-DLR nonpercolating dominants without requiring defect→0. Posterior convergence remains missing; reference event sums are not called upper conditional laws.
 
+- [Coarse stopped-fibre tower coherence](docs/COARSE-STOPPED-FIBRE.md): a measure-preserving swap inside the revealed stopped region preserves the whole normalized coarse conditional law, not only its own fibre. Original-weight residual recovery, disjoint composite/union transport and enclosed candidate equality extend to monotone towers and actual finite sealed-FK product–join choices. No independence or Bernoulli-upper construction, null-fibre positive normalization or infinite/source uniqueness claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
