@@ -2912,3 +2912,60 @@ corollary: excluding all such positions proves 1/2≤pc. Boundary at p=half or
 min=pc is left to the root characterization and not advertised settled. No
 FK/source, RSW, Kesten or critical-not-percolating statement follows. See
 [the off-critical coexistence guide](OFF-CRITICAL-COEXISTENCE.md).
+
+
+## The projective free tree law has distinct infinite clusters in its supercritical phase
+
+`FK.ForestSupercriticalClusters` gives rigorous two-child branches with parent
+closed. Exact product factorization keeps closed-parent and descendant
+and descendant supports are kept separate, while different first letters ensure
+independent joint probabilities. Two-class subfixed survival bounds give every
+forward vertex positivity above homogeneous 1/4, so both branches coexist with
+positive product probability.
+
+Common-ancestor paths in the root-reduced-word geometry must pass the root,
+and consequently use the closed parent. Thus the derived infinite clusters
+cannot be joined by any open path. This is the full ordinary `TwoInfiniteClusters`
+event. It upgrades the previous positive percolation statement to a genuine
+non-GlobalAtMostOne counterexample for that particular projective source law
+when p'>1/4, equivalently p>q/(q+3), without asserting exact-two/constant
+counts or uniqueness/nonexistence for other sources. The class belongs to actual
+SourceFKMeasures constructively. See
+[the separated tree cluster guide](FOREST-SUPERCRITICAL-CLUSTERS.md).
+
+## Mandatory unenhanced edges allow positive nonparallel enhancement
+
+`FK.NonparallelMultiEnhancement` develops exact bypass and mandatory-edge
+certificates. With connection precisely ηf∧ηg and f enhanced but g not, any g-
+open witness permits no eligible closed remaining cutset, so g-closed is both
+necessary and sufficient. More generally if g is mandatory for failure on close
+and all-open connects under A=allButGEnhanced, an attempted cutset lies in {g},
+and if g is current open it must be empty, contradicting hKall.
+Positive increment persists rather than collapsing on enhanced count.
+
+At a real free triangle enhanced pair {0,1}, nonparallel endpoints have separate
+right premises. Both off-connection events force the unenhanced third edge, so
+at half both certificate probabilities are 1/3 and lower rates 5/9. Actual
+direct finite-free FK enumeration gives open-edge masses 14/23, hence lower
+5/9<14/23 and distinct laws. No general essential-window claim follows.
+See [the nonparallel enhancement guide](NONPARALLEL-MULTI-ENHANCEMENT.md).
+
+## Overlap junctions and additive critical crossing lower bounds
+
+`FK.OverlapCrossingGluing` constructs horizontal crossings from two real
+horizontal boxes and their common vertical overlap. Two planar box junctions
+select vertices on that vertical path, concatenating with the horizontal
+crossings once all supportive maps/traces are retained. Ordinary-product FKG
+then bounds width three by $c^2/2$ from conditional width-two lower c, without
+assuming independent sub-blocks.
+
+The easier easy-orientation shared vertical estimate ≥1/2 at height<=width
+gives unconditional two-column extensions $c^2/2$. In particular square c=1/2
+gives 1/8 at square+2; iterating explicitly proves
+P_half(Cross(n+2m,n)) ≥ (1/2)^(2^(m+1)-1) for every n≥2. This new additive
+orthogonal family is valid at every parameter as soon as crossing lower h is
+supplied; it is still not uniform multiplicative RSW because width change is
+additive and the rate constants vary with m. Nonempty finite-coordinate event positivity
+at genuine interior Bernoulli rates yields exact off-attachment conditioning
+and off-support FKG, not conditional independence given random contours.
+See [the overlap gluing guide](OVERLAP-CROSSING-GLUING.md).

@@ -727,6 +727,12 @@ order. Read the actual imports when editing.
 
 | `OffCriticalCoexistence` | Exact-one primal/complementary-dual coexistence has mass 1 iff both root probabilities positive, and zero iff either zero at every interior p. pc<min(p,1-p) gives mass 1, min<pc gives 0. Off-centre full-mass coexistence iff actual pc<1/2, averaging point (pc+1/2)/2; exclusion of every off-centre full case gives 1/2≤pc. Boundary p=half/min=pc left undecided precisely; no critical-threshold proof. |
 
+| `ForestSupercriticalClusters` | Isolated child subtree with closed parent has exact independent rate factor, and first-letter disjoint supports multiply. Forward survival above homogeneous 1/4 gives positively common two isolated branches, whose shared-open-root analysis forces their separation. Actual free projective SourceFKMeasures law has positive real TwoInfiniteClusters, hence not a.e. GlobalAtMostOne; no exact two or all-source/pC result. |
+
+| `NonparallelMultiEnhancement` | Two-edge bypass with f enhanced and g unenhanced has certificate=g closed and lower p+(p'-p)(1-rg). Mandatory g with all-open K succeeds and g-closed prevents K, so all-but-g enhanced does not automatically vanish. Actual nonparallel triangle enhanced {0,1} has both 1/3 certificates/5/9 lower rates, genuine free-FK open marginals 14/23, strict lower and law≠tri.fkMeasure. Not infinite essential AG. |
+
+| `OverlapCrossingGluing` | Actual support-preserving overlap junction glues two width-two horizontals by shared vertical overlap, with c²/2 at width three assuming c on width-two. Forced easy overlap ≥1/2 gives unconditional additive extension c²/2, hence (1/2)^(2^(m+1)-1) lower bound for Cross(n+2m,n) from n≥2 and 1/8 at n+2. Additive, NOT uniform multiplicative RSW. Off-attachment resampling stays disjoint support only and exact conditional FKG. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

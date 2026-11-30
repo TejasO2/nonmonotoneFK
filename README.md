@@ -986,8 +986,18 @@ off-centre interior point full coexistence is equivalent to $p_c<1/2$;
 excluding it everywhere off centre yields $1/2\le p_c$. The actual critical
 point remains unresolved.
 
-Current release check: **9,707 build jobs**, **6,140 audited declarations**, and
-**577 documented FK modules**.
+The [supercritical free-tree cluster theorem](results/fk-qcritical/docs/FOREST-SUPERCRITICAL-CLUSTERS.md)
+proves positive probability of two disjoint infinite clusters for the projective
+free-forest source law when $p'>1/4$, with independence and root-child separation
+proved constructively. A [nonparallel bypass enhancement](results/fk-qcritical/docs/NONPARALLEL-MULTI-ENHANCEMENT.md)
+avoids the shared-bank collapse by closing a common unenhanced coordinate;
+its triangle rates are strict lower below actual FK. And
+[overlap-crossing gluing](results/fk-qcritical/docs/OVERLAP-CROSSING-GLUING.md)
+extends square crossings by two columns at cost $c^2/2$, into an iterated
+additive bound $(1/2)^{2^{m+1}-1}$—not fixed multiplicative RSW.
+
+Current release check: **9,710 build jobs**, **6,206 audited declarations**, and
+**580 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -405,6 +405,10 @@ theorem whose name resembles a result in the paper.
 
 - [Off-critical exact-one primal/dual coexistence](docs/OFF-CRITICAL-COEXISTENCE.md): full mass iff both root probabilities positive, zero iff either zero. For p≠1/2 full exact-one primal/dual coexistence iff actual pc<1/2; the explicit midrange (pc+1/2)/2 suffices and ruling out all off-centre cases gives 1/2≤pc. No critical nonpercolation, RSW or pc identity.
 
+- [Supercritical separated clusters in free tree law](docs/FOREST-SUPERCRITICAL-CLUSTERS.md): disjoint child subtrees with closed parents and exact support factorization prove positive mass for actual TwoInfiniteClusters when p'>1/4. Shared-root geometry separates clusters, and ForestProjective places this measure in full SourceFKMeasures. Not exact count, all-source uniqueness or grid/Harris result.
+- [Nonparallel mandatory bypass enhancement](docs/NONPARALLEL-MULTI-ENHANCEMENT.md): closing shared unenhanced g creates valid certificates for multiple enhanced edges, with positive lower rate increment. Genuine nonparallel enhanced pair in free triangle gives both lower rates 5/9 vs normalized FK open mass 14/23. No general essential/critical-window or lower=FK claim.
+- [Overlap gluing and additive critical crossing estimates](docs/OVERLAP-CROSSING-GLUING.md): true two-junction constructions give width-two c to width-three c²/2 and unconditional two-column c²/2 extensions. Hence P_half(Cross(n+2m,n)) ≥ (1/2)^(2^(m+1)-1) for n≥2 and ≥1/8 at n+2. Aspect tends 1 only, not uniform multiplicative RSW; attached off-support exact conditional resampling uses deterministic disjoint coordinates.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
