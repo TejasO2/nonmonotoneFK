@@ -3157,3 +3157,34 @@ analytic target for adaptive FK region work, but does not construct those
 regions, establish residual-vanishing, control a genuinely approximate defect,
 or complete arbitrary-dominant Theorem 5.1 or any main paper theorem. See
 [the quantitative stopped-mixture guide](QUANTITATIVE-STOPPED-MIXTURE.md).
+
+
+## All-source dual exact-one in a controlled primal window
+
+`FK.SourceDualExactWindow` reverses the source upper comparison to
+Ber(1-upperRateNN)≼dual μ for every source law at 0<q<1 and interior p. Upper
+primal nonpercolation makes dual(μ) at-most-one through the new reverse planar
+theorem. Nonzero root probability for the complementary lower dual product
+forces existence under dual μ, hence exact-one. This is not identification of
+that pushforward with dual FK/DLR; it is a stochastic phase statement only.
+
+The prime-rate window 3p'<1 and sqrt(169/170)<1-p' discharges both halves using
+nonbacktracking and Peierls. At q=1/2,p=1/1000, p'=2/1001 and the dual rate is
+999/1001, making the theorem fully explicit; source singleton and primal
+nonpercolation there combine with dual exact-one. General singleton, coexistence,
+criticality and Theorem 1.11 are not inferred. See
+[the all-source dual-window guide](SOURCE-DUAL-EXACT-WINDOW.md).
+
+## Axis-mass cancellation improves the Peierls upper estimate again
+
+`FK.PeierlsScaledAxis` evaluates each forced-axis/all-closed-shell event exactly:
+empty on intersection and product probability on disjoint coordinates. Thus the
+bad mass is bounded by p^(N+1)T_N rather than T_N. Cancelling the common positive
+axis probability gives theta0≥p^(N+1)(1-T_N), so convergence ||r||<1 alone
+supplies positivity; no r<p comparison is needed.
+
+At shell coefficient 169 this gives site positivity for 168/169<s, ordinary bond
+root positivity and almost-sure GlobalExactlyOne on the corresponding open
+sqrtRate window, and pc≤sqrt(168/169)<sqrt(169/170). This is a strict improvement
+in the same coarse-shell route, not an endpoint or Harris/Kesten statement.
+See [the scaled-axis guide](PEIERLS-SCALED-AXIS.md).

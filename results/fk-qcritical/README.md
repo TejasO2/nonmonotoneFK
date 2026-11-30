@@ -422,6 +422,9 @@ theorem whose name resembles a result in the paper.
 
 - [Quantitative stopped interchange and nonmonotone convergence](docs/QUANTITATIVE-STOPPED-MIXTURE.md): enclosed first/second cylinders transport exactly, giving disagreement≤nonenclosure+pushforward defect and coefficient-one residual under exact invariance. Vanishing residual per finite support and vanishing defect prove candidate marginal equality without monotonicity; shared-latent mixture forms and one-bit sharpness included. No actual FK region construction or Theorem 5.1 completion.
 
+- [All-source dual exact-one window](docs/SOURCE-DUAL-EXACT-WINDOW.md): source upper complement gives Ber(1-upperRateNN)≼dual μ; primal upper nonpercolation plus reverse planar gives dual at-most-one, while supercritical lower dual product gives existence. Explicit 3p'<1 and Peierls-rate window, with q=1/2,p=1/1000 primal singleton/nonpercolation and dual exact-one. No dual FK/DLR identification or coexistence.
+- [Scaled forced-axis Peierls estimate](docs/PEIERLS-SCALED-AXIS.md): keeping AxisOpen in each shell cylinder gives bad mass≤p^(N+1)T_N and θ0≥p^(N+1)(1-T_N), so ||r||<1 suffices. Ordinary bond positive roots and GlobalExactlyOne for 168/169<s<1 at sqrtRate, with pc≤sqrt(168/169), strictly below sqrt(169/170). No endpoint, FK or Harris/Kesten claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

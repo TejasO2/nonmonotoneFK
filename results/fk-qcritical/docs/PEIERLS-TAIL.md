@@ -43,3 +43,12 @@ The new upper bound remains close to one, not $1/2$ or $3/4$. It supplies no
 critical nonpercolation, RSW, enhanced/FK statement, full Theorem
 1.4/1.10/1.11/5.1, or Harris–Kesten result. See the original
 [whole-shell Peierls computation](EXPLICIT-PEIERLS.md).
+
+## Axis-mass cancellation strengthens the window further
+
+The follow-up [PeierlsScaledAxis](PEIERLS-SCALED-AXIS.md) retains the axis event
+inside each closed-shell cylinder instead of discarding it. The bad mass is at
+most $p^{N+1}T_N$, which cancels against the axis mass and leaves
+$\theta_0\ge p^{N+1}(1-T_N)$. Hence $\lVert r\rVert<1$ alone gives positivity,
+widening the site interval to $168/169<s$ and improving the ordinary bound to
+$\operatorname{criticalProb}\le\sqrt{168/169}$. No endpoint positivity follows.

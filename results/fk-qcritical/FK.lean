@@ -584,3 +584,5 @@ import FK.PeierlsTail
 import FK.AnchoredBlockRecurrence
 import FK.PcPred
 import FK.QuantitativeStoppedMixture
+import FK.SourceDualExactWindow
+import FK.PeierlsScaledAxis

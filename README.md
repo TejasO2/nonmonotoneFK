@@ -1002,8 +1002,10 @@ Four more independently rebuilt packages are included. [Reverse planar global un
 
 The last package in this batch, [QuantitativeStoppedMixture](results/fk-qcritical/docs/QUANTITATIVE-STOPPED-MIXTURE.md), proves a direct enclosed-cylinder identity and the sharp coefficient-one residual bound: candidate disagreement is bounded by nonenclosure plus any interchange defect. Vanishing residual for every finite support, together with vanishing defect in the approximate version, identifies the two candidates without monotonicity or pointwise cofinality. Shared-latent finite mixtures inherit the criterion. Instantiating it on genuine arbitrary-dominant FK regions and proving those residuals vanish remain open.
 
-Current release check: **9,721 build jobs**, **6,354 audited declarations**, and
-**590 documented FK modules**.
+Two further packages close additional honest windows. [SourceDualExactWindow](results/fk-qcritical/docs/SOURCE-DUAL-EXACT-WINDOW.md) combines upper-comparison reversal with reverse planar geometry and dual supercriticality to prove **every source law's actual dual pushforward is almost-surely exact-one** in the explicit prime-rate phase window, including $q=1/2,p=1/1000$; it does not identify that dual with an FK/DLR law. [PeierlsScaledAxis](results/fk-qcritical/docs/PEIERLS-SCALED-AXIS.md) retains and cancels the forced-axis mass in every shell cylinder, removes the old $r<p$ requirement, and improves the explicit ordinary upper bound again to $p_c\le\sqrt{168/169}$. The endpoint is only an upper estimate, not a positivity claim.
+
+Current release check: **9,723 build jobs**, **6,373 audited declarations**, and
+**592 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

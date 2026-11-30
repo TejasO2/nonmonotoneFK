@@ -35,3 +35,12 @@ prove strong FK/source uniqueness, construct general continuous embeddings,
 determine the selected high-law zero/one branch, or prove Harris–Kesten,
 $p_c=1/2$, or any numbered main theorem. See the forward
 [all-rectangle signed-grid theorem](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
+
+## Source-dual existence assembled with the reverse direction
+
+The follow-up [SourceDualExactWindow](SOURCE-DUAL-EXACT-WINDOW.md) uses this
+configuration theorem after upper-Bernoulli domination makes every source primal
+nonpercolating. Complementing the source upper bound gives a supercritical lower
+ordinary dual product in the stated Peierls window, so the dual pushforwards have
+both existence and at-most-one: actual dual GlobalExactlyOne, with no dual FK law
+identification. The fully explicit nonvacuity point is $q=1/2,p=1/1000$.

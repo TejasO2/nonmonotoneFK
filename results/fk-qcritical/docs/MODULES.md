@@ -751,6 +751,10 @@ order. Read the actual imports when editing.
 
 | `QuantitativeStoppedMixture` | Adaptive swap exactly identifies enclosed first and second cylinders. Candidate disagreement≤nonenclosure+enclosed pushforward defect, uniform TV residual+ε, and residual alone with exact interchange coefficient one. Vanishing residual/defect for every finite support yields candidate equality without monotonicity; shared-latent mixtures inherit. One-bit sharpness included. Analytic hypotheses, no region/FK realization or Theorem 5.1. |
 
+
+| `SourceDualExactWindow` | Complementing source upper μ≼Ber(p+) gives Ber(1-p+)≼dual μ for every source law at q<1. Upper primal nonpercolation plus reverse planar gives dual at-most-one; nonzero lower complementary root supplies existence, hence all-source dual exact-one. Discharged by 3p'<1 and sqrt(169/170)<1-p', explicit q=1/2,p=1/1000. Not a dual FK/DLR identification or coexistence. |
+| `PeierlsScaledAxis` | Keeps AxisOpen in every shell cylinder: intersection is empty or probability p^(N+1)(1-p)^|S|. Bad mass≤p^(N+1)T_N; cancellation yields theta0≥p^(N+1)(1-T_N), so ||r||<1 alone gives positivity. Site window 168/169<s, ordinary root/global exact-one on sqrtRate, and pc≤sqrt(168/169)<sqrt(169/170). No endpoint positivity or critical identity. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
