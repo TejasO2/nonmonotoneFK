@@ -579,6 +579,8 @@ order. Read the actual imports when editing.
 | `GridDualExteriorAssembly` | Split-region restrictions, extremal enclosing rectangles/right exterior cuts, full rectangular split windows and four adjacency lifts, strict-vertex pair cofinality through metric dual exhaustion, yielding genuine GlobalAtMostOne from dual nonpercolation plus explicit arbitrary rectangular rotation/face/coverage data. Those finite data remain unconstructed; not Theorem 1.11. |
 | `DisjointTrifurcationClumps` | Construct finite internally open-connected genuine trifurcation hulls, select a positive fixed clump type, sparse pairwise-disjoint translates, induced-window separated arms and simultaneous terminal branching via actual FixedClumpTileData. Marked clumpTileEvent differs from older Følner event; adapter/count remains. |
 
+| `FixedClumpMarkedCount` | Actual fixed `clumpTileEvent` affine/boundary marked counts from constructed FixedClumpTileData, with injective tileCenter reindexing between squareWindow and tileIndexWindow. No geometric certificate remains for this event; no old square-event identification or probabilistic theorem. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

@@ -542,8 +542,14 @@ constructs connected fixed clumps, sparse disjoint translations and finite arm
 data; its fixed-clump event still needs reindexing and Følner normalization, so
 neither Theorem 1.11 nor Burton–Keane is complete.
 
-Current release check: **9,620 build jobs**, **4,876 audited declarations**, and
-**490 documented FK modules**.
+A subsequent [fixed-clump counting adapter](results/fk-qcritical/docs/FIXED-CLUMP-MARKED-COUNT.md)
+now discharges the actual `hcount` for the constructed clump event on both
+centered and tile-indexed sparse windows. It proves the affine bound without
+extra geometry, while leaving positive-mass/Følner normalization and the
+resulting probabilistic conclusion to the next step.
+
+Current release check: **9,621 build jobs**, **4,885 audited declarations**, and
+**491 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

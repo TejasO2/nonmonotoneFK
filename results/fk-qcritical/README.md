@@ -282,6 +282,8 @@ theorem whose name resembles a result in the paper.
 - [Cofinal exterior planar assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md): split restriction, extremal exterior cuts, full rectangular representations and strict-pair cofinality through real dual exhaustion. Arbitrary rotation/face/coverage data remain explicit inputs; no unconditional uniqueness.
 - [Disjoint connected trifurcation clumps](docs/DISJOINT-TRIFURCATION-CLUMPS.md): constructed positive fixed clumps, sparse disjoint translations, induced-window separated arms and simultaneous branching. The distinct clumpTileEvent still needs count/Følner reindexing; not Burton–Keane.
 
+- [Fixed-clump marked counts](docs/FIXED-CLUMP-MARKED-COUNT.md): constructed boundary/affine bounds for the actual fixed clumpTileEvent, with injective center-to-tile reindexing and no residual geometric certificate. Does not replace the older square-event count or prove its probabilistic conclusion.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

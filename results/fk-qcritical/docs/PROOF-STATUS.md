@@ -1366,3 +1366,16 @@ the previously missing finite connected-clump geometry. Its event is the fixed
 file does not perform the event-reindexed count or Følner normalization. Burton–
 Keane therefore remains open pending that probabilistic adapter. See
 [the disjoint-clump guide](DISJOINT-TRIFURCATION-CLUMPS.md).
+
+## Constructed fixed-clump count adapter
+
+`FK.FixedClumpMarkedCount` uses the real `FixedClumpTileData` to prove the
+fixed `clumpTileEvent` marked count on `tileIndexWindow N n` is bounded by
+`(squareBoundary (tileBound+1)).card` and by $8\,\mathrm{tileBound}+12$. The
+centered form is counted directly on `squareWindow n` and transported through
+`tileCenter_injective`; the two finite windows and the two terminal predicates
+are not silently conflated. Only nonempty `D` contained in `squareWindow N` is
+required. This supplies the configurationwise `hcount` for the fixed-clump
+first-moment argument, but does not identify the event with
+`squareTileTrifurcationEvent N` or prove its measure normalization/nullity.
+See [the fixed-clump count guide](FIXED-CLUMP-MARKED-COUNT.md).

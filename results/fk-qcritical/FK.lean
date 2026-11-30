@@ -478,6 +478,7 @@ import FK.ConnectedTrifurcationCore
 import FK.TerminalForest
 import FK.SparseTileAssembly
 import FK.DisjointTrifurcationClumps
+import FK.FixedClumpMarkedCount
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual
