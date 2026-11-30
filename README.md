@@ -1034,8 +1034,10 @@ Two checked extensions connect earlier results. [SourceDualScaledDLRIdentificati
 
 Two new packages complete previously open analytic scopes. [ApproximateStoppedMixture](results/fk-qcritical/docs/APPROXIMATE-STOPPED-MIXTURE.md) proves latent-weighted interchange errors, residual-plus-weighted-defect estimates, mixed-marginal criteria, and nonuniform pointwise convergence by dominated convergence. Its fair Dirac example attains total error $1/2$ with zero nonenclosure. [AlternatingFixedPoint](results/fk-qcritical/docs/ALTERNATING-FIXED-POINT.md) proves the entire unit-square survival fixed-point set is exactly `{0, clusterSurvival}`, using finite-level generating iteration and strict convexity of the eliminated scalar extinction equation. It collapses to zero at $6ps\le1$. Both are scoped analytic advances, not Theorem 5.1 or general hAG.
 
-Current release check: **9,743 build jobs**, **6,612 audited declarations**, and
-**611 documented FK modules**.
+A genuine longer-block refinement now follows in [PcSquareEight](results/fk-qcritical/docs/PC-SQUARE-EIGHT.md). A depth-bounded collision-free DFS computes exactly **4067** codes for each incoming unit direction, with actual `Nodup` coverage through predecessor and endpoint. This gives $Arm_{8k+1}\le4p(4067p^8)^k$ and $p_c\ge1769/5000=0.3538$, another strictly stronger first-moment lower bound. The full source singleton/nonpercolation window relaxes to $4067\,upperRateNN^8<1$; at $q=1/2,p=1769/8231$, prime is $1769/5000$ and the preceding six-block test fails. No critical identity or endpoint result is inferred.
+
+Current release check: **9,744 build jobs**, **6,631 audited declarations**, and
+**612 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

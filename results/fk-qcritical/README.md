@@ -459,6 +459,8 @@ theorem whose name resembles a result in the paper.
 - [Approximate stopped mixtures](docs/APPROXIMATE-STOPPED-MIXTURE.md): actual PMF.bind expansion makes mixed interchange defect latent-weighted, giving residual+weighted-TV bound and candidate equality from vanishing residual/defects. Bounded pointwise fibre defects suffice; sharp example has zero residual and total bound 1/2. No normalized FK approximate model or Theorem 5.1.
 - [Complete alternating survival fixed points](docs/ALTERNATING-FIXED-POINT.md): finite-level recursions and actual least/greatest fixed points, with strict-convex eliminated scalar closure ruling out distinct solutions below one. Unit-square fixed set is exactly {0,clusterSurvival}, singleton zero for 6ps≤1. Reference tree only, no closed form or FK/hAG.
 
+- [Eight-block square-lattice first moments](docs/PC-SQUARE-EIGHT.md): depth-bounded DFS computes exactly 4067 collision-free codes per incoming direction and actual whole-path coverage gives Arm_{8k+1}≤4p(4067p^8)^k. pc≥1769/5000=0.3538; actual source singleton when 4067*upperRate^8<1, including q=1/2,p=1769/8231 outside six-block test. No connective-constant or sharp threshold.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

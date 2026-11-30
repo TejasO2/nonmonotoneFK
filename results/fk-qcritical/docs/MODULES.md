@@ -795,6 +795,8 @@ order. Read the actual imports when editing.
 | `ApproximateStoppedMixture` | PMF.bind real expansion and summable latent-weighted error bound actual map/interchange defects, giving residual+weighted-defect adaptiveSwap estimate and mixed marginals equality under vanishing residuals/defects. [0,1]-bounded pointwise defects suffice by dominated convergence. Fair good/bad Dirac full-swap example attains residual 0 and bound 1/2. No approximate FK realization or Theorem 5.1. |
 | `AlternatingFixedPoint` | Actual alternating class/root finite-level recursions give extinction as generating-map iterate, least extinction/greatest survival. Eliminated scalar extinction is strictly convex through strictly monotone convex powers, so at most one scalar fixed point below 1. Every unit-square survival fixed point is zero or actual survival, collapsing to zero for 6ps≤1; no closed form/FK/general hAG. |
 
+| `PcSquareEight` | Depth-bounded self-avoiding-code DFS gives exactly 4067 for each incoming direction, checking all collision in predecessor/endpath incl 4-/6-/8-closures. Generic Nodup coverage gives Arm_{8k+1}≤4p(4067p^8)^k, pc≥1769/5000=0.3538 and source singleton for 4067 upperRate^8, including q=1/2,p=1769/8231 beyond six-block test. No connective-constant/sharp pc/main theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

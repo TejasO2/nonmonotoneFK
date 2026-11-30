@@ -3480,3 +3480,21 @@ unique nonzero survival follows, and any nonzero survival fixed point must be
 supercritical. Hence its unit-square set is {0,actual survival}, two points if
 6ps>1 and the singleton zero at/below. No closed form or FK/general hAG shortcut is
 inferred. See [the fixed-point guide](ALTERNATING-FIXED-POINT.md).
+
+
+## Eight-block DFS strengthens the ordinary lower bound to 0.3538
+
+`FK.PcSquareEight` uses a depth-bounded self-avoiding-code DFS, whose state
+rejects every new vertex already visited, to reject all collisions through eight
+steps, including the predecessor. Each incoming direction has exactly 4067
+accepted codes, evaluated with kernel decide at default options. Generic Nodup
+containment transports actual eight-step walkExtensions into that family, proven
+with predecessor and current endpoint mapped by subtraction.
+
+Consequently Arm_{8k+1}≤4p(4067p^8)^k implies nonpercolation for 4067p^8<1,
+and pc≥1769/5000=0.3538>350/1000. The Bernoulli law is globally nonpercolating
+in the same window, and the actual source singleton theorem transfers to
+4067*upperRate^8<1 with exact prime-rate form. At q=1/2,p=1769/8231,
+prime=1769/5000 and the six-block criterion fails, so the full source family
+singleton is genuinely new. No connective-constant, sharp pc, endpoint or longer-
+block conclusion is claimed. See [the eight-block guide](PC-SQUARE-EIGHT.md).

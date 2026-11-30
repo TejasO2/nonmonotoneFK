@@ -63,3 +63,13 @@ nonpercolation or FK enhancement theorem follows. See the preceding
 The finite enumeration is expensive; `PcSquareSixCodes` must be built before
 `PcSquareSix`. Both principal finite-cardinality and path/probability/source
 declarations are included in the public axiom audit.
+
+## Eight-block refinement
+
+The follow-up [PcSquareEight](PC-SQUARE-EIGHT.md) extends the exact local
+self-avoiding-code search to eight steps, checking all genuine collisions in the
+predecessor/endpath window. Independently checked 4067 codes yield arm estimate
+$4p(4067p^8)^k$ and improve the critical lower bound to $1769/5000=0.3538$.
+At $q=1/2,p=1769/8231$, actual prime is $1769/5000$, so there is a new source
+singleton while the previous six-block criterion fails. No critical identity or
+endpoint result is added.
