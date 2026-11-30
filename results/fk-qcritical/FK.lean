@@ -512,3 +512,5 @@ import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed
 import FK.SignedCellAttachment
 import FK.HighParameterExactOne
+import FK.SquareCycleEnhancement
+import FK.CactusEnhancedUnitTotal

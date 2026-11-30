@@ -320,6 +320,8 @@ theorem whose name resembles a result in the paper.
 - [Quadrilateral attachment and one-column rotations](docs/SIGNED-CELL-ATTACHMENT.md): exact face-quotient attachment and flip-reindexing give supplementary inductive signed data for every `rectanglePrimal 0 n`. This one-column (`m=0`) result does not replace the complete all-rectangle family and has no FK phase, strict-interior or general-width claim.
 
 - [High-rate primal exact-one phase](docs/HIGH-PARAMETER-EXACT-ONE.md): for every source FK measure at interior q<1 with ordinary `criticalProb < p` and `4(1-p) < 1`, ordinary lower domination and completed planar dual geometry yield a.s. exactly one infinite cluster. Nonempty parameter/source instances including q=1/2; no strong uniqueness, enhanced window, threshold equality or full Theorem 1.11.
+- [Cell-cycle reference enhancement](docs/SQUARE-CYCLE-ENHANCEMENT.md): true four-bond square-cell devices with essentiality, adjacent-cell paths, exact inhomogeneous/BBR marginals and a strict uniform ordinary-zero/enhanced-positive root window. Independent products only, not FK/AG/DLR phase machinery.
+- [Cactus enhanced unit-total reduction](docs/CACTUS-ENHANCED-UNIT-TOTAL.md): exact source-family/all-convention singleton once the literal enhanced dominant has unit stratum totals in the established positive-radius window. Zero-rate and q=1,pc0 nonvacuity; the positive-q<1 strict-window unit-total identity and singleton remain open.
 
 ## Verify the code
 

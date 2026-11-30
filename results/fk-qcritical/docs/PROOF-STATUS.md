@@ -1684,3 +1684,38 @@ singleton or strong uniqueness; it gives at-most-one conversion among source
 conventions, not equality of their laws. No threshold equality, enhanced AG
 range, arbitrary-dominant argument or finished Theorem 1.11 is claimed. See
 [the high-parameter phase guide](HIGH-PARAMETER-EXACT-ONE.md).
+
+## Cellular independent-reference enhancement, not a general AG window
+
+`FK.SquareCycleEnhancement` adds a genuinely distinct cell-cycle reference
+model on the square grid. Four explicit boundary bonds are activated per cell.
+Every device is finite-range and `DeviceEssential` through an actual horizontal
+double ray. Open cell boundaries give graph paths for adjacent active cells,
+while exact marginals identify the ordinary inhomogeneous product and the BBR
+site process. The common joint source gives ordered ordinary/enhanced bond
+marginals, with no claim of post-enhancement independence.
+
+One proved interior activation bound gives ordinary zero root percolation for
+every inhomogeneous $r\le p<1/4$ and positive enhanced root percolation for
+every $a\ge s$. This is a nonvacuous strict comparison on the real grid, but no
+FK profile has been coupled to this model: there is no `UpperWindow`, enhanced
+critical value, DLR singleton, `hAG`, or general Aizenman–Grimmett strict shift.
+See [the cell-cycle guide](SQUARE-CYCLE-ENHANCEMENT.md).
+
+## Cactus enhanced uniqueness reduced to one exact unit-total input
+
+`FK.CactusEnhancedUnitTotal` proves a general source-family/all-convention
+singleton from a nonpercolating dominant with exact `HasUnitStratumTotals`,
+plus all-convention source membership. Its cactus specialization supplies a
+strict positive $\operatorname{pc0}+\delta'$ radius using the minimum of the
+established upper-nonpercolation and common-dominant radii. The sole remaining
+mathematical input there is unit totals for the **literal enhanced upper law**
+at the same $q,p$; no ordinary subcritical theorem or compactness is substituted
+for that premise. This is an adequacy implication, not a claimed equivalence.
+
+Nonvacuity is proved for the literal upper law at $p=0$, and for the actual
+cactus at $q=1,p=pc0$. The latter uses the computed $q=1$ upper-profile identity
+and an explicit all-finite-region Bernoulli DLR proof with ordinary critical
+nonpercolation. The positive-$q<1$ unit-total identity, adaptive likelihood
+replacement, enhanced equation (9), and strict-window singleton remain open.
+See [the cactus unit-total guide](CACTUS-ENHANCED-UNIT-TOTAL.md).
