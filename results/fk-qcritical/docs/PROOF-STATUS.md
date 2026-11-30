@@ -2331,3 +2331,28 @@ clusters. This is compatibility at a witness, not positive probability of
 are not asserted to be infinite. The estimate decreases with scale and is
 not uniform RSW, Harris, Kesten or $\operatorname{criticalProb}=1/2$.
 See [the scale-contact guide](SCALE-CONTACT-CERTIFICATE.md).
+
+
+## Full non-square rectangular free-limit convergence
+
+`FK.WideRectangleGeometry` constructs the actual $2k\times4k$-cell exhaustion
+based at $(-k,-2k)$. Global arbitrary-$m,n$ maps recover every represented
+vertex and bond, proving nested/cofinal primal data and compatible face-centre
+nesting. The exterior-wired dual boxes have genuine `NestedBox` endpoint
+compatibility and source-supported external singleton boundary classes;
+outward face steps witness non-star containment exactly.
+
+Finite rectangle duality, prime-product domination and first-moment dual
+nonpercolation yield the crossed wide free-DLR law. Crucially, every original
+square crossed box is eventually weak-nested in a wide box with correct
+cell-centre maps. This restriction holds after every strict reindexing, so
+each wide cluster point is identified by the original square singleton.
+Compactness then proves convergence of the **entire** arbitrary-exterior
+constant-free sequence to `highPrimalStageLaw`, for $0<q<1$ and $0<p<1$ with
+$4(1-p)<1$. The resulting limit class is a nonempty singleton, with optional
+count-one from the separate ordinary supercritical premise.
+
+This is not an arbitrary exhaustion, arbitrary source-boundary, or whole
+`SourceFKMeasures` theorem. It does not bypass the source/free detour
+obstruction, prove an AG window, infer general unit totals, or establish
+Harris/Kesten. See [the wide-exhaustion guide](WIDE-RECTANGLE-GEOMETRY.md).

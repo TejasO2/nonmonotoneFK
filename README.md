@@ -835,8 +835,15 @@ $2^{-(4N+10)}$; a constructed member has exact-one primal/dual coexistence
 and four infinite contacts. Positivity of the coexistence event and uniform
 RSW remain unproved.
 
-Current release check: **9,680 build jobs**, **5,704 audited declarations**, and
-**550 documented FK modules**.
+The [non-square free-limit theorem](results/fk-qcritical/docs/WIDE-RECTANGLE-GEOMETRY.md)
+extends the selected high parameter law beyond squares to actual
+$2k\times4k$-cell boxes at $(-k,-2k)$. It proves arbitrary-exterior full
+sequence convergence for $4(1-p)<1$ through exact rectangle duality and strict
+reindexing into the square crossed-DLR class. This remains one fixed free
+exhaustion, not arbitrary-source uniqueness.
+
+Current release check: **9,681 build jobs**, **5,714 audited declarations**, and
+**551 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -673,6 +673,8 @@ order. Read the actual imports when editing.
 
 | `ScaleContactCertificate` | One-box primal/complementary-dual alternating arms at every N with explicit finite cylinder and critical mass ≥2^{-(4N+10)}. A finite patch of the exact-one ray gives a witness whose two primal and two dual named contacts lie in infinite clusters. Coexistence/infinite-contact are existential at the witness only; no positive coexistence mass, uniform RSW or pc=1/2. |
 
+| `WideRectangleGeometry` | Actual fixed 2k×4k-cell rectangular boxes at (-k,-2k) with edge/face nesting, cofinality and genuine source-supported exterior-wired dual data. Exact arbitrary-m,n duality and strict-subsequence restriction to the original square crossed-DLR class prove convergence of every arbitrary-exterior constant-free sequence to highPrimalStageLaw at q<1 and 4(1-p)<1, with nonempty singleton and optional supercritical count-one. Not arbitrary exhaustion or source uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -543,3 +543,4 @@ import FK.HighParameterBoundaryObstruction
 import FK.CountablySupportedDominator
 import FK.CactusTriangleBlock
 import FK.ScaleContactCertificate
+import FK.WideRectangleGeometry
