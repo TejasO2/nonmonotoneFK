@@ -43,3 +43,7 @@ only at `m=n=1`. The subsequent [generic signed split assembly](SIGNED-SPLIT-ASS
 can use these signed data at that size, but the all-rectangle family required by
 its final theorem and actual dual nonpercolation remain unsupplied. No
 configurationwise `GlobalAtMostOne` or Theorem 1.11 follows from this example.
+
+The later [all-rectangle construction](SIGNED-GRID-GLOBAL-UNIQUENESS.md)
+now provides the remaining family and proves the actual dual-to-primal
+`GlobalAtMostOne` theorem.

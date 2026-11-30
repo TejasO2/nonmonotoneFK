@@ -313,6 +313,8 @@ theorem whose name resembles a result in the paper.
 
 - [Proper nonexchangeable tail residual](docs/NONEXCHANGEABLE-INFINITE-RESIDUAL.md): distinct doubled-product marginals with proper full-mass prefix stages, exact tail factorization/likelihood invariance and residual recovery, plus a rigorous separating-cylinder obstruction. Not an all-cylinder/DLR uniqueness theorem.
 
+- [All-rectangle rotations and GlobalAtMostOne](docs/SIGNED-GRID-GLOBAL-UNIQUENESS.md): direct every-m,n CCW face/orbit quotient and signed RotationSphere give the complete geometric family, and its metric assembly proves primal GlobalAtMostOne from actual dual nonpercolation. FK phase/strong uniqueness/exact-one remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

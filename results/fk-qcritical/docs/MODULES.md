@@ -602,7 +602,7 @@ order. Read the actual imports when editing.
 | `CactusLeftSpokeDevice` | Genuine separated three-edge triangles pivoting on leftSpoke, distinct/disjoint from base/right spokes with exact incidence and cardinality. Geometry only; no pivot surgery or source package. |
 | `CactusLeftSpoke` | Exact left-spoke effective penalty, constructed strict zero window above pc0, one-sided product domination, root/global DeactivationShift and homogeneous-positive/deactivated-zero interval contrast. Model-specific; not general AG or FK phase. |
 
-| `SignedSplitAssembly` | Oriented geometric-side split dual windows with exact structural endpoint swap on side=true, full signed rectangular representation/restriction/saturation, exterior cuts, four-cell strict interiors and generic cofinal GlobalAtMostOne from dual nonpercolation plus explicit all-rectangle signed rotation data. Family construction remains. |
+| `SignedSplitAssembly` | Oriented geometric-side split dual windows with exact structural endpoint swap on side=true, full signed rectangular representation/restriction/saturation, exterior cuts, four-cell strict interiors and generic cofinal GlobalAtMostOne from dual nonpercolation plus explicit all-rectangle signed rotation data. Instantiated by `SignedGridGlobalUniqueness`; final FK/measure phase remains separate. |
 
 | `CactusEnhancedUniqueness` | General source weak-limit-to-source-DLR domination through extremal tail Choquet, cactus common dominant/nonpercolation/all-convention membership and singleton equivalence once nonpercolation holds. No DLR singleton constructed; ordinary nested product not substituted. |
 | `ProperInfiniteResidual` | Actual infinite q=1 Bernoulli DLR source with proper strictly increasing full-mass residual stages, exact same-source swap posterior identity, positive interior probabilities and explicit non-regional-cofinal residual branch. Equal-source only; not general distinct uniqueness. |
@@ -618,6 +618,9 @@ order. Read the actual imports when editing.
 | `CactusCriticalSourceUniqueness` | Ordinary nonpercolation at r≤pc0 including equality, yielding total cactus SourceFKMeasures and all compatible source-DLR classes singleton at upperRateNN/primeNN≤pc0, with explicit q=1 endpoint and q<1 cases. Above-pc0 ordinary premise ruled out; enhanced window not completed. |
 
 | `NonexchangeableInfiniteResidual` | Doubled independent products with genuine distinct marginals, proper strict prefix stages on full-mass residual, exact prefix/tail independence and finite-tail likelihood equality; full tail residual recovery plus explicit nonvanishing separating-cylinder/all-cylinder obstruction. Not DLR uniqueness. |
+
+| `SignedRectangleGeneral` | Direct all-rectangle CCW rotation with inverse/local orbits, full bounded/exterior face-path classification, face quotient and Euler `RotationSphere`, exact signed incidence and translated coverage. Complete family, not a 2x2-only instance. |
+| `SignedGridGlobalUniqueness` | Instantiates SignedSplitAssembly with the direct all-rectangle signed family to prove genuine `GlobalAtMostOne gridGraph ω` from actual dual nonpercolation, with no remaining rectangleFamily premise. Not full FK/strong-uniqueness/exact-one Theorem 1.11. |
 
 ## Reused external code
 

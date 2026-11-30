@@ -54,4 +54,6 @@ asserted.
 
 For a nonvacuous instantiation of this interface, see the subsequent
 [actual two-by-two-cell signed rotation](SIGNED-RECTANGLE-TWO-BY-TWO.md). The
-arbitrary-rectangle and split/sealed requirements above remain open.
+arbitrary-rectangle and split/sealed requirements were addressed by the later
+[direct all-rectangle family and global assembly](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
+The separate FK phase arguments remain open.

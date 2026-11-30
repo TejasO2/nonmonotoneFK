@@ -5415,3 +5415,11 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableInfiniteResidual.concrete_coordinate_zero_masses
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableInfiniteResidual.concrete_tail_residual
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableInfiniteResidual.concrete_not_tendsto_coordinate_zero_deviation
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.rotationSystem
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.combFaceEquiv
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.sphere
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.faceEquiv_signedDualSource
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.faceEquiv_signedDualTarget
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.exists_exteriorAvoiding_vertex
+#print axioms FK.PlaneTopology.SignedRectangleGeneral.exteriorAvoidingCoverage
+#print axioms FK.PlaneTopology.SignedGridGlobalUniqueness.globalAtMostOne_of_dualNonpercolation

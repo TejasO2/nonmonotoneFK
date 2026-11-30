@@ -46,6 +46,8 @@ No threshold identity, exact critical value, supercritical phase or global
 `GlobalExactlyOne` is asserted. Arbitrary positive-q results are ordinary
 source uniqueness under the first-moment upper-product bound, not an enhanced
 window. `4p=1` is outside this result. General `q<1` canonical crossed free-DLR
-uniqueness and the all-rectangle signed rotation/cofinal assembly remain open.
+uniqueness and general enhanced phases remain open. The all-rectangle
+rotation/cofinal assembly is now supplied separately and proves
+`GlobalAtMostOne` from dual nonpercolation; see [that construction](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
 Almost-everywhere uniqueness is not a statement about each individual
 configuration.

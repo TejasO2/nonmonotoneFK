@@ -48,4 +48,7 @@ The remaining major input is an actual family of rectangular
 size. The constructed two-by-two-cell example supplies only one such input, not
 the all-rectangle family or an unconditional phase, projective/FK law, or global
 Theorem 1.11. This generic signed theorem supersedes the earlier vacuous
-unsigned wrapper; it does not itself solve the all-rectangle construction.
+unsigned wrapper; it did not itself solve the all-rectangle construction.
+The subsequent [direct all-rectangle family](SIGNED-GRID-GLOBAL-UNIQUENESS.md)
+now supplies that family and closes the final configurationwise
+dual-to-primal uniqueness theorem; the discrete FK phase remains separate.

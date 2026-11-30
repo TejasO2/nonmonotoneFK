@@ -541,9 +541,9 @@ The subsequent [rectangular orientation obstruction](results/fk-qcritical/docs/R
 proves the first package's exact incidence premises inconsistent, so its Global
 AtMostOne implication is vacuous. A later [signed coverage adapter](results/fk-qcritical/docs/SIGNED-RECTANGLE-COVERAGE.md)
 proves the required whole-grid exterior-avoiding coverage condition, but the
-compatible all-rectangle rotation family is still missing, while the
-[generic signed split/sealed assembly](results/fk-qcritical/docs/SIGNED-SPLIT-ASSEMBLY.md)
-now proves the repaired conditional `GlobalAtMostOne` interface. The
+the [generic signed split/sealed assembly](results/fk-qcritical/docs/SIGNED-SPLIT-ASSEMBLY.md)
+proved the repaired conditional `GlobalAtMostOne` interface, now instantiated by a direct [all-rectangle family and global theorem](results/fk-qcritical/docs/SIGNED-GRID-GLOBAL-UNIQUENESS.md).
+The
 second genuinely constructs fixed connected clumps, sparse disjoint translates
 and finite arm data. The subsequent [fixed-clump Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
 now proves three-cluster exclusion for translation-invariant probability
@@ -634,8 +634,13 @@ proving nonvanishing deviation on a separating cylinder. This cleanly separates
 tail likelihood recovery from the still-open finite-cylinder DLR uniqueness
 problem.
 
-Current release check: **9,644 build jobs**, **5,230 audited declarations**, and
-**514 documented FK modules**.
+That global configurationwise result is now actual, not merely conditional:
+`globalAtMostOne_of_dualNonpercolation` uses the direct all-rectangle family to
+prove primal at-most-one from dual nonpercolation. Discrete FK phases, crossed
+free-DLR singleton, exact-one and full Theorem 1.11 remain separate.
+
+Current release check: **9,646 build jobs**, **5,238 audited declarations**, and
+**516 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

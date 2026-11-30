@@ -44,8 +44,8 @@ all-rectangle rotation data, nonempty strict interiors and cofinality; it is
 not enough to rename a `CellularSphere` or reuse the unrelated square/domino
 examples. The subsequent [signed coverage adapter](SIGNED-RECTANGLE-COVERAGE.md)
 now proves the whole-grid coverage condition from that side convention. The
-compatible all-rectangle rotation/family and signed split/sealed assembly are
-still missing. A subsequent [actual signed two-by-two RotationSphere](SIGNED-RECTANGLE-TWO-BY-TWO.md)
-provides a nonvacuous finite example with exact incidence and coverage. The
-[generic signed split/sealed assembly](SIGNED-SPLIT-ASSEMBLY.md) now repairs the
-orientation interface, while retaining its all-rectangle rotation-family input.
+all-rectangle rotation family and signed split/sealed assembly were completed
+in later stages; the [generic orientation repair](SIGNED-SPLIT-ASSEMBLY.md) and
+[direct all-rectangle family with global uniqueness](SIGNED-GRID-GLOBAL-UNIQUENESS.md)
+now prove the actual dual-to-primal theorem. Discrete FK phases and crossed
+strong uniqueness remain separate.

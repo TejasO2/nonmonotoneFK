@@ -1507,9 +1507,10 @@ adds the southwest cell needed for all four signed strict-vertex cases. The
 result is a genuine generic `GlobalAtMostOne` theorem from actual dual
 nonpercolation and an all-rectangle signed `RotationSphere`/face-equivalence
 family. Unlike the refuted unsigned wrapper, coverage is proved internally.
-That all-rectangle family is still missing: the `m=n=1` example is not enough,
-so no unconditional Theorem 1.11 follows. See
-[the signed split assembly guide](SIGNED-SPLIT-ASSEMBLY.md).
+The subsequent `SignedRectangleGeneral` and `SignedGridGlobalUniqueness` modules
+now supply that all-rectangle family and instantiate the theorem. Discrete FK
+phase and exact-one/strong-uniqueness assembly remain, so Theorem 1.11 is still
+not complete.
 
 ## Cactus DLR domination, proper residual stages, and source cluster windows
 
@@ -1615,3 +1616,18 @@ all-cylinder analogue fails; eventwise vanishing deviation is equivalent to the
 original candidate masses agreeing. This does not place the finite modifications
 in a fixed FK-DLR class or prove DLR uniqueness, regional cofinality or phase.
 See [the nonexchangeable tail guide](NONEXCHANGEABLE-INFINITE-RESIDUAL.md).
+
+## All-rectangle geometry and actual dual-to-primal GlobalAtMostOne
+
+`FK.SignedRectangleGeneral` constructs the complete direct all-rectangle
+counterclockwise rotation: local cycle and inverse calculations, complete
+bounded/exterior face-path classification, exact cell-plus-exterior quotient,
+Euler relation, signed incidence and whole-grid translated coverage. No
+rectangle-family premise remains. `FK.SignedGridGlobalUniqueness` instantiates
+the generic signed metric assembly with precisely that family and proves
+**`GlobalAtMostOne gridGraph ω` from actual dual nonpercolation**, rather than a
+finite containment or empty strict-interior result. This closes the planar
+configurationwise uniqueness component. It does not complete discrete FK limit
+uniqueness, primal exact-one, crossed free-DLR singleton, or Theorem 1.11, whose
+phase arguments remain separate. See
+[the all-rectangle/global uniqueness guide](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
