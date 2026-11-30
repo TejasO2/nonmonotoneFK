@@ -624,6 +624,7 @@ order. Read the actual imports when editing.
 
 | `CrossedFreeDLRUniqueness` | Orientation-insensitive finite DLR/restriction and eventual weak nested boxes convert extremal crossed laws to ordinary source limits, while prime-compactness supplies a class member; full canonical crossed free-DLR singleton for prime-subcritical/4p<1 parameters and discharged arbitrary-exterior primal identification. Not enhanced phase. |
 | `SignedCellAttachment` | Generic non-loop quadrilateral attachment: exact dart rotation/inverse and local cycles, `Option R.Face` quotient with face count, sphere preservation and Euler. Flip-compatible graph isos transport rotations/faces/spheres; inductive signed source/target data for every `rectanglePrimal 0 n`. Supplementary generic and one-column (`m=0`) construction, not the already-public all-`m,n` family, strict-interior coverage or FK phase. |
+| `HighParameterExactOne` | Ordinary q<1 source-family lower domination from empty devices, primal supercritical existence and complementary first-moment dual nonpercolation, joined by the unconditional signed planar geometry to ae ExactlyOneInfiniteCluster/count one for every source FK law when `criticalProb < p` and `4(1-p)<1`. Nonempty actual parameter/measure instances including q=1/2; no uniqueness, threshold equality, enhanced window or complete Theorem 1.11. |
 
 ## Reused external code
 

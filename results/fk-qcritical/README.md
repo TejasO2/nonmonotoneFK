@@ -319,6 +319,8 @@ theorem whose name resembles a result in the paper.
 
 - [Quadrilateral attachment and one-column rotations](docs/SIGNED-CELL-ATTACHMENT.md): exact face-quotient attachment and flip-reindexing give supplementary inductive signed data for every `rectanglePrimal 0 n`. This one-column (`m=0`) result does not replace the complete all-rectangle family and has no FK phase, strict-interior or general-width claim.
 
+- [High-rate primal exact-one phase](docs/HIGH-PARAMETER-EXACT-ONE.md): for every source FK measure at interior q<1 with ordinary `criticalProb < p` and `4(1-p) < 1`, ordinary lower domination and completed planar dual geometry yield a.s. exactly one infinite cluster. Nonempty parameter/source instances including q=1/2; no strong uniqueness, enhanced window, threshold equality or full Theorem 1.11.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

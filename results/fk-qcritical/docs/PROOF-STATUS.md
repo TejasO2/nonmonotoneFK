@@ -1664,3 +1664,23 @@ generic attachment and `m=0` result only. It does not claim a second all-`m,n`
 family, strict-interior coverage, an infinite FK law, Theorem 1.11, or any AG or
 enhanced phase step. Those obligations remain as listed above. See
 [the attachment guide](SIGNED-CELL-ATTACHMENT.md).
+
+## High-rate source-FK exact-one phase
+
+`FK.HighParameterExactOne` specializes `Proposition42Source` to empty star and
+cycle devices, proving ordinary Bernoulli-$p$ lower domination of every member
+of `SourceFKMeasures` at interior $q<1$. For
+$\operatorname{criticalProb}<p<1$ and $4(1-p)<1$, the lower product has
+full-probability infinite primal clusters and its complementary uniform dual
+product is first-moment nonpercolating. The unconditional all-rectangle signed
+planar theorem supplies at-most-one. Combining these genuinely proves almost-
+sure `ExactlyOneInfiniteCluster`, equivalently `infiniteClusterCount = 1`, for
+every source weak limit and every compatible source-DLR law.
+
+A high-rate parameter is constructed from the proved $\operatorname{criticalProb}
+<1$ bound, and actual source-weak-limit existence supplies nonvacuous $q<1$
+instances, including a parameter-free $q=1/2$ theorem. Exact-one does not imply
+singleton or strong uniqueness; it gives at-most-one conversion among source
+conventions, not equality of their laws. No threshold equality, enhanced AG
+range, arbitrary-dominant argument or finished Theorem 1.11 is claimed. See
+[the high-parameter phase guide](HIGH-PARAMETER-EXACT-ONE.md).

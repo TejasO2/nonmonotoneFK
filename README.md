@@ -651,8 +651,16 @@ flip-reindexing, then signed one-cell-wide `rectanglePrimal 0 n` rotations for
 every `n`. This is independent of the completed direct all-rectangle family and
 has no enhanced/FK-phase claim.
 
-Current release check: **9,648 build jobs**, **5,266 audited declarations**, and
-**518 documented FK modules**.
+The new [high-rate primal source-FK phase](results/fk-qcritical/docs/HIGH-PARAMETER-EXACT-ONE.md)
+proves almost-sure exactly-one infinite cluster for every source FK law when
+$0<q<1$, $\operatorname{criticalProb}<p<1$ and $4(1-p)<1$. Ordinary lower
+supercriticality uses empty-device Prop 4.2, while complementary dual first-moment
+nonpercolation drives the completed all-rectangle planar theorem. Nonvacuous
+actual $q<1$ source measures are supplied, but neither the FK family singleton,
+$p_c=1/2$ nor the general enhanced Theorem 1.11 is asserted.
+
+Current release check: **9,649 build jobs**, **5,274 audited declarations**, and
+**519 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
