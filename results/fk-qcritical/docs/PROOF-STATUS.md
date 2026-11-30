@@ -2115,6 +2115,32 @@ stationary distribution. It does not contradict the proved
 give any source/singleton or phase, assert that an overlay is FK, or set a
 critical value. See
 [the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).
+
+## Cyclic literal-upper stratum total below one
+
+`FK.CyclicLiteralUpper` computes an explicit positive simple-cycle profile.
+On the complete three-vertex graph at $q=p=1/2$, with direct edge in the cycle
+family and path exponent two, the actual upper rates are $5/8$ on that edge and
+$2/3$ on the other two. There is no surrogate homogeneous or unknown formula:
+theorem `enhancedUpperLaw_eq_product` identifies the literal configured product.
+
+At root base $\{0,1\}$, the singleton-pair frontier event is precisely both
+auxiliary open-coordinate outsiders closed, whose product mass is $(1/3)^2=1/9$.
+Nontrivial higher-box orientation is not ignored: arbitrary regional source/
+target choices are transported by explicit unordered-join identities into a
+canonical three-edge triangle. There, failure of the unique extra vertex to
+attach to base $\{0,1\}$ happens precisely for the all-closed configuration
+and the direct-edge-only configuration. Their weights total $3/64$ inside
+$Z=23/64$, so the full attachment event has free FK mass $20/23$.
+
+Only the two strata containing the base can contribute, hence the literal tsum is
+$1/9+20/23=203/207=1-4/207$, not one. This is a non-vacuous cyclic below-unit
+obstruction complementing the two-vertex over-unit 7/6 case, not the requested
+positive cactus strict-window unit-total identity. It does not decide that
+infinite-cactus hypothesis, prove source-class uniqueness, refute state-dependent
+Glauber invariance, or establish any enhanced phase. See
+[the cyclic literal-upper guide](CYCLIC-LITERAL-UPPER.md).
+[the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).
 [the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).
 [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
 (EXPLICIT-PEIERLS.md).

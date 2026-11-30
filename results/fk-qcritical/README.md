@@ -352,6 +352,8 @@ theorem whose name resembles a result in the paper.
 
 - [Constant-max-rate refresh obstruction](docs/MAX-RATE-REFRESH-OBSTRUCTION.md): actual free parallel-edge FK partition 7/16 and open mass 4/7 versus unconditional prime-refresh mass 2/3, exact difference 2/21 and off-edge conditional dichotomy 1/2 versus 2/3. Finite counterexample to constant-max resampling, not to FK Glauber invariance.
 
+- [Cyclic literal-upper unit-total obstruction](docs/CYCLIC-LITERAL-UPPER.md): on the complete three-vertex graph, actual base strata give 1/9+20/23=203/207<1 at q=p=1/2, with direct 5/8/auxiliary 2/3 upper rates and explicit free-FK transport. Opposite sign to the two-vertex 7/6 obstruction; no infinite-cactus or phase inference.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

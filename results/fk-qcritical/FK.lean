@@ -533,3 +533,4 @@ import FK.HighParameterSourceDLR
 import FK.RobustArmNull
 import FK.FiniteContactCertificate
 import FK.MaxRateRefreshObstruction
+import FK.CyclicLiteralUpper

@@ -656,6 +656,8 @@ order. Read the actual imports when editing.
 
 | `MaxRateRefreshObstruction` | Exact free two-parallel-edge model at q=p=1/2: Z=7/16 and stationary marginal 4/7; one unconditional p'=2/3 update gives 2/3, discrepancy 2/21, so not FK-invariant. Auxiliary-open/closed conditional rates 1/2 versus 2/3 prove state dependence. Finite obstruction only; no contradiction to state-dependent FK Glauber invariance. |
 
+| `CyclicLiteralUpper` | Complete three-vertex graph at q=p=1/2 computes exact positive upper rates, free triangle Z=23/64 and attachment 20/23 by actual region transports. Root base strata 1/9 and 20/23 sum to 203/207=1-4/207, so literal unit-total identity is false on this cyclic model. Finite below-unit obstruction only, not an infinite-cactus/phase singleton result. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

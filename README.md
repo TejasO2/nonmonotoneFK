@@ -779,8 +779,13 @@ q=p=1/2, but 2/3 after an unconditional p' refresh, a discrepancy 2/21. The
 auxiliary-open/closed rates 1/2 versus 2/3 identify the required state-dependent
 FK heat bath; valid state-dependent invariance is not contradicted.
 
-Current release check: **9,670 build jobs**, **5,570 audited declarations**, and
-**540 documented FK modules**.
+The [cyclic literal-upper obstruction](results/fk-qcritical/docs/CYCLIC-LITERAL-UPPER.md)
+computes base strata 1/9 and 20/23 on a real free triangle, giving 203/207<1 at
+positive q<1. It includes region-orientation and free-FK normalization tests,
+but makes no claim about the infinite-cactus enhanced hypothesis.
+
+Current release check: **9,671 build jobs**, **5,589 audited declarations**, and
+**541 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
