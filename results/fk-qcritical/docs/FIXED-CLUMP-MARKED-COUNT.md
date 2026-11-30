@@ -35,5 +35,6 @@ However, `clumpTileEvent D` is not identified with the different
 latter. It also proves no measure-nullity or uniqueness result. The downstream
 first-moment argument must still supply the exact positive fixed-clump
 normalization, translation invariance, probability/measure hypotheses and
-finite-energy where needed. See the separate clump and sparse-tile guides for
-those interfaces.
+finite-energy where needed. The subsequent [Følner composition](FIXED-CLUMP-BURTON-KEANE.md)
+uses this exact centered bound to obtain three-cluster exclusion for its stated
+measure classes. This count file itself still proves no measure result.

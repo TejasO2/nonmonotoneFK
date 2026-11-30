@@ -1303,9 +1303,11 @@ profile; spokes are unchanged. The established strict penalty window and
 product domination then prove zero for every measurable upper subevent of actual
 percolation. This uses no bounded-radius cactus pivot surgery and assumes no
 `R`, `candidate` or `T`. It remains specific to the explicit Husimi cactus. No
-source device package matching `D.Scycle` to the direct bonds, source-FK window,
-general quasi-transitive essential enhancement or main theorem follows. See
-[the cactus deactivation guide](CACTUS-DEACTIVATION-SHIFT.md).
+source weak-limit window, general quasi-transitive essential enhancement or
+main theorem follows from that module alone. The separate
+`FK.CactusSourceDevices` package now supplies the exact direct-bond device match;
+see [the cactus deactivation guide](CACTUS-DEACTIVATION-SHIFT.md) and
+[the source-device guide](CACTUS-SOURCE-DEVICES.md).
 
 ## Sparse-tile simultaneous counting and its remaining clump certificate
 
@@ -1365,8 +1367,11 @@ attachments avoid the original roots and retain finite support. This resolves
 the previously missing finite connected-clump geometry. Its event is the fixed
 `clumpTileEvent D`, not the earlier `squareTileTrifurcationEvent N`, and this
 file does not perform the event-reindexed count or Følner normalization. Burton–
-Keane therefore remains open pending that probabilistic adapter. See
-[the disjoint-clump guide](DISJOINT-TRIFURCATION-CLUMPS.md).
+Keane was therefore still open at that handoff; the later
+`FixedClumpMarkedCount`, `FixedClumpFolner` and `FixedClumpBurtonKeane` modules
+now provide the event-reindexed count and probabilistic three-cluster
+exclusion for the stated measure classes. Full at-most-one/count constancy and
+measure-specific FK instantiation remain open.
 
 ## Constructed fixed-clump count adapter
 
@@ -1380,3 +1385,25 @@ required. This supplies the configurationwise `hcount` for the fixed-clump
 first-moment argument, but does not identify the event with
 `squareTileTrifurcationEvent N` or prove its measure normalization/nullity.
 See [the fixed-clump count guide](FIXED-CLUMP-MARKED-COUNT.md).
+
+## Fixed-clump three-cluster exclusion and exact cactus device matching
+
+`FK.FixedClumpFolner` normalizes the actual centered fixed-clump event directly
+on `squareWindow n` using only translation invariance, expands the geometric
+`tileBound` affinely, and applies the real Følner first-moment theorem.
+`FK.FixedClumpBurtonKeane` discharges that count with the constructed clumps.
+For every translation-invariant probability measure, it proves
+`μ (TrifurcationBoxEvent gridGraph) = 0`; with
+`FinitePatternInsertionTolerance` it also proves zero probability of
+`ThreeInfiniteClusters`. This is a genuine three-cluster exclusion at those
+explicit measure classes, not full cluster-count uniqueness, ergodicity, phase
+existence or an FK instantiation. The exactly-two and count-constancy steps
+remain separate. See [the fixed-clump Burton–Keane guide](FIXED-CLUMP-BURTON-KEANE.md).
+
+`FK.CactusSourceDevices` constructs a genuine `SourceEnhancementDevices`
+package on the Husimi cactus with definitionally `Scycle = Set.range baseEdge`
+and `Dcycle = triangleDevice`, real star/cycle geometry, and the exact global
+deactivation-set match. This closes the source-device compatibility gap for
+that model. The upper-law/source weak-limit nonpercolation and uniqueness steps
+remain separate; no general FK phase follows merely from matching devices.
+See [the cactus source-device guide](CACTUS-SOURCE-DEVICES.md).

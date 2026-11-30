@@ -49,5 +49,8 @@ clump, **not** the earlier `squareTileTrifurcationEvent N` used by the generic
 sparse-tile Følner corollaries. This module does not identify those events,
 reindex the marked count, normalize its first moment, or prove the final
 probabilistic contradiction. An adapter to `SparseTileAssembly` and a positive
-fixed-clump first-moment/Følner argument are therefore still required. No
-unconditional Burton–Keane, `GlobalAtMostOne`, or FK phase claim is made.
+fixed-clump first-moment/Følner argument were therefore still required at that handoff. The subsequent
+[fixed-clump Burton–Keane composition](FIXED-CLUMP-BURTON-KEANE.md) now proves
+those three-cluster exclusion results for its explicitly displayed measure
+classes. Full at-most-one/count constancy and particular FK-law instantiation
+remain open.

@@ -55,5 +55,7 @@ No `SourceEnhancementDevices` package with
 `D.Scycle = Set.range baseEdge` is constructed here. Consequently this theorem
 alone does not instantiate the source weak-limit window or root-uniform source
 assembly. No source-FK phase, uniqueness, lower window or Theorem 1.4/1.10/1.11
-is claimed. Matching the direct-bond family to a real source device package and
-handling general essential enhancements remain separate tasks.
+is claimed by that module alone. The subsequent
+[matched cactus source devices](CACTUS-SOURCE-DEVICES.md) now construct the
+actual package and prove direct-bond compatibility; source weak-limit and
+general essential-enhancement work remain separate tasks.

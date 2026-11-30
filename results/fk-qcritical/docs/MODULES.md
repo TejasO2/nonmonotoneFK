@@ -583,6 +583,10 @@ order. Read the actual imports when editing.
 
 | `RectangleRotationObstruction` | Lower-left rotation proves every rotation system identifies the bottom upper face with the left exterior, while rectanglePair requires them distinct. No RotationSphere/faceEquiv family can satisfy the earlier assembly’s exact incidence; scoped orientation obstruction, not a counterexample to Theorem 1.11. |
 
+| `FixedClumpFolner` | Direct centered fixed-clump translation-mass normalization and Følner first-moment nullity from affine hcount, explicitly expanding tileBound; three-cluster version under actual finite-pattern insertion. |
+| `FixedClumpBurtonKeane` | Constructed-count composition: TrifurcationBoxEvent nullity for every translation-invariant probability measure, and ThreeInfiniteClusters nullity with finite-pattern insertion tolerance; all-automorphism corollary. Not full at-most-one or an FK instance. |
+| `CactusSourceDevices` | Genuine Husimi cactus SourceEnhancementDevices with definitive Scycle=range baseEdge, Dcycle=triangleDevice, real packed star and direct cycle fields, plus matching global DeactivationShift. Source upper-law/weak-limit assembly remains separate. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

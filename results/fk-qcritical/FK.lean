@@ -310,6 +310,7 @@ import FK.CactusPaths
 import FK.CactusShift
 import FK.CactusGeometry
 import FK.CactusDeactivationShift
+import FK.CactusSourceDevices
 import FK.GraphConnectionTransport
 import FK.NestedStageConnection
 import FK.StageEscapeGeometry
@@ -480,6 +481,8 @@ import FK.TerminalForest
 import FK.SparseTileAssembly
 import FK.DisjointTrifurcationClumps
 import FK.FixedClumpMarkedCount
+import FK.FixedClumpFolner
+import FK.FixedClumpBurtonKeane
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual

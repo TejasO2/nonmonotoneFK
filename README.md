@@ -518,8 +518,9 @@ open rather than being inferred vacuously.
 The new [cactus deactivation theorem](results/fk-qcritical/docs/CACTUS-DEACTIVATION-SHIFT.md)
 proves actual fixed-root and global `DeactivationShift` at the explicit Husimi
 cactus's exact ordinary critical value, using its two-rate branching penalty
-window rather than pivot surgery. Matching the direct-bond family to a source
-device package and obtaining an FK/source phase remain separate open steps.
+window rather than pivot surgery. The later [matched source-device package](results/fk-qcritical/docs/CACTUS-SOURCE-DEVICES.md)
+now identifies its direct-bond family exactly; obtaining the source weak-limit
+and full FK/source phase remain separate open steps.
 
 The [sparse-tile assembly](results/fk-qcritical/docs/SPARSE-TILE-ASSEMBLY.md)
 now proves simultaneous marked-clump contraction, real first-exit square-
@@ -540,17 +541,25 @@ The subsequent [rectangular orientation obstruction](results/fk-qcritical/docs/R
 proves the first package's exact incidence premises inconsistent, so its Global
 AtMostOne implication is vacuous and an orientation repair is required. The
 second genuinely constructs fixed connected clumps, sparse disjoint translates
-and finite arm data; its fixed-clump event still needs probabilistic assembly.
-Theorem 1.11 and Burton–Keane remain incomplete.
+and finite arm data. The subsequent [fixed-clump Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
+now proves three-cluster exclusion for translation-invariant probability
+measures with finite-pattern insertion tolerance. Full at-most-one/count
+constancy and particular FK-law instantiation remain open, as is Theorem 1.11.
 
 A subsequent [fixed-clump counting adapter](results/fk-qcritical/docs/FIXED-CLUMP-MARKED-COUNT.md)
 now discharges the actual `hcount` for the constructed clump event on both
 centered and tile-indexed sparse windows. It proves the affine bound without
-extra geometry, while leaving positive-mass/Følner normalization and the
-resulting probabilistic conclusion to the next step.
+extra geometry; [its direct Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
+then proves the three-cluster exclusion for the exact measure classes just
+described, without identifying the fixed event with the older square event.
 
-Current release check: **9,622 build jobs**, **4,889 audited declarations**, and
-**492 documented FK modules**.
+A separate [cactus source-device construction](results/fk-qcritical/docs/CACTUS-SOURCE-DEVICES.md)
+now supplies the actual `SourceEnhancementDevices` package with
+`Scycle = Set.range baseEdge`, exactly matching the proved cactus deactivation
+shift. The source upper-law and full enhanced phase require later assembly.
+
+Current release check: **9,625 build jobs**, **4,909 audited declarations**, and
+**495 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
