@@ -2289,3 +2289,45 @@ See [the countable-dominant guide](COUNTABLY-SUPPORTED-DOMINATOR.md).
 [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
 (EXPLICIT-PEIERLS.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).
+
+
+## Exact one-block defect on the actual infinite cactus
+
+`FK.CactusTriangleBlock` constructs each induced cactus triangle over an edge
+of the reduced-word tree and proves its finite box has exactly three bond
+coordinates. Explicit graph transport gives free-FK attachment probability
+$20/23$, while the actual literal upper law at $q=p=1/2$ has direct and
+spoke rates $5/8$ and $2/3$, with independent attachment probability $8/9$.
+
+Crucially, the exterior product remains present. If $F$ is its closed-frontier
+mass, the theorem proves an explicit finite closed cylinder has positive
+mass, $F>0$, and the exact identities
+$$
+
+ \operatorname{stratumTerm}=F\frac{20}{23},\qquad
+ P(\operatorname{region}=T)=F\frac89,
+$$
+
+with correction $F(4/207)$. The strict single-block defect does not establish
+any global stratum-total defect or unit total: larger strata are unknown.
+The displayed parameters are not identified with the subcritical enhanced
+window. No source singleton, FK DLR membership, or AG conclusion follows.
+See [the triangle-block guide](CACTUS-TRIANGLE-BLOCK.md).
+
+## Positive scale-dependent bounded alternating contacts
+
+`FK.ScaleContactCertificate` defines four genuinely bounded arms in one
+actual translated primal/cell rectangle. At every $N$, a finite explicit
+cylinder forces two primal and two complementary-dual arms and has positive
+critical mass. Translation/dual-coordinate support calculations give
+$P_{1/2}(ScaleAlternatingArms\;N)\ge2^{-(4N+10)}$, with the ENNReal formula
+using $\operatorname{ofReal}(1/2)$ raised to $4(N+2)+2$.
+
+A finite patch of the public exact-one ray supplies a member satisfying
+`CriticalCoexistence` and having both named primal contacts in its infinite
+primal cluster and both dual contacts in infinite complementary-dual
+clusters. This is compatibility at a witness, not positive probability of
+`CriticalCoexistence`, and the four bounded arms in the other realizations
+are not asserted to be infinite. The estimate decreases with scale and is
+not uniform RSW, Harris, Kesten or $\operatorname{criticalProb}=1/2$.
+See [the scale-contact guide](SCALE-CONTACT-CERTIFICATE.md).

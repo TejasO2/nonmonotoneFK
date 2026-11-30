@@ -669,6 +669,10 @@ order. Read the actual imports when editing.
 | `HighParameterBoundaryObstruction` | Genuine one-bond grid box and open three-edge exterior detour send canonical source partition to wired boundary while free rectangle stays free. Exact Zfree=pq+(1-p)q² and Zwired=q, all-open mass prime versus p, plus unequal PMF/measure/global conditionalLaw at q≠1,0<p<1. Obstruction to pointwise identification only, not DLR nonuniqueness or all-region class failure. |
 | `CountablySupportedDominator` | Countable family of adaptive closed-frontier exhaustions and a.e. pointwise good-set intersections give same ordered-cylinder conditional limits and equality for ordered-DLR laws under a countable-frequently-closed-boundary family. Instantiated to pairwise/singleton source uniqueness from countable full-mass nonpercolating carriers, with compactness and Prop1.8(2). Remains strictly countable-scoped, not arbitrary-dominant Theorem 5.1. |
 
+| `CactusTriangleBlock` | Exact one-triangle random-region calculation on the actual infinite Husimi triangle cactus at q=p=1/2. Three-coordinate induced-region transport gives literal upper rates 5/8/2/3, free FK attachment 20/23 and independent-product attachment 8/9. Retains positive exterior frontier mass F and proves stratum F(20/23), region F(8/9), exact defect F(4/207). No unit totals or source singleton. |
+
+| `ScaleContactCertificate` | One-box primal/complementary-dual alternating arms at every N with explicit finite cylinder and critical mass ≥2^{-(4N+10)}. A finite patch of the exact-one ray gives a witness whose two primal and two dual named contacts lie in infinite clusters. Coexistence/infinite-contact are existential at the witness only; no positive coexistence mass, uniform RSW or pc=1/2. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

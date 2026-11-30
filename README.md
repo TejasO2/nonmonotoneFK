@@ -822,8 +822,21 @@ selected closed-frontier exhaustions. It proves pairwise and strong source
 uniqueness for a common dominant with a countable full-mass nonpercolating
 carrier. The arbitrary-dominant form of Theorem 5.1 remains open.
 
-Current release check: **9,678 build jobs**, **5,685 audited declarations**, and
-**548 documented FK modules**.
+The [infinite-cactus triangle-stratum calculation](results/fk-qcritical/docs/CACTUS-TRIANGLE-BLOCK.md)
+now preserves the full exterior product while comparing a literal upper-law
+region mass $F(8/9)$ with its free-FK stratum term $F(20/23)$, and proves the
+strict missing factor $F(4/207)$. This is an exact one-block defect, not a
+unit-total identity or a source-uniqueness theorem.
+
+The [scale-bounded alternating-arm package](results/fk-qcritical/docs/SCALE-CONTACT-CERTIFICATE.md)
+replaces null robust all-box arms by paths in one genuine translated box. An
+explicit cylinder has positive critical mass at every $N$ and lower bound
+$2^{-(4N+10)}$; a constructed member has exact-one primal/dual coexistence
+and four infinite contacts. Positivity of the coexistence event and uniform
+RSW remain unproved.
+
+Current release check: **9,680 build jobs**, **5,704 audited declarations**, and
+**550 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
