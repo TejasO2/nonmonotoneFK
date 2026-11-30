@@ -514,3 +514,5 @@ import FK.SignedCellAttachment
 import FK.HighParameterExactOne
 import FK.SquareCycleEnhancement
 import FK.CactusEnhancedUnitTotal
+import FK.ResidualTailDLR
+import FK.CriticalSelfDuality

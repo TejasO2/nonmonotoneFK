@@ -670,8 +670,21 @@ isolates the sole remaining unit-stratum premise for the strict-window dominant
 and proves $p=0$ and positive-rate $q=1,pc0$ nonvacuity. Positive $q<1$ enhanced
 uniqueness and general Theorem 5.1 remain explicitly open.
 
-Current release check: **9,651 build jobs**, **5,288 audited declarations**, and
-**521 documented FK modules**.
+The [modular tail-to-DLR bridge](results/fk-qcritical/docs/RESIDUAL-TAIL-DLR.md)
+proves same-specification DLR equality iff exterior-tail restrictions agree.
+A specification liminf is tail measurable and reverse-martingale/recovering-
+integration identifies every finite-cylinder mass. Product residual and coherent
+source-DLR adapters retain their actual hypotheses; arbitrary pair equality is
+not supplied.
+
+The [critical self-duality and coexistence package](results/fk-qcritical/docs/CRITICAL-SELF-DUALITY.md)
+proves the exact Bernoulli face-dual law at 1/2, dual Burton–Keane on one sample,
+and exact root-theta/probability characterizations of primal/dual exact-one
+coexistence. Excluding such coexistence yields pc≥1/2 conditionally; no planar
+arms, RSW or threshold equality is claimed.
+
+Current release check: **9,653 build jobs**, **5,317 audited declarations**, and
+**523 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

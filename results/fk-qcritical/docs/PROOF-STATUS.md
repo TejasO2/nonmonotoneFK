@@ -1719,3 +1719,44 @@ and an explicit all-finite-region Bernoulli DLR proof with ordinary critical
 nonpercolation. The positive-$q<1$ unit-total identity, adaptive likelihood
 replacement, enhanced equation (9), and strict-window singleton remain open.
 See [the cactus unit-total guide](CACTUS-ENHANCED-UNIT-TOTAL.md).
+
+## Tail-to-DLR substitution
+
+`FK.ResidualTailDLR` proves that two laws satisfying the same actual FK
+specification are equal iff their exterior-tail trims are equal. The finite FK
+conditional values for a fixed event form bounded exterior-measurable stages;
+their liminf is tail measurable. Actual DLR reverse-martingale convergence,
+dominated convergence and exact finite-box integration recover the original
+finite-cylinder mass. Comparing this common specification integrand under the
+equal trims therefore proves equality of the original laws, not merely equality
+of their tail observables. The all-region source version uses one coherent
+`SourceConvention` and an arbitrary vertex exhaustion for the filtration.
+
+The doubled-product corollary retains exact finite-difference rate hypotheses,
+a positive lower rate and **both** sources' common DLR membership. This is a
+new reusable replacement after residual tail equality, not a proof of arbitrary
+source-tail equality or noncofinal cylinder equality. General Theorem 5.1,
+adaptive regions and source-FK singleton remain open. See
+[the residual tail bridge guide](RESIDUAL-TAIL-DLR.md).
+
+## Critical self-duality and the conditional Harris coexistence reduction
+
+`FK.CriticalSelfDuality` transports ordinary Bernoulli $p$ under the actual face
+cross equivalence to dual Bernoulli $\sigma p$, giving exact dual law self-
+duality at $1/2$ on the shifted same graph. It transports ordinary Burton–Keane
+into the complementary dual on the same sample and defines/proves measurable
+the event that primal and complementary dual each have exactly one infinite
+open cluster.
+
+Positive root percolation at $1/2$ is equivalent to almost-sure coexistence;
+root zero is equivalent to failure of coexistence. The package also proves
+exact coexistence probability $0$/$1$ characterizations and the resulting
+zero-or-one event mass. These are exact dichotomies of known facts, not a proof
+of which critical case holds.
+
+The theorem `half_le_criticalProb_of_not_ae_criticalCoexistence` retains the
+whole non-coexistence premise. Excluding coexistence would give $1/2\le p_c$,
+but the actual one-contact alternating arms, planar contradiction, Harris
+critical nonpercolation and RSW/lower-supercritical Kesten argument remain
+unproved. Criticality equality and all FK phase consequences remain separate.
+See [the self-dual coexistence guide](CRITICAL-SELF-DUALITY.md).
