@@ -677,6 +677,8 @@ order. Read the actual imports when editing.
 
 | `HighParameterSourceFamily` | At 0<q<1, supercritical p and 4(1-p)<1, every actual source FK member has ae GlobalAtMostOne and belongs to every compatible geometric all-region source-DLR class. Hence literal SourceFKMeasures equals each such SourceDLRMeasures class and all those conventions agree as sets. Eq to selected highPrimalStageLaw iff common exterior tail; source singleton iff all source tail trims agree. Not actual law/tail agreement or pc=1/2. |
 
+| `RecurrentScaleContact` | General mutual independence of pairwise-disjoint finite-support events under arbitrary infinite products, instantiated for separated horizontal translates of the true scaleContactCylinder. Second Borel–Cantelli gives full-mass infinitely recurring actual bounded four-arm blocks at every N and all scales, with unbounded-index ae form. No fixed-root infinite arm, coexistence mass, uniform RSW or Harris/Kesten. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

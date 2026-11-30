@@ -849,8 +849,14 @@ such DLR classes are set-equal, and the wide free-limit member belongs to the
 common class. Strong uniqueness is reduced exactly to agreement of the
 exterior-tail trims; that agreement remains unproved.
 
-Current release check: **9,682 build jobs**, **5,724 audited declarations**, and
-**552 documented FK modules**.
+A new [Borel–Cantelli recurrence theorem](results/fk-qcritical/docs/RECURRENT-SCALE-CONTACT.md)
+constructs independent disjoint-support copies of the scale-contact cylinder,
+proving almost-sure infinitely recurring bounded alternating arms at each
+finite scale and all scales jointly. It is a recurrence of separated finite
+boxes, not positive coexistence, fixed infinite arms, or RSW.
+
+Current release check: **9,683 build jobs**, **5,731 audited declarations**, and
+**553 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

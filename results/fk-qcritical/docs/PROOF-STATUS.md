@@ -2383,3 +2383,26 @@ equivalence results are not tail-agreement or uniqueness proofs. The finite
 source/free detour obstruction is neither denied nor bypassed pointwise.
 No enhanced window, full Theorem 1.10/1.11 or $\operatorname{criticalProb}=1/2$
 follows. See [the common-class guide](HIGH-PARAMETER-SOURCE-FAMILY.md).
+
+
+## Almost-sure recurrence of bounded alternating-contact blocks
+
+`FK.RecurrentScaleContact` proves mutual independence for arbitrary pairwise
+disjoint finite-support events under any independent infinite product of
+probability measures. Coordinate restriction and finite-intersection
+product identities establish the theorem without assuming independence of
+the target arm predicates from a separate hypothesis.
+
+On the real grid, translations spaced by twice the explicit support-column
+bound make successive scale-contact supports pairwise disjoint. Every copied
+finite cylinder has equal positive mass at Bernoulli `half` and forces the
+same actual bounded two-primal/two-complementary-dual arms. Second
+Borel--Cantelli gives almost-sure infinitely recurring controlling cylinders;
+measure monotonicity transfers this to $ScaleAlternatingArms\;N$. A
+countable intersection gives all scales simultaneously, in explicit
+$\forall N\,\forall j\,\exists k\ge j$ form for some later translated block.
+
+The bonds in the different bounded contacts are not asserted connected to
+each other or to one fixed infinite cluster. This is not positive mass of
+`CriticalCoexistence`, a fixed infinite arm, uniform RSW, Harris/Kesten or
+$p_c=1/2$. See [the recurrent-contact guide](RECURRENT-SCALE-CONTACT.md).

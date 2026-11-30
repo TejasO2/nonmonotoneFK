@@ -368,6 +368,7 @@ theorem whose name resembles a result in the paper.
 - [Countable-carrier dominant uniqueness](docs/COUNTABLY-SUPPORTED-DOMINATOR.md): intersect reverse-martingale good sets across countably many adaptive exhaustions, then choose closed subsequences to prove pairwise source-DLR equality and strong singleton forms from countable full-mass nonpercolating dominants. Not arbitrary-dominant Theorem 5.1.
 
 - [Common high-param source specification](docs/HIGH-PARAMETER-SOURCE-FAMILY.md): every actual source FK law at supercritical p and 4(1-p)<1 has ae at-most-one and belongs to every compatible source-DLR convention, giving exact family/class equality across conventions. Strong singleton is equivalent to common exterior-tail trims, which remain unproved; shared membership is not law equality.
+- [Recurrent bounded alternating contacts](docs/RECURRENT-SCALE-CONTACT.md): genuine finite-support mutual independence and separated grid blocks give full-mass infinitely recurring actual bounded arms at each N and across all scales. Spatially separated finite contacts only; no fixed infinite arm, coexisting cluster probability, uniform RSW or Harris/Kesten claim.
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
