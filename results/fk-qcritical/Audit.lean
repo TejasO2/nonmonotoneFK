@@ -4246,3 +4246,8 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.condExp_first_singleOpen_at_sample
 #print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.Numeric.condExp_second_singleOpen_at_sample
 #print axioms FKLimit.JointStoppedKernel.TwoCoordinateUniform.source_marginals_equal
+
+/-! ## Genuine vertex cuts preserve spanning-tree degrees -/
+#print axioms FK.BurtonKeane.SeparatingSpanningTree.exists_adj_avoids
+#print axioms FK.BurtonKeane.SeparatingSpanningTree.three_le_degree_of_three_separated_neighbours
+#print axioms FK.BurtonKeane.SeparatingSpanningTree.markedCount_le_of_spanningSubgraph

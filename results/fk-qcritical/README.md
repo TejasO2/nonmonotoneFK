@@ -236,6 +236,8 @@ theorem whose name resembles a result in the paper.
 
 - [Finite stopped-region conditional fibres](docs/FINITE-CLOSED-REGION.md): genuine source-swap stopped conditional transport and exact finite-fibre disintegration, with a positive uniform instantiation of the joint agreement condition; not a nonexchangeable FK DLR theorem.
 
+- [Spanning-tree vertex cuts](docs/SEPARATING-SPANNING-TREE.md): first-edge path transport proves genuine three-way separated neighbours retain degree in each connected spanning subgraph, with a scoped finite marked-count adapter. No FK trifurcation-box or infinite-cluster construction is supplied.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

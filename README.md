@@ -446,10 +446,14 @@ general FK enhancement, global planar or three-cluster theorem. A further
 proves correct stopped-condition transport, general finite normalized-fibre
 disintegration, and a positive uniform model satisfying the stopped-agreement
 premise. Its independent main and audit rebuilds are clean; it is not an
-infinite-volume FK or nonexchangeable Theorem 5.1 construction.
+infinite-volume FK or nonexchangeable Theorem 5.1 construction. A complementary
+[spanning-tree vertex-cut theorem](results/fk-qcritical/docs/SEPARATING-SPANNING-TREE.md)
+also preserves genuine three-way separation under every connected spanning
+subgraph and supplies a genuine marked-count adapter. It does not construct the
+probabilistic trifurcation boxes or open forests still required by Burton–Keane.
 
-Current release check: **9,587 build jobs**, **4,083 audited declarations**, and
-**457 documented FK modules**.
+Current release check: **9,588 build jobs**, **4,086 audited declarations**, and
+**458 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

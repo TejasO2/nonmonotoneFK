@@ -945,3 +945,19 @@ conditional value at positive mass. The resulting two candidate marginals
 coincide, as exchangeability already forces: this is an exact finite mechanism
 instance, not a nonexchangeable DLR construction or Theorem 5.1. See
 [the finite closed-region guide](FINITE-CLOSED-REGION.md).
+
+## True vertex separation survives every spanning tree
+
+`FK.SeparatingSpanningTree` supplies exact graph machinery for replacing the
+incorrect arm-counting idea. If three original neighbours are pairwise unable
+to join by a walk avoiding their common centre, then every connected spanning
+subgraph must contain three distinct neighbours of that centre. The proof only
+takes first darts of simple paths and maps their remaining supports; no bridge
+condition on those incident edges is imposed. The corresponding finite marked-
+count theorem retains every acyclicity, non-isolation and leaf-boundary
+hypothesis explicitly. This eliminates one incorrect combinatorial inference,
+not the central probability construction: new outer-separated finite-box
+trifurcations and associated open graphs still must be constructed, with their
+boundary estimates. The empty patch/all-open event still fails the necessary
+three-way exterior-splitting premise. See
+[the spanning-tree separation guide](SEPARATING-SPANNING-TREE.md).

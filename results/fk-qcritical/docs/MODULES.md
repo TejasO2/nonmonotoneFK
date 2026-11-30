@@ -529,6 +529,8 @@ order. Read the actual imports when editing.
 | `TreeBranchBound` | Finite-tree degree-sum bound on branchpoints by leaves/boundary, by an integer rank/counting proof. |
 | `EncounterTreeBound` | Adapter turning a supplied encounter tree with boundary leaves and high-degree marked vertices into a marked-count bound; tree geometry remains an input. |
 
+| `SeparatingSpanningTree` | Genuine pairwise vertex-avoidance-separated neighbours force degree at least three in every connected spanning subgraph, via first darts of simple paths. Includes the finite marked-count adapter with all forest/leaf inputs retained. No actual FK trifurcation boxes, probabilistic three-cluster input or Burton–Keane conclusion. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
