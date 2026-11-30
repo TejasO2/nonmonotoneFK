@@ -693,6 +693,12 @@ order. Read the actual imports when editing.
 
 | `OrdinaryTwoPoint` | FKG plus ae GlobalAtMostOne gives θxθy≤P(x↔y) under actual OpenConnected; graph automorphism/translation gives θx=θ0 for square lattice. Genuine Finset FKG induction products of joint rooted arms then all-pair collisions implies θ0^|S| lower bounds, unconditional above existing pc_aut root threshold and explicit positive formulas at ExplicitPeierls rate 564911/608400. No pc refinement/critical RSW or p=1/2 claim. |
 
+| `CactusProductDominantObstruction` | Singleton midpoint anti-monotone closed-frontier ordering gives every probability law stronger than literal upper a mass ≤(1-p')² versus strict canonical-DLR excess. No independence assumption needed in general: if rho dominates both literal upper and all actual SourceFKMeasures at explicit interval, its stratum sum<1 and HasUnitStratumTotals is false. Alternative must NOT strengthen upper; no uniqueness/nonuniqueness conclusion. |
+
+| `PicketFenceSource` | Actual wide-box north-ray schedule has free canonical exterior partition by full open-walk induction, hence source/free normalized laws coincide at every positive q,p≤1; full high first-moment source sequence converges to highPrimalStageLaw. Explicit infinite disjoint north branches show schedule ≠ closedExterior, but no multiple limiting-clusters or arbitrary-source claim. |
+
+| `BBRCellCriticalWindow` | Explicit synchronized BBR seed D_{b,c}(p)=b min(p/c,1), zero at zero and b at c≥0, pulls the essential BBR interval below actual grid criticalProb via π∈[0,c). Cell-enhanced marginal positive versus ordinary zero, plus upperWeights≤p′ giving literal FK upper zero root for p′<pc, and exact-profile enhanced positivity. Reference overlay not FK/source/DLR/hAG. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -903,8 +903,16 @@ translation giving a distance-free root bound. A finite-set induction gives
 $\theta_0^{|S|}$ for all-pair collision. Explicit formulas are numerical
 consequences above the existing root threshold—not new threshold estimates.
 
-Current release check: **9,690 build jobs**, **5,858 audited declarations**, and
-**560 documented FK modules**.
+Additional results show [upper strengthening cannot repair cactus unit totals](results/fk-qcritical/docs/CACTUS-PRODUCT-DOMINANT-OBSTRUCTION.md),
+construct an explicit [picket-fence canonical source assembly](results/fk-qcritical/docs/PICKET-FENCE-SOURCE.md)
+with disconnected infinite exterior branches, and synchronize
+[BBR-cell reference windows](results/fk-qcritical/docs/BBR-CELL-CRITICAL-WINDOW.md)
+below the actual grid threshold. The third is a strict separation of reference
+marginals—not an FK source/DLR phase. The first restricts replacement
+dominants but does not prove or disprove source uniqueness.
+
+Current release check: **9,693 build jobs**, **5,885 audited declarations**, and
+**563 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

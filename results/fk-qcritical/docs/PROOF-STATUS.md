@@ -2571,3 +2571,55 @@ square and all-pair finite-family collision by its $|S|$ power. There is no
 new threshold computation or statement at $1/2$: these are strict-supercritical
 corollaries, not RSW, Harris, Kesten or enhanced/source uniqueness. See
 [the ordinary two-point guide](ORDINARY-TWO-POINT.md).
+
+
+## Upper strengthening cannot restore cactus unit totals
+
+`FK.CactusProductDominantObstruction` extends the midpoint defect from the
+literal enhanced upper product to any stronger probability law, of arbitrary
+dependence. If it dominates the literal upper, the anti-monotone singleton
+closed frontier has mass at most $(1-p')^2$. True canonical-DLR finite-energy
+conditionals still give strictly greater mass. With actual source weak-limit
+canonical membership and nonpercolation and one strict summand, its whole
+midpoint stratum series is <1.
+
+The headline implication is limited but broad: in the explicit q=1/2 window,
+no rho simultaneously dominating the literal upper **and every actual**
+SourceFKMeasures member has unit stratum totals. No product/independence
+assumption is needed. Independent product versions with exact closed mass
+$(1-r_L)(1-r_R)$ are also proved. An alternative must dominate the source
+family without dominating the old upper too. Neither existence of such a
+replacement nor source nonuniqueness follows. See
+[the upper-strengthening obstruction guide](CACTUS-PRODUCT-DOMINANT-OBSTRUCTION.md).
+
+## Concrete infinitely open canonical source schedule
+
+`FK.PicketFenceSource` constructs north rays from every permitted top vertex of
+the actual wide rectangles. It proves every ray bond exterior via finite-box
+endpoint geometry and classifies arbitrary open walks as trivial or one-ray.
+Hence canonical source components between distinct box vertices cannot occur.
+Each source conditional law is therefore literally free at all positive q and
+admissible p, and the high first-moment picket sequence converges to
+highPrimalStageLaw using the already proved wide convergence theorem.
+
+The schedule is exactly different from closedExterior. Its ray components
+are infinite and distinct at columns 0 and 1, giving genuine disjoint
+infinite branches at every finite stage. These finite-stage branches need not
+persist as several clusters in the limit. No arbitrary-source or tail-trim
+result is claimed. See [the picket-fence guide](PICKET-FENCE-SOURCE.md).
+
+## Synchronized BBR reference separation
+
+`FK.BBRCellCriticalWindow` defines $D_{b,c}(p)=b\min(p/c,1)$ so the seed
+vanishes at zero and reaches b at the actual critical c. Its pullback of the
+existing BBR enhancement interval has an explicit nonempty lower endpoint in
+[0,c), retaining base seed zero and activated positivity throughout. The BBR
+theorem is used with the constructed synchronized parameters as actual input.
+
+For homogeneous bonds the ordinary first marginal has zero root mass below
+actual grid criticalProb while cell-enhanced has positive root mass. For FK
+upper profiles, nonnegative direct decrements give weights ≤p′ and root zero
+when p′<actual grid criticalProb. Independently, the exact same upper-weight
+profile has positive BBR-enhanced root mass. None of these enhanced marginal
+laws is called FK/source/DLR, and no general hAG/phase or pc=1/2 claim follows.
+See [the synchronized BBR-window guide](BBR-CELL-CRITICAL-WINDOW.md).

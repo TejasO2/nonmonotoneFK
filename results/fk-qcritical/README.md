@@ -378,6 +378,10 @@ theorem whose name resembles a result in the paper.
 - [Strict cactus midpoint defect](docs/CACTUS-MIDPOINT-DEFECT.md): coherent external-component free convention, exact FK spoke conditionals and insertion tolerance make both-closed mass strictly above (1-p')². Literal upper singleton-frontier mass is exactly (1-p')², so its full stratum sum is <1 throughout the explicit q=1/2 window. Literal unit-total route refuted, not source nonuniqueness.
 
 - [Ordinary two-point and finite-family collision bounds](docs/ORDINARY-TWO-POINT.md): FKG plus at-most-one proves θxθy≤P(x↔y), translation gives distance-free θ_0², and a Finset induction gives θ_0^|S| for all-pair open connection. Burton–Keane discharges uniqueness above the actual root threshold; explicit 564911/608400 formulas have positive supercritical mass. No new pc/Harris/RSW threshold.
+- [No upper-strengthening repair of cactus defect](docs/CACTUS-PRODUCT-DOMINANT-OBSTRUCTION.md): arbitrary dependent laws dominating both literal upper and every actual source-FK law have midpoint closed mass ≤(1-p')², hence strict sub-unit stratum totals in the explicit window. A replacement must stop dominating upper; no nonuniqueness conclusion follows.
+- [Picket-fence wide source assembly](docs/PICKET-FENCE-SOURCE.md): explicit north-ray exteriors on actual wide rectangles are detour-free by path induction, so canonical source laws equal free and the full high source sequence converges to highPrimalStageLaw. Infinite disconnected branches distinguish the schedule from closed boundary without arbitrary-source uniqueness.
+- [Synchronized BBR-cell reference windows](docs/BBR-CELL-CRITICAL-WINDOW.md): explicit diagonal seed D_{b,c}(p)=b min(p/c,1) retrieves strict base zero/enhanced positive below actual ordinary criticalProb; upperWeights≤p′ yields literal upper zero root for p′<pc. Enhanced reference is not FK/DLR or general hAG.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
