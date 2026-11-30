@@ -354,6 +354,8 @@ theorem whose name resembles a result in the paper.
 
 - [Cyclic literal-upper unit-total obstruction](docs/CYCLIC-LITERAL-UPPER.md): on the complete three-vertex graph, actual base strata give 1/9+20/23=203/207<1 at q=p=1/2, with direct 5/8/auxiliary 2/3 upper rates and explicit free-FK transport. Opposite sign to the two-vertex 7/6 obstruction; no infinite-cactus or phase inference.
 
+- [Wide-box ordinary crossings and a primal junction](docs/WIDE-CROSSING.md): bottom-cylinder exact mass gives P_half(Cross_{2k,k})≥2^{-(2k+1)}>0; ordinary covariance/transposition/FKG and deterministic any-horizontal-vertical-walk shared vertex proved using explicit cell-chain blocks and support lift. Actual path geometry only, not uniform RSW/block amplification or criticality.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

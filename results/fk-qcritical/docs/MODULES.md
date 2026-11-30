@@ -658,6 +658,9 @@ order. Read the actual imports when editing.
 
 | `CyclicLiteralUpper` | Complete three-vertex graph at q=p=1/2 computes exact positive upper rates, free triangle Z=23/64 and attachment 20/23 by actual region transports. Root base strata 1/9 and 20/23 sum to 203/207=1-4/207, so literal unit-total identity is false on this cyclic model. Finite below-unit obstruction only, not an infinite-cactus/phase singleton result. |
 
+| `WideCrossing` | Ordinary bottom-cylinder reachability and exact product measure ofReal(p)^(k+1) prove wide-orientation P_half(Cross_{2k,k})≥2^{-(2k+1)}>0 for all k. Explicit scale-dependent positive finite baseline, not uniform RSW/percolation/critical amplitude/threshold. |
+| `WideCrossingSymmetry` | Ordinary integer-origin covariance, no-complement transpose, measure FKG on literal percolation, and actual open primal left-right/bottom-top junction in every public box via enlarged-support lift, right extension, vertical CellChain, seam-zero/top-cap and closed-chain argument. No Jordan shortcut, uniform RSW or full phase result. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

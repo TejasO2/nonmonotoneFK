@@ -784,8 +784,14 @@ computes base strata 1/9 and 20/23 on a real free triangle, giving 203/207<1 at
 positive q<1. It includes region-orientation and free-FK normalization tests,
 but makes no claim about the infinite-cactus enhanced hypothesis.
 
-Current release check: **9,671 build jobs**, **5,589 audited declarations**, and
-**541 documented FK modules**.
+The [wide-crossing and planar-junction package](results/fk-qcritical/docs/WIDE-CROSSING.md)
+proves bottom-cylinder exact masses and P_half(Cross_{2k,k})≥2^{-(2k+1)}>0,
+ordinary covariance/transpose FKG, and any-open-horizontal/vertical-walk meeting
+in a real finite box via explicit cell-chain separation. This is deterministic
+finite geometry, not uniform RSW or Kesten.
+
+Current release check: **9,673 build jobs**, **5,612 audited declarations**, and
+**543 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

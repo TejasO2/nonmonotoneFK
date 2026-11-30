@@ -2140,6 +2140,35 @@ positive cactus strict-window unit-total identity. It does not decide that
 infinite-cactus hypothesis, prove source-class uniqueness, refute state-dependent
 Glauber invariance, or establish any enhanced phase. See
 [the cyclic literal-upper guide](CYCLIC-LITERAL-UPPER.md).
+
+## Wide crossings, ordinary-product FKG and an actual primal box junction
+
+`FK.WideCrossing` constructs the bottom open cylinder and its exact all-open
+probability $(\operatorname{ofReal}p)^{k+1}$. At ordinary Bernoulli-$1/2$ this
+shows $2^{-(2k+1)}\le P(\operatorname{Cross}_{2k,k})$ for every $k$,
+strictly positive but explicitly scale-dependent. It does not supply a uniform
+aspect-ratio amplitude.
+
+`FK.WideCrossingSymmetry` proves integer-origin translation covariance and exact
+primal transpose without complementary variables, dimension bookkeeping
+requirements included. It also specializes the public q=1 association result to
+literal ordinary percolation on increasing boxes, including horizontal/vertical
+crossing events.
+
+The main geometric theorem is that any two **open primal** walks, one
+left-to-right and one bottom-to-top, share a vertex in the same public box.
+The vertical simple path becomes a cell chain in the enlarged box. Horizontal
+open edges are lifted by the support-only configuration rather than falsely
+keeping unrelated open bonds. One artificial rightward step supplies the
+closed-chain crossing. Seam-zero identities, the separate top cap and careful
+disjoint-support mapping then contradict disjointness. This uses the public
+separation engine, not a new continuous/topological axiom or placeholder a
+uniform RSW proves.
+
+Still unproved are the rightmost-crossing/reflection/probabilistic RSW estimate,
+hard-aspect amplification, block supercriticality and Harris/Kesten threshold.
+See [the wide-crossing guide](WIDE-CROSSING.md).
+(CYCLIC-LITERAL-UPPER.md).
 [the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).
 [the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).
 [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).

@@ -534,3 +534,5 @@ import FK.RobustArmNull
 import FK.FiniteContactCertificate
 import FK.MaxRateRefreshObstruction
 import FK.CyclicLiteralUpper
+import FK.WideCrossing
+import FK.WideCrossingSymmetry
