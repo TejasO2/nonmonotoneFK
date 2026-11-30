@@ -302,6 +302,8 @@ theorem whose name resembles a result in the paper.
 - [Proper infinite residual stages](docs/PROPER-INFINITE-RESIDUAL.md): actual strict proper increasing stages on a q=1 Bernoulli DLR source with exact full-mass recovery and explicit retained non-regional-cofinal branch. Same-source only.
 - [Cactus source-DLR domination](docs/CACTUS-DLR-DOMINATION.md): Choquet upgrade from weak-limit to every source-DLR law, plus cactus common dominant/all-convention membership and singleton reduction. No singleton constructed.
 
+- [Dual-stage strong uniqueness and crossed geometry](docs/STAGE-DUAL-STRONG-UNIQUENESS.md): actual dual q=1 singleton/family and primal Bernoulli limit, nonpercolating p>3/4 window, genuine EdgeRelabel and crossed source DLR transport. General q<1 canonical free-DLR singleton remains open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

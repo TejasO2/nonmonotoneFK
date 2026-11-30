@@ -599,8 +599,15 @@ The [cactus source-DLR bridge](results/fk-qcritical/docs/CACTUS-DLR-DOMINATION.m
 extends the cactus dominant to every source-FK law and all source conventions,
 but leaves the singleton DLR class unproved.
 
-Current release check: **9,638 build jobs**, **5,103 audited declarations**, and
-**508 documented FK modules**.
+The [dual-stage strong-uniqueness package](results/fk-qcritical/docs/STAGE-DUAL-STRONG-UNIQUENESS.md)
+proves actual dual singleton FKLimit/FKFamily at `q=1`, identifies the
+arbitrary-exterior primal Bernoulli limit and supplies nonpercolation for
+`3/4<p<1`. It also constructs real crossed source geometry and prime-subcritical
+DLR transport; the canonical crossed free-DLR singleton needed for general
+`q<1` strong uniqueness remains unproved.
+
+Current release check: **9,639 build jobs**, **5,141 audited declarations**, and
+**509 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

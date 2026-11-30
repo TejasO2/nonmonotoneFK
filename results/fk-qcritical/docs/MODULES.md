@@ -608,6 +608,8 @@ order. Read the actual imports when editing.
 | `ProperInfiniteResidual` | Actual infinite q=1 Bernoulli DLR source with proper strictly increasing full-mass residual stages, exact same-source swap posterior identity, positive interior probabilities and explicit non-regional-cofinal residual branch. Equal-source only; not general distinct uniqueness. |
 | `SourceClusterConsequences` | Source-DLR conditional Burton–Keane with insertion/translation/ergodicity properly separated; strict subcritical at-most-one for total source-FK, and constructive bounded-degree singleton weak-limit window for all q>0. No general dynamics or enhanced phase. |
 
+| `StageDualStrongUniqueness` | Actual dual-stage q=1 singleton FKLimit/FKFamily and primal Bernoulli identification, nonpercolating p>3/4 phase, real nested crossed cell centres/source support, EdgeRelabel FK/order transport, and prime-subcritical source DLR/primal bridge. Canonical crossed free-DLR singleton remains for general q≠1. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

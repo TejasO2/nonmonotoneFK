@@ -1535,3 +1535,20 @@ positive-rate window on every bounded-degree graph where the unique source law
 is represented by an actual source weak limit, now including `q≠1`. The general
 dynamical and enhanced-phase gaps remain. See
 [the source cluster guide](SOURCE-CLUSTER-CONSEQUENCES.md).
+
+## Dual-stage strong uniqueness at q=1 and the crossed source bridge
+
+`FK.StageDualStrongUniqueness` proves that the actual exterior-wired dual
+`FKLimitMeasures` and `FKFamily` classes are singleton throughout `q=1`, and
+that every convergent arbitrary-exterior free-primal limit is the corresponding
+Bernoulli law. At `3/4<p<1` the singleton dual law is nonpercolating from the
+ordinary $1-p<1/4$ first-moment phase. It constructs genuine nested crossed
+cell-centre data and source support, exact star/interior characterization,
+and an `EdgeRelabel` transport for finite FK laws, exhaustions, growing boxes,
+weak limits, Bernoulli products and stochastic domination.
+For `q<1`, source schedules plus a prime-subcritical majorant are closed into the
+canonical crossed free-DLR class and source-compatible arbitrary-exterior
+identification. The final canonical free-DLR singleton remains a genuine input;
+no all-arbitrary-boundary strong `q≠1` uniqueness follows, and fixed-exhaustion
+closed-boundary frequency cannot be discarded. See
+[the dual strong-uniqueness guide](STAGE-DUAL-STRONG-UNIQUENESS.md).

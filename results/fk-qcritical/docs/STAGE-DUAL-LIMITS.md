@@ -40,4 +40,7 @@ still needs finite duality for those desired conventions (or genuine
 projectivity), strong dual uniqueness for this same exhaustion/parameter, and
 the separate enhanced phase/global geometry. Endpoint parameters are outside
 this normalized interior proof. The refuted adjacent-side embedding and the
-inconsistent rectangular orientation interface are not used here.
+inconsistent rectangular orientation interface are not used here. The subsequent
+[strong uniqueness and crossed transport package](STAGE-DUAL-STRONG-UNIQUENESS.md)
+discharges those inputs at `q=1`, while retaining the canonical free-DLR
+singleton for the general `q<1` source bridge.
