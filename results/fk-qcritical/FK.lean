@@ -528,3 +528,4 @@ import FK.LiteralUpperUnitTotalObstruction
 import FK.RayCoexistenceObstruction
 import FK.HarrisContactCollision
 import FK.RobustContactNullity
+import FK.ExplicitPeierls

@@ -1999,4 +1999,29 @@ bounded, non-robust or positive-probability contact families untouched. Along
 with the finite-patch coexistence obstruction it shows why a real stationary
 bounds proof must use different quantitative event structure. See
 [the robust-contact nullity guide](ROBUST-CONTACT-NULLITY.md).
+[the robust-contact nullity guide](ROBUST-CONTACT-NULLITY.md).
+
+## Explicit quantitative Peierls supercriticality
+
+`FK.ExplicitPeierls` exposes the actual finite-shell numerical content of the
+ordinary independent site model. It constructs finite shell cardinal families,
+computes all-closed cylinder masses, and subtracts the convergent shell bound
+from the probability the origin is open. For $d\ge2$ and shell ratio
+$r=D^2(1-p)$ with $0\le r<\!1$, the proved lower bound has subtraction form
+$p-r/(1-r)^2\le	heta_0(p)$. This supplies real numerical probability, not just
+an existential $\operatorname{pcSite}<1$ statement.
+
+The source transfers a nonzero lower numerical bound through the exact outgoing
+two-bond block into the ordinary square-grid root percolation. At the explicit
+internal ordinary bond rate $\sqrt{2703/2704}$, it proves a positive root lower
+mass, $\operatorname{criticalProb}\le	ext{explicitBondRate}$, and ordinary
+almost-surely exactly one infinite cluster through the already-established
+Burton–Keane conclusion. The lower bound is genuinely computed, not just
+nonvacuity of a general closed-shell premise.
+
+The scope is a high-rate supercritical quantitative example, not the true
+ordinary critical value, a sharpened near-$1/2$ packet, Harris nonpercolation,
+RSW, or an FK enhanced window. Existing $1/4\le\operatorname{criticalProb}$
+and $\operatorname{criticalProb}<1$ are not replaced by an equality. See
+[the explicit Peierls guide](EXPLICIT-PEIERLS.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

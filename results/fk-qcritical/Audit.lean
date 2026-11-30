@@ -5711,3 +5711,10 @@ import FK.ExteriorMarkov
 #print axioms FK.CriticalSelfDuality.RobustContactNullity.ae_not_robustAlternatingContacts_half
 #print axioms FK.CriticalSelfDuality.RobustContactNullity.measure_robustAlternatingContacts_half
 #print axioms FK.CriticalSelfDuality.RobustContactNullity.measure_robustAlternatingContacts_half_ne_one
+#print axioms FK.ExplicitPeierls.sub_shellSum_le_theta0
+#print axioms FK.ExplicitPeierls.explicit_site_theta_lower
+#print axioms FK.ExplicitPeierls.ofReal_theta0_square_le_percolationProb
+#print axioms FK.ExplicitPeierls.explicit_bond_percolationProb_lower
+#print axioms FK.ExplicitPeierls.explicit_bond_percolationProb_ne_zero
+#print axioms FK.ExplicitPeierls.grid_criticalProb_le_explicitBondRate
+#print axioms FK.ExplicitPeierls.ae_explicitBondRate_globalExactlyOne

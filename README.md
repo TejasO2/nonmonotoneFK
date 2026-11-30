@@ -751,8 +751,13 @@ robust-arm package. Same-sample primal/dual at-most-one creates contradiction
 through the actual collision, without assuming Harris nonpercolation. Weaker,
 bounded or alternative positive-probability arms remain necessary.
 
-Current release check: **9,665 build jobs**, **5,526 audited declarations**, and
-**535 documented FK modules**.
+The [explicit quantitative Peierls example](results/fk-qcritical/docs/EXPLICIT-PEIERLS.md)
+proves a numerical positive root-percolation lower bound and criticalProb≤sqrt(2703/2704)
+through exact two-bond block transport, with ordinary almost-sure exact-one at
+that high rate. It does not identify criticality or strengthen the near-1/2 case.
+
+Current release check: **9,666 build jobs**, **5,533 audited declarations**, and
+**536 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

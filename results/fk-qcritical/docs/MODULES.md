@@ -647,6 +647,8 @@ order. Read the actual imports when editing.
 
 | `RobustContactNullity` | Unconditional critical Bernoulli-nullity of the full four-infinite-contact/robust-alternating-arm package, using a.s. primal/dual at-most-one and the actual collision. No positivity for weaker arms, Harris critical nonpercolation, pc bound, stationarity or finite-patch rejection. |
 
+| `ExplicitPeierls` | Finite-shell geometric-series bound p−r/(1−r)^2≤BBR.theta0, exact outgoing two-bond/block transport to grid root mass, numerical explicit rate pc≤sqrt(2703/2704) and ordinary GlobalExactlyOne at that high rate. Concrete numerical example only, not Harris/Kesten or pc=1/2. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

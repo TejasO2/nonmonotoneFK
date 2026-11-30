@@ -343,6 +343,8 @@ theorem whose name resembles a result in the paper.
 
 - [Nullity of full robust-contact arms](docs/ROBUST-CONTACT-NULLITY.md): actual critical Bernoulli(1/2) has zero probability of all four infinite contacts with full robust arms, proved by same-sample primal/dual Burton–Keane and collision. This rules out only the naive full robust route; bounded/weaker arms and every p_c statement remain open.
 
+- [Explicit quantitative Peierls bound](docs/EXPLICIT-PEIERLS.md): a shell-series estimate gives explicit positive ordinary-bond root probability, criticalProb≤sqrt(2703/2704), and exact-one at that interior high rate. Only scoped supercriticality, not an optimized threshold or Harris/Kesten.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
