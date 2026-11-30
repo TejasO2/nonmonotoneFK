@@ -1440,3 +1440,17 @@ compatible data, but the signed rotation/face family is not constructed. A
 signed split-window/saturation/sealed assembly and actual dual nonpercolation
 remain open, so this is not `GlobalAtMostOne` or Theorem 1.11. See
 [the signed coverage guide](SIGNED-RECTANGLE-COVERAGE.md).
+
+## Nondegenerate full-mass examples for residual recovery
+
+`FK.FullMassClosedStages` constructs an actual one-edge finite FK/DLR example:
+the source is exactly the interior marginal of a finiteVolumeLaw, its
+exchangeable same-source product–join has measurable increasing full-mask stages
+with proper initial mass $8/9$, universal positive stages and exact all-cylinder
+selected equality under swap. `FK.FullMassTwoEdgeStages` separately uses the
+actual distinct nonexchangeable finite sources with exact $1/6$ and retained
+$5/6$ initial/complement masses, proving selected equality only for
+`interiorOpenEvent`. Both instantiate the full-mass residual wrapper. The stage
+families are universal from stage one, so neither provides an infinite adaptive
+cofinality construction, all-regions source DLR law, distinct-source all-cylinder
+theorem or Theorem 5.1. See [the full-mass examples guide](FULL-MASS-CLOSED-STAGES.md).

@@ -64,4 +64,6 @@ deviation must also tend to zero; it is not derived from order, product coupling
 conditional independence or fixed-stage averaging. In the finite example with
 noncofinal mass `5/6`, the full-mass premise is false and cannot be removed.
 No general dominated uniqueness, completed Theorem 5.1, FK phase or weak-limit
-claim follows.
+claim follows. Two subsequent [nondegenerate finite instantiations](FULL-MASS-CLOSED-STAGES.md)
+verify that the interface is usable, but do not remove those general geometric
+inputs.

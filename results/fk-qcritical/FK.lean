@@ -489,5 +489,7 @@ import FK.FixedClumpBurtonKeane
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual
+import FK.FullMassTwoEdgeStages
+import FK.FullMassClosedStages
 import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed

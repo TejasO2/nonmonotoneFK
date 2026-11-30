@@ -592,6 +592,9 @@ order. Read the actual imports when editing.
 
 | `SignedRectangleCoverage` | Edge-type-signed dual side/source/target, exact strict-interior/exterior-dart characterization and four-direction actual whole-grid coverage for compatible rotation data. Nonvacuous at m,n≥1 but does not construct signed rotations, split assembly, dual nonpercolation or uniqueness. |
 
+| `FullMassClosedStages` | Actual finite-box one-edge FK/DLR law and interior marginal, same-source exchangeable product–join full-mask exhaustion with proper 8/9 initial stage and all-cylinder selected equality. Finite positive-cofinal example, not infinite/general source-DLR uniqueness. |
+| `FullMassTwoEdgeStages` | Distinct finite nonexchangeable sources with new pointwise-cofinal full-mask stages and selected equality only for interiorOpenEvent; initial 1/6 and retained complement 5/6 explicit. One finite cylinder, not all-region/DLR/uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
