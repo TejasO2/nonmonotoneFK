@@ -227,7 +227,8 @@ theorem whose name resembles a result in the paper.
 - [Generalized theta duality](docs/GENERALIZED-THETA.md): exact bundled-cycle certificates for $K(2,|\iota|)$.
 - [Arbitrary-length theta families](docs/ARBITRARY-LENGTH-THETA.md): exact positive branch lengths and subdivision-chain graphic duality.
 - [Every nonzero square-grid translation](docs/ARBITRARY-GRID-TRANSLATION.md): genuine ordinary-Bernoulli translation ergodicity from an additive endpoint-coordinate wandering bound, exact invariant-event zero/one laws and exactly-two exclusion. No all-count constancy, third-cluster or FK-phase conclusion.
-- [Exterior-wired five-cell square](docs/GRID-SQUARE-CELL-REPAIR.md): an actual globally embedded cell pair with four distinct wired exterior cells; exact dual FK component, weight, partition and normalized PMF calculations. The free certificate is impossible at Euler obstruction $5+4=1+1+4$; arbitrary rectangles, cofinality and Theorem 1.11 remain open.
+- [Exterior-wired five-cell square](docs/GRID-SQUARE-CELL-REPAIR.md): an actual globally embedded cell pair with four distinct wired exterior cells; exact dual FK component, weight, partition and normalized PMF calculations. The free certificate is impossible at Euler obstruction $5+4=1+1+4$; generalized now to arbitrary rectangle sizes below, while cofinality and Theorem 1.11 remain open.
+- [Arbitrary rectangular duals](docs/GRID-RECTANGLE-CELL-REPAIR.md): complete explicit F2 cellular spheres and finite normalized FK dualities on every positive rectangular grid, exterior-wired exact whole-grid transport, and distinct real cell centers including corners. Translations/cofinal families and external-configuration equation (12) remain open.
 - [Third-party sources](THIRD_PARTY.md): vendored code and exact commits.
 
 - [Finite domino assembly](docs/DOMINO-ASSEMBLY.md): exact continuous embedding, three actual complement regions and shared-arc spherical face separation on two unit squares; not a global atlas.
@@ -245,6 +246,8 @@ theorem whose name resembles a result in the paper.
 - [Genuine trifurcation boxes](docs/BOX-TRIFURCATION.md): finite retained-stem box patches, measurability and positive probability from actual insertion tolerance and three-cluster mass, with automorphism covariance and an all-open countercheck. Rooted touching positivity is not a Følner count.
 - [Actual dual diamond-cut separation](docs/GRID-DUAL-CIRCUIT-SEPARATION.md): exact crossing labels and finite primal component confinement by an open dual shell; no stochastic derivation of those shells or complete planar theorem.
 - [Stationary upper-row profile](docs/UPPER-ROW-PERIODIZATION.md): actual configured upper weights, arbitrary lattice translation invariance, exact mean-rate decrement, and the two homogeneous-limit percolation conclusions; no middle-range or DLR/FK inference.
+
+- [Quantitative finite-block resampling](docs/BLOCK-RESAMPLING.md): exact FK block conditional law, likelihood balance, exterior factorization and actual DLR insertion-floor bound at fixed finite block and interior $q,p$; no exhaustion-uniform floor or main-theorem claim.
 
 ## Verify the code
 

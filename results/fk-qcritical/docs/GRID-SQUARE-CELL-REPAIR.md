@@ -53,12 +53,13 @@ incorrect.
 
 ## Delimitations
 
-This is one bounded square with actual global embeddings and exact finite FK
-laws. It is compatible with, and addresses the precise cause of, the old
-adjacent-side obstruction; it does not delete that obstruction. Arbitrary
-rectangles, polygon cofinality, global incidence/gluing, dual uniqueness,
-enhanced phase transport and Theorem 1.11 remain unproved. The new cell model
-alone establishes no general continuous planar theorem.
+This module proves one bounded square with actual global embeddings and exact
+finite FK laws. The arbitrary finite-size extension is now in
+`FK.GridRectangleCellRepair`; see [its guide](GRID-RECTANGLE-CELL-REPAIR.md).
+The family is still not translated or cofinal, and continuous general
+realization, prescribed exterior equation (12), dual uniqueness and enhanced
+phase transport remain open. No Theorem 1.11 is claimed here or by the
+rectangular extension alone.
 
 The full project gate audits 19 principal declarations and checks the complete
 source for placeholders, custom axioms and unsafe declarations.

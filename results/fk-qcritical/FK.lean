@@ -457,3 +457,5 @@ import FK.InfiniteClusterErgodicity
 import FK.UpperRowPeriodization
 import FK.BoxTrifurcation
 import FK.GridDualCircuitSeparation
+import FK.BlockResampling
+import FK.GridRectangleCellRepair

@@ -1046,3 +1046,35 @@ $p'<p_c$; full percolation follows only for $p_c<p'-\varepsilon$. The pivotal
 middle range is unresolved, and no mean-rate shortcut or essential-enhancement
 window is inferred. Phase averaging is a Bernoulli-majorant construction, not
 DLR or FK-law stationarity. See [the upper-row guide](UPPER-ROW-PERIODIZATION.md).
+
+## Quantitative block finite energy through actual DLR
+
+`FK.BlockResampling` computes the actual off-block fibre law by FK-weight
+normalization simultaneously for every finite block and arbitrary finite
+boundary partition. It supplies two-pattern likelihood balance, arbitrary
+exterior-event factorization, and a positive `blockFloor` bounding all block
+conditional point masses at fixed block and interior $q,p$. For actual
+`FiniteBox.IsDLR` laws with measurable exterior-dependent boundary assignment,
+an outside-block measurable event gets
+$\operatorname{blockFloor}\,\mu(A)\le\mu(A\cap\operatorname{forcedBlock})$;
+the forced pattern has positive mass on every positive-mass outside event.
+This is genuinely quantitative finite energy without FKG, but the noncomputable
+floor is not claimed uniform under exhaustion or optimally parameterized.
+No critical phase or generic stopped-history agreement is inferred. See
+[the block resampling guide](BLOCK-RESAMPLING.md).
+
+## Arbitrary finite rectangular duality
+
+`FK.GridRectangleCellRepair` proves arbitrary $(m+1)\times(n+1)$ rectangular
+cell-grids' actual cellular spheres. Both primal and dual connectivity are
+constructed by paths, Euler's relation is arithmetic, and the F2 boundary
+calculation is reduced to explicit four-edge cell cycles. Normalized FK duality
+under the actual dual parameter follows from the proved graphic certificate.
+The repaired dual keeps every incident exterior cell distinct in the real
+whole-grid embedding, including at corners, then identifies exactly those
+exterior cells by its boundary setoid. Surjective collapse gives configuration,
+weight, partition and normalized mass agreement with the spherical dual,
+including endpoint normalized masses. This is a broad finite equation-(12)-
+type tool; it does **not** yet provide translated/cofinal windows, prescribed
+exterior-configuration equation (12), weak-limit phase transport or Theorem
+1.11. See [the rectangular repair guide](GRID-RECTANGLE-CELL-REPAIR.md).

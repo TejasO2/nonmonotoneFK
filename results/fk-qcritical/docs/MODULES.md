@@ -538,6 +538,11 @@ order. Read the actual imports when editing.
 | `BoxTrifurcation` | True three-exterior-splitting box definition, finite connected retained-stem patch, positive mass from finite energy/three-cluster mass, exact automorphism covariance and rooted touching positivity; all-open grid provably excluded. Finite-window box count is not supplied, so not Burton–Keane. |
 | `GridDualCircuitSeparation` | Exact diamond-crossing control for primal boundary steps in the actual grid face dual, finite primal components trapped by an open dual cut and cofinal primal nonpercolation. Dual-shell construction and dual nonpercolation-to-primal-uniqueness remain input. |
 
+| `BlockResampling` | Exact arbitrary finite-block FK conditional weight law, likelihood balance, exterior factorization, positive conditional block floor and quantitative actual DLR pattern insertion at interior $q,p$. Fixed finite-block scope only; floor is not asserted exhaustion-uniform. |
+
+| `BlockResampling` | Exact arbitrary finite-block FK conditional weight law, likelihood balance, exterior factorization, positive conditional block floor and quantitative actual DLR pattern insertion at interior $q,p$. Fixed finite-block scope only; floor is not asserted exhaustion-uniform. |
+| `GridRectangleCellRepair` | Arbitrary finite rectangular primal grids with explicit F2 cellular sphere and verified normalized spherical FK duality, plus exterior-wired distinct-cell model with actual whole-grid primal/dual embeddings and exact normalized mass transport. No translated cofinal family, external-equation (12) or global uniqueness conclusion. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

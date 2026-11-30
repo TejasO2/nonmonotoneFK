@@ -4391,3 +4391,37 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridDualCircuitSeparation.not_exteriorInfiniteCluster_of_open_dualDiamondCut
 #print axioms FK.PlaneTopology.GridDualCircuitSeparation.noInfiniteOpenCluster_of_cofinal_open_dualDiamondCuts
 #print axioms FK.PlaneTopology.GridDualCircuitSeparation.exists_mem_primalInterior
+
+/-! ## Quantitative arbitrary finite-block FK resampling and DLR insertion -/
+#print axioms FK.Finite.BlockResampling.map_configEquiv_normalized_blockWeight
+#print axioms FK.Finite.BlockResampling.map_glue_blockPMF
+#print axioms FK.Finite.BlockResampling.weight_mul_blockPMF
+#print axioms FK.Finite.BlockResampling.fiberMass_mul_blockPMF
+#print axioms FK.Finite.BlockResampling.blockPMF_ne_zero
+#print axioms FK.Finite.BlockResampling.blockFloor_pos
+#print axioms FK.Finite.BlockResampling.blockFloor_le
+#print axioms FK.Finite.BlockResampling.fiberMass_mul_blockFloor_le_fkPMF
+#print axioms FK.Finite.BlockResampling.fkPMF_mass_jointEvent
+#print axioms FK.Finite.BlockResampling.exteriorMass_mul_blockFloor_le_mass_jointEvent
+#print axioms FK.Finite.BlockResampling.fiberMass_eq_tsum_glue
+#print axioms FK.Finite.BlockResampling.fkPMF_mass_outsideEvent
+#print axioms FK.Finite.BlockResampling.fkMeasure_outsideEvent_mul_blockFloor_le_jointEvent
+#print axioms FK.Finite.BlockResampling.DLR.blockFloor_mul_measure_le_measure_inter_of_isDLR
+#print axioms FK.Finite.BlockResampling.DLR.measure_pos_inter_forcedBlock_of_isDLR
+
+/-! ## Arbitrary rectangular spherical/wired finite duality -/
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.rectangleCellularSphere
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.rectangleGraphicDualCertificate
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.componentCount_rectangle
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.fkPMF_rectangle_duality
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_componentCount
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_fkPMF_map
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.gridPrimalEmbedding
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.gridDualEmbedding
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.globalEmbedding
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.cellCentre_injective
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.globalEmbedding_dual_vertex_injective
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_fkWeight
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_partitionFunction
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.repaired_fkPMF_apply
+#print axioms FK.PlaneTopology.GridRectangleCellRepair.global_dualRestriction_componentCount

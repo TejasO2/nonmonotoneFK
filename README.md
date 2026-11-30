@@ -466,10 +466,16 @@ These prove finite-energy box positivity with all automorphism hypotheses,
 configurationwise closed-cut trapping, and exact mean-rate formulas plus the
 baseline phase comparisons. The Følner box count, dual-shell probability and
 middle enhanced phase range remain open, so the paper's main results are still
-not formalized.
+not formalized. The new [quantitative block-resampling layer](results/fk-qcritical/docs/BLOCK-RESAMPLING.md)
+proves normalized arbitrary finite-block conditional FK laws and DLR lower
+insertion bounds, while keeping its floor fixed-block and no exhaustion uniform.
+Finally, [arbitrary rectangular finite duality](results/fk-qcritical/docs/GRID-RECTANGLE-CELL-REPAIR.md)
+proves the explicit F2 cellular sphere, normalized spherical dual and exact
+exterior-wired whole-grid model for all positive rectangle dimensions. It does
+not yet construct translated/cofinal windows or global dual uniqueness.
 
-Current release check: **9,594 build jobs**, **4,220 audited declarations**, and
-**464 documented FK modules**.
+Current release check: **9,596 build jobs**, **4,250 audited declarations**, and
+**466 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
