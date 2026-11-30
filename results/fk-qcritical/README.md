@@ -271,6 +271,8 @@ theorem whose name resembles a result in the paper.
 - [Root-uniform source nonpercolation](docs/ROOT-UNIFORM-SOURCE.md): exact device/upper-law automorphism transport and finite orbit-minimum windows for all roots and global percolation. Genuine representative deactivation shifts remain inputs; no local-map or unconditional phase theorem.
 - [Complete finite closed residual](docs/GLOBAL-CLOSED-RESIDUAL.md): exhaustive history/noncofinal partition and arbitrary-source-event total-probability reconstruction with the exact positive $5/6$ contribution. No reverse limit, cofinality or uniqueness inference.
 
+- [Actual square-grid split windows](docs/GRID-SQUARE-SPLIT-WINDOW.md): translated unit-square and domino split dual regions with exact global crossed endpoints, exterior cuts, conditional saturation and domino two-cell connectivity. Strict primal interiors are empty; larger cofinal windows remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

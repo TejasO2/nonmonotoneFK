@@ -509,8 +509,14 @@ requires every representative deactivation shift. The second retains the exact
 noncofinal mass $5/6$ in the finite source calculation; it is not a tail or
 uniqueness theorem.
 
-Current release check: **9,614 build jobs**, **4,751 audited declarations**, and
-**484 documented FK modules**.
+A subsequent checked [square-grid split-window package](results/fk-qcritical/docs/GRID-SQUARE-SPLIT-WINDOW.md)
+realizes actual translated one-cell and domino `SplitDualRegionWindow`s, with
+exact global endpoints and a genuine shared-side two-cell connection. Their
+strict primal interiors are empty, so cofinality and global uniqueness remain
+open rather than being inferred vacuously.
+
+Current release check: **9,615 build jobs**, **4,768 audited declarations**, and
+**485 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

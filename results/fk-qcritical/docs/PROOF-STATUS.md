@@ -1276,3 +1276,18 @@ contribution is proved positive. This finite total-probability identity neither
 makes the distinct source laws equal nor supplies reverse limits, tail
 triviality, cofinality or Theorem 5.1. See
 [the global residual guide](GLOBAL-CLOSED-RESIDUAL.md).
+
+## Finite split-window realizations on the square grid
+
+`FK.GridSquareSplitWindow` constructs actual `SplitDualRegionWindow`s for every
+integer translation of the existing one-cell spherical square and its two-cell
+spherical domino. It proves exact whole-grid primal labels, crossed dual
+endpoints with split exterior cells, bounded-face coherence and outside
+exclusion. The domino's shared side is actual local edge `6`, with global
+endpoints `a` and `a+(1,0)`, genuine internal adjacency lifting and two-cell
+preconnectedness. Exterior-cut incidence and exterior-avoiding coverage are also
+proved; closed-frontier saturation retains a genuine global `ClosedBoundary`
+premise. Both one-row families have empty strict primal interiors, so there is
+no strict-vertex cofinality or global cluster-uniqueness conclusion. Larger
+spherical rectangles and their cofinal closed-boundary assembly are still
+required. See [the split-window guide](GRID-SQUARE-SPLIT-WINDOW.md).

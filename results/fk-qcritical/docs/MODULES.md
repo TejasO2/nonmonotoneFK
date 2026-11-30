@@ -568,6 +568,8 @@ order. Read the actual imports when editing.
 | `RootUniformSource` | Full automorphism transport of source device packages and actual upper laws, finite representative-minimum root-uniform window and global source weak-limit nonpercolation. Requires genuine representative-indexed `DeactivationShift`; no local-map construction, source-DLR branch or unconditional phase. |
 | `GlobalClosedResidual` | Exhaustive finite open-history/closed-history/noncofinal partition, arbitrary-event raw residual reconstruction for both actual distinct sources, exact noncofinal masses and positive-stage stability. Finite total probability only; no tail, cofinality, reverse-limit or uniqueness claim. |
 
+| `GridSquareSplitWindow` | Actual translated unit-square and horizontal-domino `SplitDualRegionWindow`s from existing RotationSpheres, exact whole-grid endpoints and exterior cuts, domino internal shared side/two-cell connectivity and conditional saturation. Both strict primal interiors are empty; no cofinality or global uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
