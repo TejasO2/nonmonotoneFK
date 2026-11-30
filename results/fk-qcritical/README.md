@@ -465,6 +465,8 @@ theorem whose name resembles a result in the paper.
 
 - [Repeated FK regions on a fixed probability space](docs/REPEATED-OPEN-PROJECTIVE.md): actual independentPi common measure has every repeatedMixedLaw stage as exact marginal via normalized FK gluing. Gated anyOpen interchange is measure preserving, residual (1/9)^n converges, and infinite candidate-LEFT pushforwards are equal even at all-closed complement handled separately. No exterior-DLR/tail identity, new source singleton or Theorem 5.1.
 
+- [Projective FK source phase contrast](docs/FOREST-STRICT-Q-SHIFT.md): genuine q<1 projective free Forest law is a SourceFK measure with positive global percolation when q/(q+3)<p<1/4, while full q=1 source family at that original p is the nonpercolating forest singleton. Explicit midpoint and q=1/2,p=11/56/prime 22/67 included. True normalized membership, not an independent model; no supercritical uniqueness or hAG.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

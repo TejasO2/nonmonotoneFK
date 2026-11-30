@@ -6835,3 +6835,13 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.QuantitativeStopped.RepeatedOpenProjective.tendsto_commonMeasure_finiteNonenclosed
 #print axioms FKLimit.JointStoppedKernel.QuantitativeStopped.RepeatedOpenProjective.commonMeasure_anyOpenEvent
 #print axioms FKLimit.JointStoppedKernel.QuantitativeStopped.RepeatedOpenProjective.map_commonMeasure_firstCandidate_eq_second
+#print axioms FK.ForestStrictQShift.ratio_lt_quarter
+#print axioms FK.ForestStrictQShift.coe_midpointOriginal
+#print axioms FK.ForestStrictQShift.ratio_lt_midpointOriginal
+#print axioms FK.ForestStrictQShift.midpointOriginal_lt_quarter
+#print axioms FK.ForestStrictQShift.midpointOriginal_pos
+#print axioms FK.ForestStrictQShift.midpointOriginal_lt_one
+#print axioms FK.ForestStrictQShift.freeForestLaw_percolating_and_classical_singleton_of_between
+#print axioms FK.ForestStrictQShift.exists_originalParameter_between_critical_surface_and_classical
+#print axioms FK.ForestStrictQShift.q_half_p_eleven_effective_rate
+#print axioms FK.ForestStrictQShift.q_half_p_eleven_over_fiftySix

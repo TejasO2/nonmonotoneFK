@@ -66,3 +66,13 @@ unique cluster inference.
 
 See [the forest-zero-defect machinery](FOREST-UPPER-ZERO-DEFECT.md) and
 [the exact tree deactivation theorem](TREE-DEACTIVATION.md).
+
+## At one original parameter, q<1 percolates while q=1 does not
+
+The subsequent [ForestStrictQShift](FOREST-STRICT-Q-SHIFT.md) compares the actual
+projective FK law against the classical singleton at one original $p$, not just one
+effective rate or independent sample. Whenever $q/(q+3)<p<1/4$, the genuine
+projective q-FK source member has positive percolation mass while classical
+$(q=1,p)$ is the nonpercolating free-forest singleton. The explicit
+$q=1/2,p=11/56$ instance has effective rate $22/67$. This is detailed comparison of
+actual normalized FK models, not a claim of supercritical q<1 uniqueness.

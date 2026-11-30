@@ -801,6 +801,8 @@ order. Read the actual imports when editing.
 
 | `RepeatedOpenProjective` | One fixed Base×LeftInfinite probability law with independentPi of symmetric normalized one-edge pairs has exact stageTransport marginal repeatedMixedLaw for every n via true FK factorization. Full anyOpen gated left interchange is measure preserving; prefix residual (1/9)^n/null intersection/full anyOpen and convergence. Infinite LEFT candidate laws equal; no exterior/DLR/tail/source uniqueness or Theorem 5.1. |
 
+| `ForestStrictQShift` | For 0<q<1 with q/(q+3)<p<1/4, explicit projective free q-FK belongs to SourceFKMeasures and has positive global Percolating mass, but full q=1 source family is the nonpercolating free-forest singleton. Midpoint witness and q=1/2,p=11/56 with prime 22/67 prove nonvacuity. Actual normalized FK/acyclic only; no supercritical uniqueness, enhancement, hAG or grid theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

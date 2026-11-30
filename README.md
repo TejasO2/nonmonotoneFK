@@ -1040,8 +1040,10 @@ The next analytic extension, [PcSquareSixExponent](results/fk-qcritical/docs/PC-
 
 The final package in this batch, [RepeatedOpenProjective](results/fk-qcritical/docs/REPEATED-OPEN-PROJECTIVE.md), realizes every normalized repeated FK stage as an exact marginal of one infinite-coordinate measure, proved by independent product splitting and normalized FK factorization. Its gated left interchange preserves the full mixed joint law. The prefix residual is exactly $(1/9)^n$, so residuals vanish on that same fixed measure; the global any-open event has mass one, and the two infinite candidate-LEFT laws are proved equal. The right boundary conventions are not identified, and no infinite-volume DLR, source singleton, tail agreement or Theorem 5.1 conclusion follows.
 
-Current release check: **9,746 build jobs**, **6,650 audited declarations**, and
-**614 documented FK modules**.
+A new source-faithful package, [ForestStrictQShift](results/fk-qcritical/docs/FOREST-STRICT-Q-SHIFT.md), proves an actual projective q-FK phase contrast at one original edge rate. For $q/(q+3)<p<1/4$, its normalized q<1 `freeForestLaw` is in `SourceFKMeasures` and gives positive mass to global percolation, while the entire $q=1$ family at that same $p$ is the nonpercolating free-forest singleton. The midpoint hypothesis is always nonempty, and $q=1/2,p=11/56$ has exact prime rate $22/67$. Acyclicity and projective membership are discharged, but supercritical q<1 uniqueness and general hAG remain untouched.
+
+Current release check: **9,747 build jobs**, **6,660 audited declarations**, and
+**615 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

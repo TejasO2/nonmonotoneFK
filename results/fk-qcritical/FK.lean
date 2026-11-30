@@ -609,3 +609,4 @@ import FK.AlternatingFixedPoint
 import FK.PcSquareEight
 import FK.PcSquareSixExponent
 import FK.RepeatedOpenProjective
+import FK.ForestStrictQShift

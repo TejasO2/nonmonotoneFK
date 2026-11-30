@@ -3537,3 +3537,19 @@ actual equality of two infinite LEFT pushforward laws. The right boundary
 conventions are unchanged and no fixed/global pointwise interchange simulation,
 infinite-volume DLR, exterior/tail equality, source singleton or Theorem 5.1 is
 inferred. See [the projective realization guide](REPEATED-OPEN-PROJECTIVE.md).
+
+
+## Projective FK has a strict phase gap against the classical singleton
+
+`FK.ForestStrictQShift` discharges acyclicity fully and uses the actual
+ForestProjective membership interface to make freeForestLaw a normalized source-FK
+member. Fixing q/(q+3)<p<1/4 puts the effective open rate above 1/4 and gives that
+member positive real global percolation mass. At the very same original p, the
+proved source theorem identifies the q=1 family as the free-forest singleton with
+almost-sure nonpercolation.
+
+For every 0<q<1, the midpoint (5q+3)/(8(q+3)) supplies a nonempty interval. The
+literal q=1/2,p=11/56 case has effective prime 22/67 and all source and phase facts
+checked. Supercritical q<1 uniqueness remains unproved, and this is no cyclic,
+hAG, square-grid or main-paper claim. See
+[the strict q-shift guide](FOREST-STRICT-Q-SHIFT.md).
