@@ -627,8 +627,15 @@ The exact Bernoulli critical value is not asserted, and the enhanced cactus
 `pc0+δ'` uniqueness remains open because above `pc0` ordinary NonPercolating is
 null; a new fibre/likelihood argument is needed there.
 
-Current release check: **9,643 build jobs**, **5,199 audited declarations**, and
-**513 documented FK modules**.
+The new [nonexchangeable infinite-tail residual theorem](results/fk-qcritical/docs/NONEXCHANGEABLE-INFINITE-RESIDUAL.md)
+uses doubled independent products and exact prefix/tail independence to recover
+full mass for every exterior-tail event on genuinely different sources while
+proving nonvanishing deviation on a separating cylinder. This cleanly separates
+tail likelihood recovery from the still-open finite-cylinder DLR uniqueness
+problem.
+
+Current release check: **9,644 build jobs**, **5,230 audited declarations**, and
+**514 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

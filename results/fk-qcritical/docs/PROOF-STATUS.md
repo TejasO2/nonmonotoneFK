@@ -1600,3 +1600,18 @@ singleton and every compatible source-DLR singleton whenever
 Above pc0, ordinary NonPercolating is null, so this is not an enhanced-window
 singleton: a new fibre/likelihood identity is still needed for that range. See
 [the cactus critical guide](CACTUS-CRITICAL-SOURCE-UNIQUENESS.md).
+
+## Proper nonexchangeable residual recovery on the exterior tail
+
+`FK.NonexchangeableInfiniteResidual` constructs independent doubled products
+with genuinely distinct marginals, strict proper prefix stages exhausting a
+full-probability residual event, and exact prefix/tail independence for every
+exterior-tail event. Finite-coordinate modifications do not alter tail masses,
+so selected first/second tail posteriors agree without swap invariance and
+full-mass residual recovery holds. The concrete rates `1/2` versus `3/4` at
+zero show genuinely distinct sources and nonexchangeability while every tail
+mass agrees. Coordinate zero has nonvanishing deviation, proving that the
+all-cylinder analogue fails; eventwise vanishing deviation is equivalent to the
+original candidate masses agreeing. This does not place the finite modifications
+in a fixed FK-DLR class or prove DLR uniqueness, regional cofinality or phase.
+See [the nonexchangeable tail guide](NONEXCHANGEABLE-INFINITE-RESIDUAL.md).

@@ -504,5 +504,6 @@ import FK.GlobalClosedResidual
 import FK.FullMassTwoEdgeStages
 import FK.FullMassClosedStages
 import FK.ProperInfiniteResidual
+import FK.NonexchangeableInfiniteResidual
 import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed

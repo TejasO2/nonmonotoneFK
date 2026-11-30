@@ -617,6 +617,8 @@ order. Read the actual imports when editing.
 | `CoarseBondSite` | Exact two-bond/BBR-site p² law coupling with coarse-root bond-cluster inclusion; positive root percolation, criticalProb<1/1/4≤pc, actual GlobalExactlyOne/count-one above root threshold and zero below, plus explicit nonvacuous examples. No equality critical value, FK phase or planar assembly. |
 | `CactusCriticalSourceUniqueness` | Ordinary nonpercolation at r≤pc0 including equality, yielding total cactus SourceFKMeasures and all compatible source-DLR classes singleton at upperRateNN/primeNN≤pc0, with explicit q=1 endpoint and q<1 cases. Above-pc0 ordinary premise ruled out; enhanced window not completed. |
 
+| `NonexchangeableInfiniteResidual` | Doubled independent products with genuine distinct marginals, proper strict prefix stages on full-mass residual, exact prefix/tail independence and finite-tail likelihood equality; full tail residual recovery plus explicit nonvanishing separating-cylinder/all-cylinder obstruction. Not DLR uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

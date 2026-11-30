@@ -50,5 +50,8 @@ are `Set.univ`. They do not construct a strict infinite sequence of proper
 closed stages on an infinite graph, an all-regions `SourceConvention`, or
 almost-sure cofinality of the paper's dominant-selected adaptive regions. The
 second selection is a new pointwise-cofinal example, not evidence that arbitrary
-original noncofinal stages have limiting full mass. No infinite-volume residual,
-phase, uniqueness or main-paper theorem follows.
+original noncofinal stages have limiting full mass. A subsequent
+[proper nonexchangeable infinite-tail example](NONEXCHANGEABLE-INFINITE-RESIDUAL.md)
+supplies distinct sources with exact exterior-tail residual equality and a
+rigorous all-cylinder obstruction, but still no general DLR or all-cylinder
+uniqueness theorem.
