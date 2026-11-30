@@ -3064,3 +3064,24 @@ P_half(Cross(n+2m,n))≥(1/2)^(2m+1) for n≥2, replacing the previous exponent
 gives (1/2)^(2n+1), which still vanishes with n and is not uniform RSW. No
 random-contour independence, block supercriticality, pc=1/2 or FK/source
 conclusion is used. See [the square-extension guide](SQUARE-EXTENSION-GLUING.md).
+
+
+## General-source dual domination enlarges the high-primal window
+
+`FK.GeneralSourceHighWindow` applies the empty-device source comparison to any
+actual source-FK law μ and dualizes Ber(p)≼μ to dual(μ)≼Ber(1-p). The proof is
+the general source comparison and complement order reversal, not an application
+of the selected law's dual pushforward. When 0<q<1, 0<p<1 and 4(1-p)<1, first-
+moment nonpercolation of the complementary product therefore makes every such
+dual nonpercolating. The completed signed-grid geometry gives EVERY source law
+a.e. primal GlobalAtMostOne, with no criticalProb<p input. Source compactness
+provides an actual nonvacuity witness.
+
+Source Proposition 1.8(2) then places every source law in every compatible
+all-region source-DLR class. Hence the total source family equals each such
+class, two compatible conventions have the same class, and equality with the
+selected high law is equivalent to exterior-tail-trim equality on any supplied
+induced exhaustion. Strong singleton uniqueness is equivalent to all source
+laws sharing that trim, still unproved. Primal existence and the zero/one branch
+outside p>criticalProb remain open; no arbitrary dual FK law is identified.
+See [the general high-window guide](GENERAL-SOURCE-HIGH-WINDOW.md).

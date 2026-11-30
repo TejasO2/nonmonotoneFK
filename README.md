@@ -996,8 +996,10 @@ The next three checked packages add [anchored block/external-arm certificates](r
 
 A subsequent [unequal-width square extension](results/fk-qcritical/docs/SQUARE-EXTENSION-GLUING.md) improves critical additive crossing bounds: one existing wide crossing, an added square and one easy vertical overlap give $c/4$ per two columns, hence $P_{1/2}(Cross(n+2m,n))\ge(1/2)^{2m+1}$ and the concrete uniform-in-$n$ bound $1/32$ at $n+4$. The $3n$-aspect bound still decays as $(1/2)^{2n+1}$, so this is not fixed-aspect RSW or a proof of $p_c=1/2$.
 
-Current release check: **9,715 build jobs**, **6,279 audited declarations**, and
-**584 documented FK modules**.
+The new [general-source high-window theorem](results/fk-qcritical/docs/GENERAL-SOURCE-HIGH-WINDOW.md) proves `dual(μ) ≼ Ber(1-p)` for every actual source-FK law from the empty-device lower comparison and complement order reversal. In the window $0<q<1$, $0<p<1$, $4(1-p)<1$, **every** source law now has almost-sure primal at-most-one without $p>p_c$, belongs to every compatible source-DLR class, and shares that same total class across conventions. Equality with the selected high law is reduced exactly to exterior-tail agreement. Cluster existence, the zero/one branch, and that tail agreement remain open; this is not source uniqueness or $p_c=1/2$.
+
+Current release check: **9,716 build jobs**, **6,288 audited declarations**, and
+**585 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

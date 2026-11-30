@@ -72,3 +72,13 @@ The module does **not** prove:
 For the separate ordinary Bernoulli exact-one theorem, see
 [the coarse block/site guide](ORDINARY-EXACT-ONE.md). The geometric input is
 [all-rectangle global primal uniqueness](SIGNED-GRID-GLOBAL-UNIQUENESS.md).
+
+## Existence separated from uniqueness
+
+The later [GeneralSourceHighWindow](GENERAL-SOURCE-HIGH-WINDOW.md) makes the
+role of `criticalProb < p` above explicit: it is needed only by the lower
+Bernoulli product to force cluster **existence**. Dualizing the same lower
+comparison gives every source dual a `Ber(1-p)` majorant, hence primal
+at-most-one throughout the complementary first-moment window without the
+primal critical premise. Exact-one in the original combined window is unchanged;
+no zero/one branch is decided outside it.

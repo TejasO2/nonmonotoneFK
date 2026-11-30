@@ -63,3 +63,13 @@ Harris/Kesten or RSW claim. See
 [the wide free-limit result](WIDE-RECTANGLE-GEOMETRY.md),
 [the original selected-law membership](HIGH-PARAMETER-SOURCE-DLR.md), and
 [the tail-residual reduction](RESIDUAL-TAIL-DLR.md).
+
+## Enlarged window through general dual domination
+
+The follow-up [GeneralSourceHighWindow](GENERAL-SOURCE-HIGH-WINDOW.md) removes
+`criticalProb < p` from the whole-source at-most-one and class-identification
+conclusions by directly proving `dual(μ) ≼ Ber(1-p)` for every source law.
+The common-class and exterior-tail-reduction statements now hold whenever
+`0<q<1`, `0<p<1` and `4(1-p)<1`. This does not identify the actual dual as the
+selected dual FK law, produce primal cluster existence, or prove source-tail
+agreement or a singleton.
