@@ -813,6 +813,8 @@ order. Read the actual imports when editing.
 
 | `RepeatedOpenStoppedHistory` | On actual RepeatedOpenProjective commonMeasure, finite left history × restarted latent/right/future has exact product law. Positive-history conditioning preserves restart exactly. First-open strata have (1/9)^n*(8/9) mass, normalized Dirac-closed/openPair product histories, exact renewal, and equal stopped candidate laws by real swap invariance. No null-fibre conditioning, right/tail equality, general adaptive kernel or Theorem 5.1. |
 
+| `PcSquareNineExponent` | For r=11025p^9, rho=r^(1/9), K=max(1,4p/r), all-residue arms ≤4p r^floor((n-1)/9), hence Krho^n incl zero. Point-to-point decay K rho^lvl and real χ≤K((1+rho)/(1-rho))^2 by exact Z series. Arbitrary actual source-FK at 11025 upperRate^9<1 inherits; q=1/2,p=711/3289 passes, eight-block fails. No endpoint, ten-block kernel, new pc or uniqueness mechanism. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

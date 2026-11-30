@@ -1049,8 +1049,10 @@ Related finite and analytic additions are: [PcSquareEightExponent](results/fk-qc
 
 The final package from the batch, [RepeatedOpenStoppedHistory](results/fk-qcritical/docs/REPEATED-OPEN-STOPPED-HISTORY.md), proves actual prefix/future independence and exact history×restart factorization on the projective common measure. Its all-closed conditional histories are Dirac, and its first-open strata have exact mass $(1/9)^n(8/9)$ with explicit normalized closed/open-pair histories, exact renewal and equal stopped candidate laws. Restart equality applies to positive finite strata, not the null all-closed fibre; no right/tail/source uniqueness or general adaptive-time theorem is asserted.
 
-Current release check: **9,754 build jobs**, **6,755 audited declarations**, and
-**622 documented FK modules**.
+The next accepted analytic module, [PcSquareNineExponent](results/fk-qcritical/docs/PC-SQUARE-NINE-EXPONENT.md), upgrades the nine-block first-moment estimate to genuine all-distance exponential decay and finite real susceptibility. The exact majorant is $K((1+\rho)/(1-\rho))^2$ at $r=11025p^9$, $\rho=r^{1/9}$, and every actual source-FK member in the strict $11025\,\operatorname{upperRateNN}^9<1$ window inherits it. At $q=1/2,p=711/3289$ the new test holds while eight-block fails. No depth-10 kernel certificate, new critical bound or new DLR mechanism is claimed.
+
+Current release check: **9,755 build jobs**, **6,775 audited declarations**, and
+**623 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

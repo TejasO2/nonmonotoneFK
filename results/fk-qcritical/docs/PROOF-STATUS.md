@@ -3639,3 +3639,19 @@ pushforwards. This is an actual normalized finite-stratum advance, not a general
 adaptive-time kernel, null-fibre conditioning, right/exterior or full ordered-
 triple identity, DLR/tail agreement, source singleton, or Theorem 5.1. See
 [the stopped-history guide](REPEATED-OPEN-STOPPED-HISTORY.md).
+
+
+## Nine-block exponential decay and explicit finite susceptibility
+
+`FK.PcSquareNineExponent` derives all-residue bounds from the checked nine-block
+Arm estimate, with r=11025p^9 and rho=r^(1/9). Its prefactor includes distance
+zero; residues use the actual preceding nine-block and real rpow identity.
+Actual origin-to-x connections are included in diamond-level arms, giving
+pointwise K rho^lvl. Exact integer geometric summation gives finite real
+susceptibility K((1+rho)/(1-rho))^2, not a higher cluster moment.
+
+Every actual SourceFKMeasures member with 11025 upperRateNN^9<1 inherits the
+bounds by established upper comparison/q=1 identification. The explicit q=1/2,
+p=711/3289 case has rate 711/2000 and fails the eight-block test but passes the
+new one. There is no endpoint argument, new pc lower bound, depth-10 kernel
+proof, RSW, uniqueness or main-paper theorem. See [the exponent guide](PC-SQUARE-NINE-EXPONENT.md).
