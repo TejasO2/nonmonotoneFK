@@ -1291,3 +1291,18 @@ premise. Both one-row families have empty strict primal interiors, so there is
 no strict-vertex cofinality or global cluster-uniqueness conclusion. Larger
 spherical rectangles and their cofinal closed-boundary assembly are still
 required. See [the split-window guide](GRID-SQUARE-SPLIT-WINDOW.md).
+
+## Constructed deactivation shift on the explicit triangle cactus
+
+`FK.CactusDeactivationShift` identifies `criticalProb graph o` with the exact
+cactus branching threshold `pc0` and proves genuine fixed-root and global
+`DeactivationShift` at that value, thinning exactly `Set.range baseEdge`. For
+`pc0 ≤ b` and `ε=pc0*s/2`, the direct-bond comparison
+`b(1-s) ≤ b-ε` dominates the deactivation profile by the exact two-rate penalty
+profile; spokes are unchanged. The established strict penalty window and
+product domination then prove zero for every measurable upper subevent of actual
+percolation. This uses no bounded-radius cactus pivot surgery and assumes no
+`R`, `candidate` or `T`. It remains specific to the explicit Husimi cactus. No
+source device package matching `D.Scycle` to the direct bonds, source-FK window,
+general quasi-transitive essential enhancement or main theorem follows. See
+[the cactus deactivation guide](CACTUS-DEACTIVATION-SHIFT.md).

@@ -273,6 +273,8 @@ theorem whose name resembles a result in the paper.
 
 - [Actual square-grid split windows](docs/GRID-SQUARE-SPLIT-WINDOW.md): translated unit-square and domino split dual regions with exact global crossed endpoints, exterior cuts, conditional saturation and domino two-cell connectivity. Strict primal interiors are empty; larger cofinal windows remain open.
 
+- [Actual cactus deactivation](docs/CACTUS-DEACTIVATION-SHIFT.md): exact `criticalProb = pc0` and direct-bond `DeactivationShift` for fixed roots and global percolation via the proved two-rate penalty majorant. Model-specific; no source-device matching, general AG or FK phase claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

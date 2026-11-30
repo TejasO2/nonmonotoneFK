@@ -309,6 +309,7 @@ import FK.CactusMeasure
 import FK.CactusPaths
 import FK.CactusShift
 import FK.CactusGeometry
+import FK.CactusDeactivationShift
 import FK.GraphConnectionTransport
 import FK.NestedStageConnection
 import FK.StageEscapeGeometry

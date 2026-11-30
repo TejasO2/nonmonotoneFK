@@ -570,6 +570,8 @@ order. Read the actual imports when editing.
 
 | `GridSquareSplitWindow` | Actual translated unit-square and horizontal-domino `SplitDualRegionWindow`s from existing RotationSpheres, exact whole-grid endpoints and exterior cuts, domino internal shared side/two-cell connectivity and conditional saturation. Both strict primal interiors are empty; no cofinality or global uniqueness. |
 
+| `CactusDeactivationShift` | Actual root/global `DeactivationShift` on the explicit Husimi triangle cactus at exact `pc0`, using the two-rate penalty recursion and a proved direct-bond profile majorant. No cactus pivot surgery, general AG, source-device matching or FK phase claim. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

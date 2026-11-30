@@ -515,8 +515,14 @@ exact global endpoints and a genuine shared-side two-cell connection. Their
 strict primal interiors are empty, so cofinality and global uniqueness remain
 open rather than being inferred vacuously.
 
-Current release check: **9,615 build jobs**, **4,768 audited declarations**, and
-**485 documented FK modules**.
+The new [cactus deactivation theorem](results/fk-qcritical/docs/CACTUS-DEACTIVATION-SHIFT.md)
+proves actual fixed-root and global `DeactivationShift` at the explicit Husimi
+cactus's exact ordinary critical value, using its two-rate branching penalty
+window rather than pivot surgery. Matching the direct-bond family to a source
+device package and obtaining an FK/source phase remain separate open steps.
+
+Current release check: **9,616 build jobs**, **4,780 audited declarations**, and
+**486 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

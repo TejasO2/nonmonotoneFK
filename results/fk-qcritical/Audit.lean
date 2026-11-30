@@ -4953,3 +4953,15 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridDominoSplitWindow.interior_openComponentSaturated_of_closedBoundary
 #print axioms FK.PlaneTopology.GridDominoSplitWindow.shared_joins
 #print axioms FK.PlaneTopology.GridDominoSplitWindow.interior_preconnected
+#print axioms FK.CactusDeactivation.actualLaw_eq_bernoulliProduct
+#print axioms FK.CactusDeactivation.actualPerc_eq_hasInfiniteCluster
+#print axioms FK.CactusDeactivation.actualLaw_homogeneous
+#print axioms FK.CactusDeactivation.actualPr_homogeneous_eq_toReal
+#print axioms FK.CactusDeactivation.criticalProb_graph_eq_pc0
+#print axioms FK.CactusDeactivation.deactProfile_le_penaltyProfile
+#print axioms FK.CactusDeactivation.rootPercolating_subset_actualPerc
+#print axioms FK.CactusDeactivation.actualLaw_eq_zero_of_actualPr_eq_zero
+#print axioms FK.CactusDeactivation.cactus_deactivationShift_of_subset_actualPerc
+#print axioms FK.CactusDeactivation.cactus_root_deactivationShift
+#print axioms FK.CactusDeactivation.percolating_eq_actualPerc
+#print axioms FK.CactusDeactivation.cactus_percolating_deactivationShift
