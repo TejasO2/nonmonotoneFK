@@ -457,10 +457,19 @@ The newly checked
 and [explicit stationary BBR bridge window](results/fk-qcritical/docs/STATIONARY-BRIDGE-SHIFT.md)
 add distinct analytic and reference-model components. They respectively do not
 bound the cluster cardinal by one, do not supply the FK conditional agreement,
-and do not identify the enhanced BBR law with the FK path profile.
+and do not identify the enhanced BBR law with the FK path profile. Three
+subsequent checked packages now cover
+[genuine trifurcation-box patches](results/fk-qcritical/docs/BOX-TRIFURCATION.md),
+[actual square-grid dual-cut separation](results/fk-qcritical/docs/GRID-DUAL-CIRCUIT-SEPARATION.md),
+and [stationary actual FK upper-profile mixtures](results/fk-qcritical/docs/UPPER-ROW-PERIODIZATION.md).
+These prove finite-energy box positivity with all automorphism hypotheses,
+configurationwise closed-cut trapping, and exact mean-rate formulas plus the
+baseline phase comparisons. The Følner box count, dual-shell probability and
+middle enhanced phase range remain open, so the paper's main results are still
+not formalized.
 
-Current release check: **9,591 build jobs**, **4,137 audited declarations**, and
-**461 documented FK modules**.
+Current release check: **9,594 build jobs**, **4,220 audited declarations**, and
+**464 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

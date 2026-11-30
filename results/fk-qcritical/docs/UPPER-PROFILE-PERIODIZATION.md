@@ -45,3 +45,13 @@ preserving orientation and endpoint incidence. No infinite-volume limit,
 percolation probability, activation/deactivation phase shift, general BBR
 adapter or `hAG` conclusion is asserted. All nine principal declarations were
 independently rebuilt and audit to the standard three axioms.
+
+## Infinite-volume actual-profile stationary phases
+
+`FK.UpperRowPeriodization` now supplies a separate infinite-volume uniform
+phase mixture of actual `FK.Phases.upperWeights`, under all grid translations.
+See [the upper-row guide](UPPER-ROW-PERIODIZATION.md). Its exact mean decrement
+is $p'-k^{-1}\varepsilon$, but this is not a critical-point decrement: the
+valid phase conclusions retain $p'<p_c$ and $p_c<p'-\varepsilon$, with the
+intermediate range explicitly unresolved. This is a Bernoulli-majorant model,
+not phase-averaged FK-law DLR transport.

@@ -454,3 +454,6 @@ import FK.SeparatingSpanningTree
 import FK.StationaryBridgeShift
 import FK.RandomStoppedTail
 import FK.InfiniteClusterErgodicity
+import FK.UpperRowPeriodization
+import FK.BoxTrifurcation
+import FK.GridDualCircuitSeparation

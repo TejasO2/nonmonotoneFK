@@ -534,6 +534,10 @@ order. Read the actual imports when editing.
 | `RandomStoppedTail` | Exact fixed-exterior finite-section characterization and identification of every measurable pointwise-cofinal stopped-history infimum with joint finite-modification tail. Dominant and both candidate tails retained. No marginal DLR or tail-trivial identification. |
 | `StationaryBridgeShift` | Explicit stationary essential range-one BBR site rule, with nonpercolating punctured-axis/bridge geometry, activation mass and strict ordinary/enhanced interval below $p_c$. Uses the full upstream theorem; not a match to FK inhomogeneous profiles. |
 
+| `UpperRowPeriodization` | Exact infinite-volume stationary uniform phases of actual FK upper Bernoulli profiles, automorphism covariance, exact mean decrement and baseline two-sided Bernoulli percolation comparisons. The middle phase, essential enhancement and FK-law DLR transport remain open. |
+| `BoxTrifurcation` | True three-exterior-splitting box definition, finite connected retained-stem patch, positive mass from finite energy/three-cluster mass, exact automorphism covariance and rooted touching positivity; all-open grid provably excluded. Finite-window box count is not supplied, so not Burton–Keane. |
+| `GridDualCircuitSeparation` | Exact diamond-crossing control for primal boundary steps in the actual grid face dual, finite primal components trapped by an open dual cut and cofinal primal nonpercolation. Dual-shell construction and dual nonpercolation-to-primal-uniqueness remain input. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

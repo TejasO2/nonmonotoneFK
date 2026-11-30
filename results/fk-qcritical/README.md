@@ -242,6 +242,10 @@ theorem whose name resembles a result in the paper.
 - [Selective joint stopped tail](docs/RANDOM-STOPPED-TAIL.md): exact characterization of the joint finite-modification tail and every measurable pointwise-cofinal stopped infimum; the DLR conditional agreement remains input.
 - [Stationary range-one bridge window](docs/STATIONARY-BRIDGE-SHIFT.md): explicit admissible BBR site rule and positive strict enhanced window, with no assumed matching to the FK inhomogeneous profile.
 
+- [Genuine trifurcation boxes](docs/BOX-TRIFURCATION.md): finite retained-stem box patches, measurability and positive probability from actual insertion tolerance and three-cluster mass, with automorphism covariance and an all-open countercheck. Rooted touching positivity is not a Følner count.
+- [Actual dual diamond-cut separation](docs/GRID-DUAL-CIRCUIT-SEPARATION.md): exact crossing labels and finite primal component confinement by an open dual shell; no stochastic derivation of those shells or complete planar theorem.
+- [Stationary upper-row profile](docs/UPPER-ROW-PERIODIZATION.md): actual configured upper weights, arbitrary lattice translation invariance, exact mean-rate decrement, and the two homogeneous-limit percolation conclusions; no middle-range or DLR/FK inference.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

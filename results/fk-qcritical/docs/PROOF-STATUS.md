@@ -1001,3 +1001,48 @@ origin percolation is positive. Ordinary zero below `pcSite` is also proved,
 not just referenced. This is a useful concrete reference model, **not** a
 one-sided bridge for the inhomogeneous FK profile or a general FK phase window.
 See [the stationary bridge guide](STATIONARY-BRIDGE-SHIFT.md).
+
+## Genuine finite-box trifurcation from finite energy
+
+`FK.BoxTrifurcation` now requires three genuinely infinite open clusters which
+stay separated after removing all edges incident to a finite box, while their
+representatives are connected before removal. Starting from actual
+`ThreeInfiniteClusters`, it makes a connected box patch preserving exactly the
+three selected stems and all exterior edges, proving three separated exterior
+infinite clusters remain and all stems join through the open box. This is a
+finite Boolean patch. Positive three-cluster probability and actual insertion
+tolerance therefore imply positive probability of the measurable box event;
+automorphism invariance/root shifts give positive probability of every root
+**belonging to a box**, not yet any Følner bound for boxes. Exact automorphism
+transport and an all-open square-grid exclusion are proved using the actual
+finite closed-cut theorem. This closes the failed empty-patch marker, but does
+not supply finite-window box multiplicity, the full first-moment bound or
+uniqueness of infinite clusters. See [the trifurcation guide](BOX-TRIFURCATION.md).
+
+## Exact primal separation by an open dual diamond cut
+
+For the literal square-lattice dual,
+`FK.GridDualCircuitSeparation` computes that any horizontal or vertical bond
+crossing the boundary of a shifted primal diamond has precisely one prescribed
+dual diamond-cut edge through `crossEdge`. Every orientation and all integer
+sign cases are handled. When that entire dual cut is open, `dualConfig` forces
+those bonds closed; open clusters rooted in the finite interior are confined
+and finite. Cofinal open diamond cuts imply actual primal nonpercolation, while
+the exact interiors also satisfy existing open-connected/separator interfaces.
+This is checked combinatorial planar separation, not constructing the open
+shell from dual nonpercolation, not arbitrary continuous planar geometry, and
+not the remaining Theorem 1.11 conclusion. See
+[the dual-cut guide](GRID-DUAL-CIRCUIT-SEPARATION.md).
+
+## Stationary actual FK upper profiles, without a middle-range claim
+
+`FK.UpperRowPeriodization` proves general edge-equivalence covariance of the
+real `upperWeights`, then builds an infinite-volume uniform residue-row phase
+mixture on the actual square grid, invariant under every translation. The
+horizontal open-bond rate is exactly $p'-k^{-1}\varepsilon$, strictly below
+$p'$ for positive enhancement, with the exact selected/unselected $7/12$,
+$2/3$ and averaged $2/3-1/(12k)$ at $p=q=1/2$. Nonpercolation follows only for
+$p'<p_c$; full percolation follows only for $p_c<p'-\varepsilon$. The pivotal
+middle range is unresolved, and no mean-rate shortcut or essential-enhancement
+window is inferred. Phase averaging is a Bernoulli-majorant construction, not
+DLR or FK-law stationarity. See [the upper-row guide](UPPER-ROW-PERIODIZATION.md).
