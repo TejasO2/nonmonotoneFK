@@ -358,6 +358,8 @@ theorem whose name resembles a result in the paper.
 
 - [Critical common four-wall contact](docs/FOUR-WALL-CONTACT.md): one open component touches all four walls exactly when both public crossings hold. CellChain junction plus ordinary FKG gives critical mass≥1/4 on the stated near-square scales and at every integer translate; no robust arms, wide RSW or critical threshold follows.
 
+- [State-dependent parallel-edge enhancement](docs/PARALLEL-CUTSET-STATE-DEPENDENT.md): exact auxiliary-closed certificate yields 5/9 rather than constant maximum, an explicit IID ordered stationary law invariant for the real modified jump, and a lower marginal strictly below actual FK 4/7. Finite free two-edge enhancement only; no AG or infinite phase.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

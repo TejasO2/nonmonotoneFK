@@ -2189,6 +2189,31 @@ is not a robust four-arm event or proof of room wide-percolation. The remaining
 rightmost-crossing/reflection/RSW and block criticality inputs stay separate; no
 FK source or new threshold is claimed. See
 [the four-wall contact guide](FOUR-WALL-CONTACT.md).
+
+## Exact state-dependent parallel-edge enhancement
+
+`FK.ParallelCutsetStateDependent` proves that only first-edge enhancement has
+closed certificate exactly when the other parallel edge is closed. Auxiliary
+openness supplies the remaining parallel connection. In a product reference
+law this exact event has probability one minus the auxiliary rate, hence the
+selected enhancement is $p+(p'-p)(1-p')$. For $p<p'<1$ this is strictly
+inside $(p,p')$. At $q=p=1/2$ the certificate contribution is $1/18$ and the
+selected rate is $5/9$.
+
+The explicit IID ordered pair law uses $(5/9,2/3)$ on the enhanced edge and
+$(1/2,2/3)$ on its auxiliary. It is proved equal to the lower closed-cutset
+pair law and invariant for the actual certificate-dependent modified jump.
+The actual FK off-edge conditional refresh is also proved invariant for the
+normalized FK PMF with $Z=7/16$. This does not replace constant maximum-rate
+rejection with renaming: local event and invariance inputs are exact.
+
+Independently, the actual normalized FK open marginal is $4/7$ at that edge;
+one-sided comparison gives $	ext{lowerEnhanced}\preceq	ext{FK}$, not equality.
+The enhanced state law and the FK state law remain distinctly identified.
+All conclusions are restricted to finite two-parallel-edge FK normalization,
+leaving general critical-shift and infinite-volume AG open. See
+[the state-dependent theorem guide](PARALLEL-CUTSET-STATE-DEPENDENT.md).
+[the four-wall contact guide](FOUR-WALL-CONTACT.md).
 [the wide-crossing guide](WIDE-CROSSING.md).
 (CYCLIC-LITERAL-UPPER.md).
 [the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).

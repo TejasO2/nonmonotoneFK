@@ -663,6 +663,8 @@ order. Read the actual imports when editing.
 
 | `OrdinaryFourWallContact` | Exact FourWallContact ↔ horizontal∧vertical crossing via public junction and take/dropUntil. Ordinary-product FKG gives scale-uniform 1/4 mass for 0<k,1<n,k≤n≤k+2, including all squares n≥2, plus every integer-origin covariance. Bounded finite one-component event only; not robust/disjoint arms or hard RSW/percolation/threshold. |
 
+| `ParallelCutsetStateDependent` | Exact auxiliary-closed certificate for the two-edge FK model gives general p+(p'-p)(1-p') and strict base/enhanced/prime bounds, at half rate 1/3/5/9 and true FK mass 4/7. Explicit IID ordered stationary pair plus certificate-dependent modified-jump invariance and actual off-edge FK refresh invariance; lowerFinProb stochastically below FK, finite two-edge only. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

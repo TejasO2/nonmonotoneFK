@@ -796,8 +796,14 @@ crossing and one component meeting all four walls. Ordinary-product FKG gives
 critical mass at least 1/4 throughout the stated near-square scales and integer
 translations. No disjoint arms, wide RSW, or criticality is inferred.
 
-Current release check: **9,674 build jobs**, **5,621 audited declarations**, and
-**544 documented FK modules**.
+The [state-dependent parallel-edge enhancement](results/fk-qcritical/docs/PARALLEL-CUTSET-STATE-DEPENDENT.md)
+produces the exact 5/9 lower enhanced rate from auxiliary closure, a genuinely
+IID ordered stationary density invariant for the actual modified jump, and
+lower stochastic domination below actual FK 4/7. This is a finite calculation,
+not an infinite AG/phase proof or an FK law equality.
+
+Current release check: **9,675 build jobs**, **5,650 audited declarations**, and
+**545 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
