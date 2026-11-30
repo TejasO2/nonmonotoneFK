@@ -1846,3 +1846,46 @@ finite-free-FK/Bernoulli identity requires a forest: cyclic graphs, the enhanced
 inhomogeneous cactus upper law, arbitrary upper laws and general Theorem 5.1
 remain outside its scope. No new enhanced critical shift is claimed. See
 [the forest-zero-defect guide](FOREST-UPPER-ZERO-DEFECT.md).
+
+## High-rate free square-stage convergence and singleton
+
+`FK.HighParameterStageUniqueness` proves a substantive restricted supercritical
+DLR step at $0<q<1$ and $4(1-p)<1$: the exact dual parameter satisfies
+$\operatorname{prime}(q,p_D)=1-p$. Arbitrary-exterior **free square-stage**
+limits are identified along every strict stage subsequence. The selected primal
+compactness law is obtained from the unique crossed free dual law via the actual
+grid-edge relabelling/complement representation.
+
+The reindexing proof places dual source-boundary limits into the original
+changing-face crossed free-DLR class, restoring every omitted box via nested
+free compatibility. Actual compactness plus uniqueness of map-cluster points
+then proves that the entire arbitrary-exterior free-stage sequence converges to
+the selected law. `StageFreePrimalLimitMeasures`, a direct definition of exactly
+those limits, is consequently a **nonempty singleton**.
+
+This statement remains restricted to `stageExhaustion` and free primal boundary
+partitions. It does not claim arbitrary-exhaustion `SourceFKMeasures`, arbitrary
+all-region source-DLR convention equality, canonical SCC class membership, AG
+enhancement, or completed Theorem 1.11. For the fixed selected high-stage law,
+actual `stagePrimalData` and empty devices give ordinary Bernoulli-$p$
+domination; at the additional genuine condition $\operatorname{criticalProb}<p$,
+primal existence plus dual nonpercolation yield exact-one/count one. Nonempty
+simultaneous parameters are supplied at every $0<q<1$ from the proved pc<1
+nonvacuity. See [the high-stage uniqueness guide](HIGH-PARAMETER-STAGE-UNIQUENESS.md).
+
+## Cycles obstruct the empty-cutset shortcut
+
+`FK.CycleCutsetObstruction` supplies the boundary between forest full-gap
+comparisons and cyclic graphs. For any localized edge of a global cycle in an
+embedded finite box, the complementary cycle walk witnesses the connection
+event under every boundary partition. Hence no closed empty cutset can exist for
+that edge, even under arbitrary enhanced sets. Edge exhaustions make this
+eventual. If boxes of an embedded free exhaustion all have empty certificates,
+the global graph must be acyclic, complementing the proved forest identity.
+
+For every cactus triangle, a direct-bond localization eventually has no empty
+certificate on the metric free boxes. This rules out the whole all-empty
+shortcut on the cactus, but does not refute nonempty local devices or a proper
+likelihood/unit-total argument. No stochastic dominant, source-DLR uniqueness,
+enhanced rate or phase follows from that geometry by itself. See
+[the cycle-cutset obstruction guide](CYCLE-CUTSET-OBSTRUCTION.md).

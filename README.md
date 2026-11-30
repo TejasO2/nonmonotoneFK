@@ -711,8 +711,20 @@ acyclic graphs, yielding zero adaptive-frontier defect from nonpercolation. A
 positive-parameter $q=1/2$ tree instance and source-FK dominant pair are genuine.
 Cyclic/enhanced products, source-FK singleton and general Theorem 5.1 stay separate.
 
-Current release check: **9,658 build jobs**, **5,395 audited declarations**, and
-**528 documented FK modules**.
+The [high-rate fixed square-stage branch](results/fk-qcritical/docs/HIGH-PARAMETER-STAGE-UNIQUENESS.md)
+now has full-sequence convergence and a nonempty singleton for $0<q<1$ and
+$4(1-p)<1$, using strict reindexing, crossed-dual uniqueness and compactness.
+Its selected law also has exact-one under the additional ordinary supercritical
+condition. Arbitrary-exhaustion source-FK and canonical all-region uniqueness
+are still separate.
+
+The [cycle-cutset obstruction](results/fk-qcritical/docs/CYCLE-CUTSET-OBSTRUCTION.md)
+rules out all-empty certificate shortcuts under arbitrary boundary partitions
+and shows that cofinal all-empty free certificates force acyclicity. It contains
+an actual triangle-cactus instance, not a stochastic phase conclusion.
+
+Current release check: **9,660 build jobs**, **5,420 audited declarations**, and
+**530 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

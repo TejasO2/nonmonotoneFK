@@ -637,6 +637,9 @@ order. Read the actual imports when editing.
 
 | `ForestUpperZeroDefect` | Exact prime-product stratumTerm=region-mass for every acyclic ambient graph using labelled-forest FK/Bernoulli splitting. Nonpercolation gives unit frontier totals and totalDefect=0 for the literal prime product. Strict q<1 source-FK comparison with all members and genuine Ultra.G q=1/2,p=1/8,p'=2/9 witness. Forests only; no cyclic/cactus enhanced product or general dominant uniqueness. |
 
+| `HighParameterStageUniqueness` | Exact prime-at-dual=1-p, crossed-dual restoration after strict reindexing, and compactness prove whole-sequence convergence and nonempty singleton of actual arbitrary-exterior free square-stage limits whenever 0<q<1 and 4(1-p)<1. Empty-device primal domination and planar dual-nonpercolation also yield exact-one for pc<p. Not SourceFK arbitrary exhaustion/canonical DLR/general Theorem 1.11. |
+| `CycleCutsetObstruction` | Embedded global cycle lifts its complement to prove no localized empty closed cutset under arbitrary boundary/enhanced sets, eventual form, and all-empty-free implementations imply global acyclicity. Actual cactus triangle rules out cofinal metric-free all-empty. Geometry only; no rates/probability/enhanced-AG conclusion. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

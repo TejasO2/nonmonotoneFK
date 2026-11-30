@@ -332,6 +332,9 @@ theorem whose name resembles a result in the paper.
 
 - [Forest prime-product zero defects](docs/FOREST-UPPER-ZERO-DEFECT.md): labelled-forest free FK gives exact prime-product region-fibre formula and unit totals under nonpercolation, with zero defects and a positive q<1 Ultra.G upper/source witness. Forests only; no cyclic enhanced product or general source uniqueness.
 
+- [High square-stage free-limit uniqueness](docs/HIGH-PARAMETER-STAGE-UNIQUENESS.md): strict-subsequence crossed DLR restoration and compactness prove every arbitrary-exterior free square-stage sequence converges to one nonempty-singleton branch at q<1 and 4(1-p)<1. Exact-one when also pc<p. Not arbitrary-exhaustion SourceFK, all-region canonical DLR or general Theorem 1.11.
+- [Cycle obstruction to all-empty cutsets](docs/CYCLE-CUTSET-OBSTRUCTION.md): complementary cycle walk proves empty certificates impossible under arbitrary boundary partitions; cofinal all-empty free certificates force acyclicity, ruling out this shortcut on the triangle cactus. No effect on nonempty local enhancement devices.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
