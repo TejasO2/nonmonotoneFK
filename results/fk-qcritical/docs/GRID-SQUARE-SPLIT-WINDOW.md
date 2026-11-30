@@ -42,5 +42,8 @@ dart, and both modules prove `FacesInside ... = ∅`. Thus the primal covering
 arguments do not provide any nonvacuous strict-interior witness. There is no
 strict-vertex cofinality, larger-rectangle construction, cofinal sealed-window
 family, dual nonpercolation assembly, `GlobalAtMostOne` result or Theorem 1.11
-claim. The next required geometry is a larger spherical rectangle family with
-nonempty strict primal interiors and cofinal closed-boundary instantiations.
+claim. The next required geometry also needs an orientation repair:
+`RectangleRotationObstruction` proves that the exact rectangular source/target
+formulas used by `GridDualExteriorAssembly` cannot hold for any rotation system.
+A compatible side-oriented interface, larger spherical rectangles with nonempty
+strict primal interiors and cofinal closed-boundary instantiations remain open.

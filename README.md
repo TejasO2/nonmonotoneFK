@@ -534,13 +534,14 @@ tend to one and complete positive-stage stopped-history mixtures. Full-mass
 closed-stage exhaustion and vanishing posterior deviation remain explicit FK
 inputs; this does not complete Theorem 5.1.
 
-Two further checked packages now add the [cofinal exterior planar assembly](results/fk-qcritical/docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md)
+Two further checked packages added the [cofinal exterior assembly](results/fk-qcritical/docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md)
 and [constructed disjoint trifurcation clumps](results/fk-qcritical/docs/DISJOINT-TRIFURCATION-CLUMPS.md).
-The first proves genuine GlobalAtMostOne from dual nonpercolation plus arbitrary
-rectangular rotation/face/coverage data, which remain unconstructed. The second
-constructs connected fixed clumps, sparse disjoint translations and finite arm
-data; its fixed-clump event still needs reindexing and Følner normalization, so
-neither Theorem 1.11 nor Burton–Keane is complete.
+The subsequent [rectangular orientation obstruction](results/fk-qcritical/docs/RECTANGLE-ROTATION-OBSTRUCTION.md)
+proves the first package's exact incidence premises inconsistent, so its Global
+AtMostOne implication is vacuous and an orientation repair is required. The
+second genuinely constructs fixed connected clumps, sparse disjoint translates
+and finite arm data; its fixed-clump event still needs probabilistic assembly.
+Theorem 1.11 and Burton–Keane remain incomplete.
 
 A subsequent [fixed-clump counting adapter](results/fk-qcritical/docs/FIXED-CLUMP-MARKED-COUNT.md)
 now discharges the actual `hcount` for the constructed clump event on both
@@ -548,8 +549,8 @@ centered and tile-indexed sparse windows. It proves the affine bound without
 extra geometry, while leaving positive-mass/Følner normalization and the
 resulting probabilistic conclusion to the next step.
 
-Current release check: **9,621 build jobs**, **4,885 audited declarations**, and
-**491 documented FK modules**.
+Current release check: **9,622 build jobs**, **4,889 audited declarations**, and
+**492 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

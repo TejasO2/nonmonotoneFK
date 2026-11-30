@@ -4,9 +4,11 @@ Public module: `FK.GridDualExteriorAssembly`.
 
 The final theorem
 `MetricAssembly.globalAtMostOne_of_dualNonpercolation_of_rectangularRotations`
-proves the genuine configurationwise `GlobalAtMostOne gridGraph ω` from actual
-square-grid dual nonpercolation **and** explicitly supplied arbitrary-rectangle
-rotation/face/coverage data. The latter are not constructed here.
+has conclusion `GlobalAtMostOne gridGraph ω`, but its exact rectangular
+source/target premises are now **proved inconsistent** by
+`FK.RectangleRotationObstruction`. Consequently this implication has no
+available instantiation and is not a route to planar uniqueness. Its local
+combinatorial lemmas remain valid.
 
 ## Split restrictions and extremal rectangles
 
@@ -39,17 +41,20 @@ The cofinality argument chooses one genuine exhaustion region containing both
 vertices' three-cell incidence certificates and inserts both strictly into one
 split window.
 
-## Exact remaining inputs
+## Why the rectangular inputs are impossible
 
-The theorem still takes:
+`RectangleRotationObstruction.no_rotationSystem_faceEquiv_rectanglePair` proves
+that **no** `RotationSystem (rectanglePrimal m n)` admits a face equivalence
+satisfying both source and target formulas expected by `fullSplitWindow`. At the
+lower-left corner every rotation identifies the bottom edge's upper face with
+the left edge's exterior face; `rectanglePair` demands distinct faces there.
+The full-family version rules out `R`, `faceEquiv`, `hsource` and `htarget`
+simultaneously, already for `m=n=0`.
 
-- `R : ∀ m n, RotationSphere (rectanglePrimal m n)`;
-- exact `faceEquiv m n` and source/target endpoint formulas;
-- `ExteriorAvoidingCoverage` for every translated primal embedding and the
-  exterior `faceEquiv.symm none`.
-
-The accepted unit-square and domino modules do not instantiate this family:
-their strict primal interiors are empty. Constructing the larger rectangular
-rotation and incidence family remains the key planar geometry task. The theorem
-is not an unconditional uniqueness result, projective-limit/FK law, enhanced
-phase or completed Theorem 1.11.
+Therefore the earlier "remaining inputs" cannot be constructed; recording them
+as merely unfinished was too optimistic. A positive repair must decouple primal
+edge orientation from dual side orientation, then rebuild the compatible
+rectangular face-cycle and exterior-coverage data. See
+[the orientation obstruction](RECTANGLE-ROTATION-OBSTRUCTION.md). There is no
+unconditional uniqueness, projective-limit/FK law, enhanced phase or completed
+Theorem 1.11 from the present wrapper.

@@ -279,7 +279,7 @@ theorem whose name resembles a result in the paper.
 
 - [Weighted residual recovery](docs/WEIGHTED-RESIDUAL-REVERSE.md): exact selected/residual identities, a `2μ(Cᶜ)` error bound and full-mass recovery for two distinct candidate stage families, plus complete stopped-history mixtures. Almost-sure exhaustion and vanishing posterior deviation remain open.
 
-- [Cofinal exterior planar assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md): split restriction, extremal exterior cuts, full rectangular representations and strict-pair cofinality through real dual exhaustion. Arbitrary rotation/face/coverage data remain explicit inputs; no unconditional uniqueness.
+- [Rectangular orientation obstruction](docs/RECTANGLE-ROTATION-OBSTRUCTION.md): the exact source/target premises of [the earlier assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md) are inconsistent for every rotation system, so that implication is vacuous. A repaired side-oriented rectangular realization is still missing.
 - [Disjoint connected trifurcation clumps](docs/DISJOINT-TRIFURCATION-CLUMPS.md): constructed positive fixed clumps, sparse disjoint translations, induced-window separated arms and simultaneous branching. The distinct clumpTileEvent still needs count/Følner reindexing; not Burton–Keane.
 
 - [Fixed-clump marked counts](docs/FIXED-CLUMP-MARKED-COUNT.md): constructed boundary/affine bounds for the actual fixed clumpTileEvent, with injective center-to-tile reindexing and no residual geometric certificate. Does not replace the older square-event count or prove its probabilistic conclusion.

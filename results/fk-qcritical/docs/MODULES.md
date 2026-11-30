@@ -576,10 +576,12 @@ order. Read the actual imports when editing.
 
 | `WeightedResidualReverse` | Exact selected-plus-ordinary residual identity, `≤2 μ(Cᶜ)` posterior error, full-mass conditional recovery, two-family/source and joint-tail wrappers, plus complete selected stopped-history mixture. Requires real full-mass exhaustion and vanishing selected-posterior deviation; not Theorem 5.1. |
 
-| `GridDualExteriorAssembly` | Split-region restrictions, extremal enclosing rectangles/right exterior cuts, full rectangular split windows and four adjacency lifts, strict-vertex pair cofinality through metric dual exhaustion, yielding genuine GlobalAtMostOne from dual nonpercolation plus explicit arbitrary rectangular rotation/face/coverage data. Those finite data remain unconstructed; not Theorem 1.11. |
+| `GridDualExteriorAssembly` | Split-region restrictions, extremal rectangles, split representations and cofinality lemmas, plus a conditional GlobalAtMostOne implication. **Vacuous under its exact rectangular incidence premises:** RectangleRotationObstruction proves no compatible rotation family. Orientation repair required. |
 | `DisjointTrifurcationClumps` | Construct finite internally open-connected genuine trifurcation hulls, select a positive fixed clump type, sparse pairwise-disjoint translates, induced-window separated arms and simultaneous terminal branching via actual FixedClumpTileData. Marked clumpTileEvent differs from older Følner event; adapter/count remains. |
 
 | `FixedClumpMarkedCount` | Actual fixed `clumpTileEvent` affine/boundary marked counts from constructed FixedClumpTileData, with injective tileCenter reindexing between squareWindow and tileIndexWindow. No geometric certificate remains for this event; no old square-event identification or probabilistic theorem. |
+
+| `RectangleRotationObstruction` | Lower-left rotation proves every rotation system identifies the bottom upper face with the left exterior, while rectanglePair requires them distinct. No RotationSphere/faceEquiv family can satisfy the earlier assembly’s exact incidence; scoped orientation obstruction, not a counterexample to Theorem 1.11. |
 
 ## Reused external code
 

@@ -1343,17 +1343,18 @@ unconstructed inputs, so this is not Theorem 5.1 or source-DLR uniqueness. See
 
 ## Cofinal split assembly and constructed disjoint clumps
 
-`FK.GridDualExteriorAssembly` proves the exhaustion side of the exterior-forced
-planar argument: restriction of genuine split windows, extremal rectangles with
-an actual outside right neighbour, all four adjacency lifts, region exterior
-cuts, and strict-vertex containment of any two primal vertices through the real
-metric dual closed-boundary exhaustion. It concludes genuine `GlobalAtMostOne`
-from dual nonpercolation together with explicitly supplied arbitrary
-`RotationSphere`s, exact face equivalences/endpoints and exterior-avoiding
-coverage. Those rectangular finite-window data remain unconstructed; the empty-
-strict-interior square/domino examples do not instantiate them, so this is not
-unconditional Theorem 1.11. See
-[the exterior assembly guide](GRID-DUAL-EXTERIOR-ASSEMBLY.md).
+`FK.GridDualExteriorAssembly` contains valid split-window restriction,
+extremal-rectangle and metric-exhaustion lemmas, but its exact rectangular
+incidence interface is now **proved inconsistent**. Every lower-left rotation
+identifies the bottom upper face with the left exterior, whereas
+`rectanglePair` requires those faces to differ. Therefore its conditional
+`GlobalAtMostOne` implication has no available instantiation and is not an
+active planar-uniqueness route. `FK.RectangleRotationObstruction` establishes
+this for every rectangle and rotation system; the problem is a primal/dual
+orientation mismatch, not a counterexample to Theorem 1.11. A repaired
+side-oriented interface and actual rectangular face-cycle/coverage construction
+are still missing. See [the obstruction guide](RECTANGLE-ROTATION-OBSTRUCTION.md)
+and [the delimited assembly guide](GRID-DUAL-EXTERIOR-ASSEMBLY.md).
 
 `FK.DisjointTrifurcationClumps` constructs finite internally open-preconnected
 genuine trifurcation hulls, fixed positive-mass clump witnesses, sparse pairwise-
