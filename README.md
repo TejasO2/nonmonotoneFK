@@ -994,8 +994,10 @@ additive bound $(1/2)^{2^{m+1}-1}$—not fixed multiplicative RSW.
 
 The next three checked packages add [anchored block/external-arm certificates](results/fk-qcritical/docs/ANCHORED-BLOCK-LIMIT.md), a [selected high-primal dual and cluster-count window](results/fk-qcritical/docs/HIGH-PARAMETER-COUNT-WINDOW.md), and [dependent stopped FK mixtures](results/fk-qcritical/docs/DEPENDENT-STOPPED-MIXTURE.md). The first has exact cofinal mass limits and fixed-support Bernoulli factorization—not RSW. The second removes primal supercriticality from selected-law at-most-one and compatible DLR membership, and bounds its ergodic cluster count by zero or one without choosing the branch or proving all-source uniqueness. The third preserves regional interchange under shared-latent mixtures and computes a genuine finite dependence defect of $1/972$, without constructing an arbitrary-dominant or cofinal uniqueness theorem.
 
-Current release check: **9,714 build jobs**, **6,272 audited declarations**, and
-**583 documented FK modules**.
+A subsequent [unequal-width square extension](results/fk-qcritical/docs/SQUARE-EXTENSION-GLUING.md) improves critical additive crossing bounds: one existing wide crossing, an added square and one easy vertical overlap give $c/4$ per two columns, hence $P_{1/2}(Cross(n+2m,n))\ge(1/2)^{2m+1}$ and the concrete uniform-in-$n$ bound $1/32$ at $n+4$. The $3n$-aspect bound still decays as $(1/2)^{2n+1}$, so this is not fixed-aspect RSW or a proof of $p_c=1/2$.
+
+Current release check: **9,715 build jobs**, **6,279 audited declarations**, and
+**584 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

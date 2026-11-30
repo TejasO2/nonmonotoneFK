@@ -72,3 +72,12 @@ start controls remain absent.
 See [the attached first-height contour](FIRST-CROSSING-CONTOUR.md) for the
 underlying stratification and [the naive junction obstruction](WIDE-CROSSING-JUNCTION-OBSTRUCTION.md)
 for what the overlap construction has to guard against.
+
+## Strengthened unequal-width extension
+
+The follow-up [SquareExtensionGluing](SQUARE-EXTENSION-GLUING.md) lets the left
+and right horizontal widths differ. Its single wide crossing, one added square
+and one easy vertical overlap give a $c/4$ recursion per two columns. This
+improves the family above to $P_{1/2}(Cross(n+2m,n))\ge(1/2)^{2m+1}$ and gives
+$1/32$ at additive width four. The same fixed-multiplicative-aspect warning
+still applies: this better exponent still tends to zero at fixed aspect $3$.

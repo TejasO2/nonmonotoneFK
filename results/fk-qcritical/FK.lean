@@ -577,3 +577,4 @@ import FK.OverlapCrossingGluing
 import FK.AnchoredBlockLimit
 import FK.HighParameterCountWindow
 import FK.DependentStoppedMixture
+import FK.SquareExtensionGluing

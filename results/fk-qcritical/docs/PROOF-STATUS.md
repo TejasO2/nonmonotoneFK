@@ -3046,3 +3046,21 @@ holds exactly for D>1 or D=1 and b=0, with D=2b+s+4bs. The full tree parameter
 square is therefore decided. This removes one model-specific exception but does
 not supply a new general enhancement, bounded-range hAG, FK/DLR, lattice or
 paper-level result. See [the full-activation corner guide](AG-TWO-RATE-CORNER.md).
+
+
+## Unequal-width gluing improves additive critical crossings
+
+`FK.SquareExtensionGluing` removes the equal-width restriction in the actual
+open-walk overlap junction. In its concrete square extension, the translated
+vertical strip reaches the current wide box's right wall and the added square's
+left wall. Two genuine planar path junctions therefore join ONE existing wide
+horizontal, an added square and that vertical into Cross(k+2,n), with every
+integer embedding bound checked.
+
+Ordinary-product FKG supplies the two auxiliary factors 1/2 at criticality, so
+a known lower bound c improves by c/4 after two added columns. The new bound is
+P_half(Cross(n+2m,n))≥(1/2)^(2m+1) for n≥2, replacing the previous exponent
+2^(m+1)-1. At n+4 it gives 1/32 rather than 1/128. At parameter aspect three it
+gives (1/2)^(2n+1), which still vanishes with n and is not uniform RSW. No
+random-contour independence, block supercriticality, pc=1/2 or FK/source
+conclusion is used. See [the square-extension guide](SQUARE-EXTENSION-GLUING.md).
