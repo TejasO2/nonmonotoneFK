@@ -480,11 +480,17 @@ proves normalized arbitrary finite-block conditional FK laws and DLR lower
 insertion bounds, while keeping its floor fixed-block and no exhaustion uniform.
 Finally, [arbitrary rectangular finite duality](results/fk-qcritical/docs/GRID-RECTANGLE-CELL-REPAIR.md)
 proves the explicit F2 cellular sphere, normalized spherical dual and exact
-exterior-wired whole-grid model for all positive rectangle dimensions. It does
-not yet construct translated/cofinal windows or global dual uniqueness.
+exterior-wired whole-grid model for all positive rectangle dimensions. A subsequent [cofinal carrier family](results/fk-qcritical/docs/GRID-RECTANGLE-COFINAL.md)
+proves nested/cofinal global vertices, bonds and interior cells, with exact
+exterior-wired dual PMF transport at each stage. It does not construct the
+projective/external DLR limits needed for global dual uniqueness.
+The new [ordered star-enhancement interval](results/fk-qcritical/docs/SQUARE-LATTICE-STAR-INTERVAL.md)
+also proves ordinary-zero versus enhanced-positive root percolation throughout
+$0<p<1/4$, with exact marginals and pointwise ordering; it is not an FK
+critical-window theorem.
 
-Current release check: **9,597 build jobs**, **4,258 audited declarations**, and
-**467 documented FK modules**.
+Current release check: **9,599 build jobs**, **4,296 audited declarations**, and
+**469 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

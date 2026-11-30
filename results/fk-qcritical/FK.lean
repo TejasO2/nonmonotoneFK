@@ -460,3 +460,5 @@ import FK.GridDualCircuitSeparation
 import FK.BlockResampling
 import FK.GridRectangleCellRepair
 import FK.SourceTheorem19
+import FK.GridRectangleCofinal
+import FK.SquareLatticeStarInterval

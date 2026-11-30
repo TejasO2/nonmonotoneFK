@@ -47,12 +47,11 @@ Ambient global restriction/complementation is also computed.
 
 ## The remaining global problem
 
-The arbitrary finite sizes are currently origin-anchored. The package does not
-yet make translated, monotone cofinal windows, fit every external finite
-configuration under at-most-one-infinite-cluster data, or prove weak-limit
-equation (12) and dual uniqueness. No strict critical parameter bound,
-continuous arbitrary embedding, or enhanced phase theorem is asserted.
+The fixed arbitrary finite sizes above are now extended to translated, nested
+and cofinal **carriers** by `FK.GridRectangleCofinal`; see
+[its guide](GRID-RECTANGLE-COFINAL.md). That proves global coverage by vertices,
+bonds and interior cells, but not projective finite-limit maps.
 
-Thus this is a verified rectangular toolkit for equation (12) and global
-planar programs, not Theorem 1.11 and not a spurious claim that arbitrary real
-conventions are singletons. Fifteen main declarations are project-audited.
+Prescribed external configurations, equation (12)'s weak limits and dual
+uniqueness remain open. No enhanced phase theorem or Theorem 1.11 follows just
+from finite normalized duality and cofinal representability.

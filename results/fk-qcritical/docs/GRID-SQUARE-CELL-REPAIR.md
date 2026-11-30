@@ -56,10 +56,14 @@ incorrect.
 This module proves one bounded square with actual global embeddings and exact
 finite FK laws. The arbitrary finite-size extension is now in
 `FK.GridRectangleCellRepair`; see [its guide](GRID-RECTANGLE-CELL-REPAIR.md).
-The family is still not translated or cofinal, and continuous general
-realization, prescribed exterior equation (12), dual uniqueness and enhanced
-phase transport remain open. No Theorem 1.11 is claimed here or by the
-rectangular extension alone.
+Translated, nested and cofinal **carriers** are now proved separately by
+`FK.GridRectangleCofinal`; see [its guide](GRID-RECTANGLE-COFINAL.md).
+Projective FK consistency, prescribed exterior equation (12), dual uniqueness
+and enhanced phase transport remain open. No Theorem 1.11 is claimed here or
+by the rectangle exhaustion alone.
+
+See also the [cofinal translated family](GRID-RECTANGLE-COFINAL.md); it does not
+supply projective FK measures.
 
 The full project gate audits 19 principal declarations and checks the complete
 source for placeholders, custom axioms and unsafe declarations.

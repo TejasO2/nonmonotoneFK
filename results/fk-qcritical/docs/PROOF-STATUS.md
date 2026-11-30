@@ -1101,3 +1101,32 @@ including ordinary criticality with $\theta=0$, and strict
 $\max(p,p')<p_c$ at $p<1$. Hence the classical Theorem 1.9 is proved at its
 source scope, without enhanced/AG inputs or arbitrary non-source setoids. See
 [the completed source uniqueness guide](SOURCE-THEOREM-19.md).
+
+## Translated cofinal exterior-wired rectangles
+
+`FK.GridRectangleCofinal` constructs actual translated primal and dual
+embeddings of the repaired finite model at arbitrary integer corners, with
+injective vertex and cell-centre maps, including distinct exterior cells. Its
+centred stages have $(2k+1)\times(2k+1)$ cells, preserve exterior wiring,
+prove exact normalized primal-to-exterior-wired dual FK transport, and have
+nested carriers for every vertex, grid bond and interior dual cell. Uniform
+finite-subset cofinality and carrier unions equal to the whole grid are proved.
+These are actual image-carrier inclusions, **not** projective maps between the
+finite FK configuration spaces. Prescribed outside-configuration DLR equation
+(12), weak-limit measures and enhanced phase/uniqueness remain missing. See
+[the cofinal rectangle guide](GRID-RECTANGLE-COFINAL.md).
+
+## Ordered bounded-range star enhancement on an interval
+
+`FK.SquareLatticeStarInterval` verifies every star device on the actual grid
+has finite support of cardinality at most four and genuine infinite double-ray
+essentiality. The constructed `starCoupling p s` is a pushforward of the joint
+independent bond/activation product; it has exact ordinary Bernoulli and
+enhanced-star marginals and is pointwise ordered. An interior $0<s<1$ exists
+so on the entire interval $0<p<1/4$, the first marginal gives zero root
+percolation and the second gives strictly positive root percolation to the
+identical event. A closed-interval $[1/16,1/8]$ form is included. These are
+bounded-range Bernoulli/device enhancement results with nontrivial ordinary
+parameters; no FK upper-path profile compatibility, stationarity or general
+strict critical-window conclusion is asserted. See
+[the star interval guide](SQUARE-LATTICE-STAR-INTERVAL.md).
