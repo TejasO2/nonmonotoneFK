@@ -2024,4 +2024,48 @@ ordinary critical value, a sharpened near-$1/2$ packet, Harris nonpercolation,
 RSW, or an FK enhanced window. Existing $1/4\le\operatorname{criticalProb}$
 and $\operatorname{criticalProb}<1$ are not replaced by an equality. See
 [the explicit Peierls guide](EXPLICIT-PEIERLS.md).
+
+## Selected high primal law belongs to all compatible source-DLR classes
+
+`FK.HighParameterSourceDLR` proves a substantive membership result, not another
+fixed-stage identification. At $0<q<1$, actual $\operatorname{criticalProb}<p<1$
+and $4(1-p)<1$, the selected `highPrimalStageLaw` is in
+`SourceDLRMeasures Φ` for every `Φ` satisfying `IsSourceGeometry`, and therefore
+in `SourceFKMeasures` through a genuine all-region DLR branch.
+
+First, at closed exterior, injectivity makes the exterior-component free
+assignment exactly the singleton free boundary. Second, any embedded finite
+primal grid box weakly nests into sufficiently large square stages using the
+actual carrier cofinality, and the large constant-free conditional law gives
+small-box DLR eventually. Global finite-energy propagates at-most-one to closed
+exteriors. The noncoherent finite-energy closure then puts the selected law into
+`DLRMeasures E.exhaustion (assignment E Φ)` for **every** vertex exhaustion and
+compatible convention. Actual at-most-one convention transport and an arbitrary
+vertex exhaustion recover all-region membership.
+
+The source does not identify the source class with changed-face free limits,
+and the additional full-member instance is nonvacuous at every positive $q<1$.
+No class singleton, all-branch strong uniqueness, arbitrary source weak-limit
+law or enhanced/window equality is proved. The remaining dual obstruction is
+specific: canonical exterior-component boundaries can differ from constant-free
+rectangle boundaries exactly when distinct vertices have open exterior paths.
+See [the high-parameter source-DLR guide](HIGH-PARAMETER-SOURCE-DLR.md).
+
+## Literal robust left arms degenerate to straight rays and are null
+
+`FK.RobustArmNull` uses height-zero integer rectangles to show that every
+`RobustLeftArm ω u` supplies the full straight west coordinate ray. A
+support-limited vertical-cut argument forces each unique horizontal bond,
+without assuming path simplicity or monotonicity. The exact equivalence is
+`RobustLeftArm ω u ↔ ∀N, IsOpenIn ω Set.univ (rayWalk .west u N)`.
+
+Therefore the event at each contact has probability at most $p^N$ for all $N$,
+hence zero for $p<1$. Countable union gives zero even for existence over all
+integer contacts, so the all-four-robust-arm configuration is null at every
+$p<1$, including $p=1/2$. This normal-route obstruction is independent of
+Burton–Keane and of critical-coexistence input from m5's specialized nullity.
+It does not refute weaker bounded/probabilistic arms or prove Harris/pc/RSW.
+The deterministic split-ray witnesses and finite-patch coexistence stability
+are unaffected. See [the robust-arm degeneration guide](ROBUST-ARM-NULL.md).
+(EXPLICIT-PEIERLS.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

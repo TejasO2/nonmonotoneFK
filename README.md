@@ -756,8 +756,18 @@ proves a numerical positive root-percolation lower bound and criticalProb≤sqrt
 through exact two-bond block transport, with ordinary almost-sure exact-one at
 that high rate. It does not identify criticality or strengthen the near-1/2 case.
 
-Current release check: **9,666 build jobs**, **5,533 audited declarations**, and
-**536 documented FK modules**.
+The [selected high-law source-DLR membership](results/fk-qcritical/docs/HIGH-PARAMETER-SOURCE-DLR.md)
+places highPrimalStageLaw in every compatible all-region source-DLR class at
+positive q<1, ordinary critical p, and dual first-moment parameters. This is a
+common member, not source-class uniqueness or arbitrary weak-limit equality.
+
+The [robust-arm degeneration theorem](results/fk-qcritical/docs/ROBUST-ARM-NULL.md)
+proves literal RobustLeftArm is exactly the full straight west ray via height-
+zero cuts, giving fixed/contact/four-arm Bernoulli-null events at every p<1.
+Alternative bounded or probabilistic arms remain necessary.
+
+Current release check: **9,668 build jobs**, **5,551 audited declarations**, and
+**538 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

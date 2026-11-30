@@ -649,6 +649,9 @@ order. Read the actual imports when editing.
 
 | `ExplicitPeierls` | Finite-shell geometric-series bound p−r/(1−r)^2≤BBR.theta0, exact outgoing two-bond/block transport to grid root mass, numerical explicit rate pc≤sqrt(2703/2704) and ordinary GlobalExactlyOne at that high rate. Concrete numerical example only, not Harris/Kesten or pc=1/2. |
 
+| `HighParameterSourceDLR` | Selected high primal law is in every geometric SourceDLRMeasures and SourceFKMeasures class at 0<q<1 with pc<p and 4(1-p)<1, via closed-exterior free identity, eventual small-box weak-nested DLR, global finite-energy uniqueness and noncoherent closure. All arbitrary vertex exhaustions and conventions, with positive window existence. Not singleton/all-source strong uniqueness. |
+| `RobustArmNull` | Height-zero rectangles force RobustLeftArm iff the full straight west ray is open, even allowing backtracking walks. Fixed and countable-contact arm mass≤p^N→0 for p<1, so all-four robust events are null at every p<1, including 1/2. No threshold, coexistence or Harris theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

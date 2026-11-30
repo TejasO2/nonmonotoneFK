@@ -345,6 +345,9 @@ theorem whose name resembles a result in the paper.
 
 - [Explicit quantitative Peierls bound](docs/EXPLICIT-PEIERLS.md): a shell-series estimate gives explicit positive ordinary-bond root probability, criticalProb≤sqrt(2703/2704), and exact-one at that interior high rate. Only scoped supercriticality, not an optimized threshold or Harris/Kesten.
 
+- [Selected high primal law in all source-DLR conventions](docs/HIGH-PARAMETER-SOURCE-DLR.md): closed-exterior approximation and weak nesting/finite-energy closure place the selected law in every compatible all-region SourceDLRMeasures, hence SourceFKMeasures, with nonvacuous supercritical window. Membership only, not class singleton or arbitrary-source strong uniqueness.
+- [Literal robust-arm nullity](docs/ROBUST-ARM-NULL.md): height-zero rectangles force robustLeftArm to be the entire straight west ray, yielding p^N bounds and zero fixed/countable-contact/all-four robust-event mass for p<1. A precise degeneracy of the proposed route, not a critical threshold or FK theorem.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
