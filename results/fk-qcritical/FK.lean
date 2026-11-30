@@ -596,3 +596,4 @@ import FK.AlternatingZeroOne
 import FK.FirstCrossingExteriorSimpleCycle
 import FK.RepeatedOpenRegion
 import FK.SourceDualScaledAxisWindow
+import FK.AnchoredBlockSeparatedPairs

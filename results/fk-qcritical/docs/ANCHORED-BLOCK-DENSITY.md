@@ -58,3 +58,12 @@ joining, coarse-grained percolation, FK/source/DLR uniqueness, RSW, Harris–Kes
 or critical threshold identity follows. See
 [anchored recurrence](ANCHORED-BLOCK-RECURRENCE.md) and the underlying
 [anchored seed](ANCHORED-BLOCK-LIMIT.md).
+
+## Simultaneous separated-core pairs
+
+The follow-up [AnchoredBlockSeparatedPairs](ANCHORED-BLOCK-SEPARATED-PAIRS.md)
+chooses a remote translate with disjoint finite incidence coordinates. FKG
+makes the complete pair positive at least $\mu(A)^2$, and the same generic upper-
+frequency theorem applies to this stricter pair event. A separate near-field
+product identity uses actual disjoint supports. Full infinite arms still may
+overlap, so no joined block process follows.

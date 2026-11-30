@@ -775,6 +775,8 @@ order. Read the actual imports when editing.
 | `RepeatedOpenRegion` | Select whole left when ANY dominant left edge is open else empty, sealed/free; whole nonempty finite support enclosure has exact same trigger. At stage n actual normalized n-free-one-edge FK with latent exterior gives each all-closed (1/3)^n, joint/latent residual (1/9)^n, zero defect. Enclosed masses exact; all supported-cylinder discrepancies/residuals→0 across growing finite graphs, not fixed-space candidate equality or DLR. |
 | `SourceDualScaledAxisWindow` | Uses Peierls pc≤sqrt(168/169) to enlarge all-source dual exact-one to 3p'<1 and scaled sqrt<1-p'. Single p'≤1/339 sufficient; q=1/2 formula 2p/(1+p) gives whole 0<p≤1/677 singleton primal nonpercolation and dual exact-one, including endpoint where old sqrt169/170 hypothesis is false. No dual FK/DLR identity. |
 
+| `AnchoredBlockSeparatedPairs` | Remote nonzero inverse translation yields disjoint incidence supports for two anchored cores. Ordinary FKG and measure preservation give positive complete pair mass≥μA², hence upper pair frequency≥μA² a.e. Exact near-field independence on disjoint supports; full arms not factored/disjoint and no coarse block or RSW inference. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

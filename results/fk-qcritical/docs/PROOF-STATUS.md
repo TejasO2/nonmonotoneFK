@@ -3347,3 +3347,20 @@ across this closed range, including p=1/677 with prime=1/339; the old sqrt(169/1
 hypothesis is proved false there. No dual FK/DLR identification, sharp curve,
 coexistence or main-theorem statement is added. See
 [the scaled-axis source-dual guide](SOURCE-DUAL-SCALED-AXIS-WINDOW.md).
+
+
+## Positive upper frequency of separated anchored pairs
+
+`FK.AnchoredBlockSeparatedPairs` proves finite incidence supports are exactly
+automorphism images and uses translation wandering to make a fixed core's support
+disjoint from a remote inverse translate. Both complete anchored events are
+measurable and increasing, so measure preservation and ordinary FKG give
+μ(A)²≤μ(pair), positive for positive A. The general upper-frequency theorem
+consequently gives almost-sure lower bound μ(A)² for their simultaneous pair.
+
+Disjoint incidence supports also give exact Bernoulli product factorization of
+the two finite near fields (contacts plus attachments), explicitly NOT of the
+full infinite arms. Forward orbit visits map both certificates covariantly.
+The supercritical deterministic seed wrapper is nonvacuous. This is no disjoint/
+distinct arm, joining, frequency-limit, RSW, FK/DLR or coarse-block conclusion.
+See [the separated-pair guide](ANCHORED-BLOCK-SEPARATED-PAIRS.md).

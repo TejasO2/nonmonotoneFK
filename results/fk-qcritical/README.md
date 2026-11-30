@@ -443,6 +443,8 @@ theorem whose name resembles a result in the paper.
 - [Repeated FK regions with vanishing residual](docs/REPEATED-OPEN-REGION.md): n independent free one-edge FK triggers give exact all-closed (1/3)^n per candidate and residual (1/9)^n before/after latent mixing, exact interchange and zero defect. Every nonempty finite left-support residual and arbitrary supported-cylinder discrepancy tends to zero across growing finite models. No fixed-space equality or infinite-volume DLR.
 - [Scaled-axis all-source dual window](docs/SOURCE-DUAL-SCALED-AXIS-WINDOW.md): replacing Peierls by sqrt(168/169) strengthens all-source dual exact-one. Single prime≤1/339 window; at q=1/2 this covers 0<p≤1/677 with primal singleton/nonpercolation and dual exact-one, including endpoint where old sqrt169/170 hypothesis is false. No dual FK/DLR identification.
 
+- [Separated anchored-block pairs](docs/ANCHORED-BLOCK-SEPARATED-PAIRS.md): a remote translate has disjoint incidence supports, ordinary FKG yields positive pair mass≥μA², and upper pair frequency has the same lower bound. Exact product holds only for near fields, not external arms. No arm disjointness, joining, limit frequency or coarse percolation.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

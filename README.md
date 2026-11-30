@@ -1020,8 +1020,10 @@ The subsequent [FirstCrossingExteriorSimpleCycle](results/fk-qcritical/docs/FIRS
 
 Two checked extensions address open routes. [RepeatedOpenRegion](results/fk-qcritical/docs/REPEATED-OPEN-REGION.md) uses $n$ independent normalized one-edge FK triggers to make exact nonenclosure $(1/9)^n$, preserving exact component/mixed interchange and zero defect. Left-supported residuals and cylinder discrepancies then tend to zero across growing finite models, not one fixed space. [SourceDualScaledAxisWindow](results/fk-qcritical/docs/SOURCE-DUAL-SCALED-AXIS-WINDOW.md) transports the stronger scaled-axis Peierls bound into all-source dual exact-one and proves the whole $0<p\le1/677$ phase interval at $q=1/2$, with primal singleton/nonpercolation. The endpoint's $p'=1/339$ falsifies the old $\sqrt{169/170}$ hypothesis, certifying genuine extension rather than repackaging.
 
-Current release check: **9,733 build jobs**, **6,505 audited declarations**, and
-**601 documented FK modules**.
+The new [AnchoredBlockSeparatedPairs](results/fk-qcritical/docs/ANCHORED-BLOCK-SEPARATED-PAIRS.md) package produces an inverse translation with disjoint finite incidence supports using genuine edge-coordinate wandering. Measure preservation and FKG give positive complete pair mass at least $\mu(A)^2$, and the anchored upper-density theorem yields the same lower bound on upper pair frequency. Exact near-field independence is proved on the disjoint supports, explicitly without factoring or separating the infinite arms.
+
+Current release check: **9,734 build jobs**, **6,514 audited declarations**, and
+**602 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
