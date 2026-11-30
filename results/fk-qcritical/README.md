@@ -432,6 +432,8 @@ theorem whose name resembles a result in the paper.
 
 - [Open/empty FK region with exact residual](docs/OPEN-REGION.md): dominant-left-open whole-component selection is sealed/free; normalized component/mixture interchange holds exactly, and independent joint closure gives residual (1/3)²=1/9. Coefficient-one cylinder bound and zero defect are proved, with nonzero residual explicitly blocking any vanishing-uniqueness inference. Finite model only.
 
+- [Four-block square-grid first moments](docs/PC-SQUARE-FOUR.md): exact extension decomposition and 75 kernel-checked codes give 4p(75p^4)^k arm bounds and pc≥339/1000. Source singleton/nonpercolation holds when 75*upperRate^4<1, with prime=169/500 at q=1/2,p=169/831 outside the old 3p′<1 test. No connective-constant or critical-identity claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

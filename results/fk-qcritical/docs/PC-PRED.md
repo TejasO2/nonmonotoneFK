@@ -48,3 +48,13 @@ subcritical phase or a sharp threshold computation. It gives $1/3\le p_c$, not
 $p_c=1/2$, no improved upper bound, Harris critical nonpercolation, Kesten,
 RSW, enhanced AG or numbered main-theorem result. See
 [the earlier $1/d$ bound](BERNOULLI-PC-POSITIVE.md).
+
+## Four-block square-closure refinement
+
+The follow-up [PcSquareFour](PC-SQUARE-FOUR.md) groups four-step self-avoiding
+extensions and kernel-checks 75 codes after a fixed incoming direction, excluding
+six square closures. This proves $4p(75p^4)^k$ arm bounds,
+$339/1000\le p_c$, and further source singleton/nonpercolation when
+$75\,upperRateNN^4<1$. The explicit $(q,p)=(1/2,169/831)$ instance lies beyond
+the criterion above but inside the four-block window. Sharp criticality remains
+open.

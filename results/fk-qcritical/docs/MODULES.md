@@ -763,6 +763,8 @@ order. Read the actual imports when editing.
 
 | `OpenRegion` | Select whole left summand if dominant e0 open, else empty; proved sealed/free and exact singleton enclosure. Actual disjoint-sum left FK restriction and independent product–join rectangles make nonenclosure product of both closed masses. Shared-latent q=p=1/2 FK mixture gets exact adaptive interchange, residual 1/9, coefficient-one cylinder bound and zero defect/nonzero residual. Finite model, no vanishing/equality theorem. |
 
+| `PcSquareFour` | Exact prefix/suffix self-avoiding extensions and kernel-checked four-block codes: fixed incoming direction has 81 nonbacktracking codes minus six square closures=75. Hence #(4k+1 lists)≤4*75^k, Arm≤4p(75p^4)^k, pc≥339/1000, full source singleton/nonpercolation for 75*upperRate^4<1, with q=1/2,p=169/831 beyond PcPred. First moment only, not sharp pc. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -3249,3 +3249,20 @@ left-open cylinder bound is explicit, global interchange defect is zero, and the
 residual is nonzero. Hence this discharges a genuine finite instantiation but
 does not satisfy residual-vanishing, identify full marginals, or prove general
 Theorem 5.1. See [the open-region guide](OPEN-REGION.md).
+
+
+## Four-block square closures sharpen the first-moment window
+
+`FK.PcSquareFour` uniquely decomposes self-avoiding lists at every prefix by
+`walkLists_add`. After any incoming grid direction there are 81 nonbacktracking
+four-step codes, with six square closures filtered, yielding a kernel-checked 75.
+The real extension maps into this finite family. Hence at most 4*75^k lists occur
+at 4k+1, with arm bound 4p(75p^4)^k.
+
+Consequently 75p^4<1 forces root nonpercolation, and grid pc≥339/1000>1/3. The
+same zero-upper-root source theorem widens total source singleton/nonpercolation
+and GlobalAtMostOne to 75*upperRate^4<1, with the prime form for q<1. At
+q=1/2,p=169/831, prime=169/500 satisfies the new inequality and violates the
+old 3prime<1, so full source singleton there is genuinely new. This remains a
+block first-moment estimate, not connective constant, endpoint, sharp threshold
+or main theorem. See [the four-block guide](PC-SQUARE-FOUR.md).
