@@ -441,3 +441,4 @@ import FK.FolnerSquareGrid
 import FK.FolnerSquareGridThreeClusters
 import FK.UpperProfilePeriodization
 import FK.GridCellularRectangleObstruction
+import FK.ExteriorSeparatedTrifurcation

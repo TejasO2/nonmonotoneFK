@@ -4130,3 +4130,27 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridCellularRectangles.no_dualPairEmbedding_of_adjacent_sides
 #print axioms FK.PlaneTopology.GridCellularRectangles.Square.no_dualPairEmbedding
 #print axioms FK.PlaneTopology.GridCellularRectangles.Square.no_dualRegionWindow
+
+/-! ## Exterior-separated bridge trifurcations -/
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.bridgeSubgraph
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.bridgeSubgraph_adj
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.bridgeSubgraph_le
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.locallyFiniteBridgeSubgraph
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.isAcyclic_bridgeSubgraph
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.mem_support_of_walk_of_isBridge
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.ThreeBridgeArms.mem_support_ab
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.ThreeBridgeArms.mem_support_ac
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.ThreeBridgeArms.mem_support_bc
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.ThreeBridgeArms.threeWayArms
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.ThreeBridgeArms.of_isAcyclic
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.three_le_degree_bridgeSubgraph
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.bridgeSubgraph_encounterForest
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.bridgeSubgraph_encounterForest_at
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.neighborFinset_bridgeSubgraph_eq
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.not_isCycle_at_of_threeBridgeArms
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.not_threeBridgeArms_lollipop_zero
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.not_simultaneous_threeBridgeArms_lollipop
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.not_threeBridgeArms_triangleWithRays_core_zero
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar_threeBridgeArms
+#print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar_degree

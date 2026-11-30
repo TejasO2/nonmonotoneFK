@@ -410,10 +410,15 @@ satisfying `ModProp`, [actual square Følner windows](results/fk-qcritical/docs/
 with boundary ratio vanishing, a [stationary finite-tile upper coupling](results/fk-qcritical/docs/UPPER-PROFILE-PERIODIZATION.md)
 with ordered support, and a [cell-dual exterior-face obstruction](results/fk-qcritical/docs/CELLULAR-RECTANGLE-OBSTRUCTION.md)
 for finite rectangles. They add useful components while retaining the still
-unproved critical, forest, conditional and global-dual obligations.
+unproved critical, forest, conditional and global-dual obligations. A newly
+proved [exterior-separated bridge trifurcation theorem](results/fk-qcritical/docs/EXTERIOR-SEPARATED-TRIFURCATION.md)
+constructs a canonical acyclic bridge forest preserving all marked centres’
+degree whenever the stronger arm condition holds. It explicitly includes a
+nonvacuous four-star witness and central-cycle exclusions; the percolation and
+Følner instantiation is separate work.
 
-Current release check: **9,578 build jobs**, **3,979 audited declarations**, and
-**448 documented FK modules**.
+Current release check: **9,579 build jobs**, **4,001 audited declarations**, and
+**449 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

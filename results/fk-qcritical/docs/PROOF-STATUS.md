@@ -813,3 +813,19 @@ cells would have to merge. This applies to the usual finite rectangle and to
 its eight-dart square. It blocks that exact embedding, not a differently
 sealed or quotiented cell construction. See
 [the exterior-cell obstruction guide](CELLULAR-RECTANGLE-OBSTRUCTION.md).
+
+## Exterior-separated trifurcation overcomes the cyclic forest obstruction
+
+`FK.BurtonKeane.ExteriorSeparatedTrifurcation` strengthens the original
+`ThreeWayArms` condition by demanding that all three incident edges are ambient
+bridges. Passing between distinct endpoints through the centre is then proved
+by bridge avoidance. The canonical subgraph of exactly those bridges is
+acyclic for every graph, inherits local finiteness, and has degree at least
+three simultaneously at every marked centre. At ambient degree at most three
+such a centre cannot lie on a cycle, explaining precisely why the earlier
+lollipop and all-scales triangle-with-rays cannot meet the stronger premise.
+The four-star construction supplies a genuine positive instance. This is a
+checked stronger geometry adapter, not a multi-centre FK first-moment or BK
+conclusion: non-isolated vertices/leaf boundaries and actual positive-density
+bridge encounters/Følner data still remain to be supplied. All 22 audits are
+clean. See [the trifurcation guide](EXTERIOR-SEPARATED-TRIFURCATION.md).
