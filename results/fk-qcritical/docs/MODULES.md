@@ -765,6 +765,8 @@ order. Read the actual imports when editing.
 
 | `PcSquareFour` | Exact prefix/suffix self-avoiding extensions and kernel-checked four-block codes: fixed incoming direction has 81 nonbacktracking codes minus six square closures=75. Hence #(4k+1 lists)≤4*75^k, Arm≤4p(75p^4)^k, pc≥339/1000, full source singleton/nonpercolation for 75*upperRate^4<1, with q=1/2,p=169/831 beyond PcPred. First moment only, not sharp pc. |
 
+| `AlternatingOneShot` | New retained-class alternation on Ultra.G: class 0 has two class-1 children, class 1 three class-0. Actual independent supports give survival x=1-(1-sy)^2, y=1-(1-px)^3, and exact global AltPerc positive iff 6ps>1 including critical zero. Mandatory class-0/unenhanced and class-1 per-edge OR joint product has exact marginal; p=1/3, δ=1/2 enhances zero to positive. Independent model only, no FK/hAG. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

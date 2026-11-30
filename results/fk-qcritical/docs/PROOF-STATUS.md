@@ -3266,3 +3266,25 @@ q=1/2,p=169/831, prime=169/500 satisfies the new inequality and violates the
 old 3prime<1, so full source singleton there is genuinely new. This remains a
 block first-moment estimate, not connective constant, endpoint, sharp threshold
 or main theorem. See [the four-block guide](PC-SQUARE-FOUR.md).
+
+
+## Sharp two-period one-shot enhancement on an alternating tree
+
+`FK.AlternatingOneShot` retains class-zero children at the root and the opposite
+class elsewhere, building a genuinely new independent-product model on real
+Ultra.G coordinates. Class zero has two class-one children and class one three
+class-zero children. Actual disjoint-block failure products and class induction
+give x=1-(1-sy)^2 and y=1-(1-px)^3.
+
+Recursion and explicit sub-fixed point constructions show global AltPerc is
+positive iff 6ps>1, including global zero at criticality. The all-open
+configuration supplies an actual infinite component at every vertex, not global
+connectedness. An actual independent bond/activation law puts mandatory
+unenhanced rate p on class zero and independent per-edge OR activation on class
+one, with exact map to law(p,p+(1-p)δ).
+
+At p=1/3 the zero-activation mean 6p²=2/3 gives nonpercolation; δ=1/2 makes
+effective class one 2/3 and the mean 4/3, giving positive percolation. This is a
+new strict reference comparison without parallel banks, not original two-rate
+substitution, FK/DLR, general hAG or a paper-level theorem. See
+[the alternating one-shot guide](ALTERNATING-ONE-SHOT.md).

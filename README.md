@@ -1012,8 +1012,10 @@ The latest checked package, [OpenRegion](results/fk-qcritical/docs/OPEN-REGION.m
 
 The new [PcSquareFour](results/fk-qcritical/docs/PC-SQUARE-FOUR.md) package groups self-avoiding paths in four-step blocks and kernel-checks 75 admissible codes after each incoming direction, excluding the six square closures. It proves $\mathbb P(Arm_{4k+1})\le4p(75p^4)^k$ and $339/1000\le p_c$. The genuine full source singleton/nonpercolation window enlarges to $75\,upperRateNN^4<1$; at $q=1/2,p=169/831$, prime is $169/500$, which the previous $3p'<1$ test missed. This improves a first-moment bound, not the critical identity.
 
-Current release check: **9,728 build jobs**, **6,437 audited declarations**, and
-**596 documented FK modules**.
+The final package in this batch, [AlternatingOneShot](results/fk-qcritical/docs/ALTERNATING-ONE-SHOT.md), constructs a new class-alternating independent-product tree and proves $\Pr(\operatorname{AltPerc})>0$ exactly when $6ps>1$, including critical nonpercolation. Mandatory class-zero bonds stay unenhanced while class-one bonds receive an independent per-edge activation, whose true joint-product marginal is identified. At $p=1/3$, zero activation gives $6p^2=2/3$ and no percolation, while $\delta=1/2$ gives effective class-one rate $2/3$, discriminant $4/3$, and positive percolation. This is a new independent-product reference, not FK/hAG or the original two-rate substitution.
+
+Current release check: **9,729 build jobs**, **6,453 audited declarations**, and
+**597 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

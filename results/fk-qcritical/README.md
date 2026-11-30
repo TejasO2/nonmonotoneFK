@@ -434,6 +434,8 @@ theorem whose name resembles a result in the paper.
 
 - [Four-block square-grid first moments](docs/PC-SQUARE-FOUR.md): exact extension decomposition and 75 kernel-checked codes give 4p(75p^4)^k arm bounds and pc≥339/1000. Source singleton/nonpercolation holds when 75*upperRate^4<1, with prime=169/500 at q=1/2,p=169/831 outside the old 3p′<1 test. No connective-constant or critical-identity claim.
 
+- [Sharp alternating-tree one-shot enhancement](docs/ALTERNATING-ONE-SHOT.md): a new retained-class independent model has exact AltPerc criterion 6ps>1 with critical nonpercolation, from actual failure recursions and explicit sub-fixed point. Mandatory unenhanced class zero and per-edge OR activation have a true joint product/marginal; at p=1/3, δ=1/2 turns zero to positive. No FK/hAG or substitution into original tree theorem.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
