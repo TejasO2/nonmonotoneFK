@@ -817,6 +817,9 @@ order. Read the actual imports when editing.
 
 | `UpperLeftCrossing` | Exact upper/lower midline-overlapping contact split, finite-cylinder monotonic selected crossings, and actual y↦2m−y graph reflection preserving orientation/maps and giving equal Bernoulli masses. Equal-mass FKG square-root bound plus critical crossing≥1/2 gives both half-contact masses ≥1−sqrt(1/2)≥1/4 uniformly on every even square. Not wide/hard-aspect RSW, adaptive lowest path factorization or Harris/Kesten. |
 
+| `HighSourceDualDecay` | Every actual high SourceFK dual, without crossed-DLR/low-source premises, inherits complementary eight-block upper product comparison. Two-point masses ≤K rho^lvl, arm masses ≤K rho^n tend to zero, and real susceptibility is finite with K((1+rho)/(1-rho))^2. 4(1-r)<1 rigorously implies 4067(1-r)^8<1. No conditional DLR, high singleton/tail or main theorem follows. |
+| `RepeatedOpenGlobalMixture` | Sum raw positive first-open tag/padded-history/restart fibres gives normalized global law with (1/9)^n*(8/9) geometric weights, full-mass partition, exact point/history/commonMeasure conditional products and global renewal. Literal stopIndex conditionals have these products. Stopped left candidates agree globally/fibrewise; true exterior all-open masses 7/18 vs 7/24 remain distinct. No null-fibre law, arbitrary adaptive selector, exterior/tail/source uniqueness or Theorem 5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -1053,8 +1053,10 @@ The next accepted analytic module, [PcSquareNineExponent](results/fk-qcritical/d
 
 [UpperLeftCrossing](results/fk-qcritical/docs/UPPER-LEFT-CROSSING.md) adds a genuinely scale-uniform probabilistic input, without promoting it to RSW. Its upper/lower left-contact events exactly cover every ordinary even-square crossing and are exchanged by an explicit graph-grid reflection. Their equal masses and ordinary FKG yield selected-crossing probabilities at least $1-\sqrt{1-P(\mathrm{Cross})}$, hence at least $1-\sqrt{1/2}\ge1/4$ in either half at every even scale at $p=1/2$. Lowest-crossing strata, support separation and wide-box amplification remain open; no Harris/Kesten or FK theorem is inferred.
 
-Current release check: **9,756 build jobs**, **6,786 audited declarations**, and
-**624 documented FK modules**.
+Two new accepted packages strengthen different quantitative aspects without closing the source-class gaps. [HighSourceDualDecay](results/fk-qcritical/docs/HIGH-SOURCE-DUAL-DECAY.md) proves explicit exponential two-point and arm bounds, exact arm limit zero and finite susceptibility for **every** actual high-source dual in $4(1-r)<1$, directly from the arbitrary-law upper comparison; no crossed-DLR or low-source premise appears. [RepeatedOpenGlobalMixture](results/fk-qcritical/docs/REPEATED-OPEN-GLOBAL-MIXTURE.md) sums all positive first-open strata into one normalized tagged probability law with actual geometric weights, exact point-mass/history/restart products, literal global stopping-fibre conditionals and global renewal. Its complete stopped left candidates agree, while both actual exterior laws are computed and remain different with masses $7/18$ versus $7/24$. Neither result is a source singleton, tail identity or Theorem 5.1 completion.
+
+Current release check: **9,758 build jobs**, **6,816 audited declarations**, and
+**626 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

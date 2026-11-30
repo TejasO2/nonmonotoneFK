@@ -620,3 +620,5 @@ import FK.ApproximateStoppedJointSharpness
 import FK.RepeatedOpenStoppedHistory
 import FK.PcSquareNineExponent
 import FK.UpperLeftCrossing
+import FK.HighSourceDualDecay
+import FK.RepeatedOpenGlobalMixture

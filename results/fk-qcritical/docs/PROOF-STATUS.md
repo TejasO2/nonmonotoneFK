@@ -3673,3 +3673,24 @@ lowest-crossing argument. No random-lowest-path normalized stratification,
 vertical-join crossing identity, adaptive independence or fixed-aspect RSW has
 been inferred. Harris/Kesten and all general main-paper gaps remain open. See
 [the selected crossing guide](UPPER-LEFT-CROSSING.md).
+
+
+## Quantitative high-source dual decay and the complete stopped mixture
+
+`FK.HighSourceDualDecay` applies the actual arbitrary-source face-dual stochastic
+bound to every increasing two-point and arm event. Since 4(1-r)<1 implies the
+strict eight-block complementary first-moment test, every actual high source
+dual has Krho^lvl pointwise decay, Krho^n arm decay with limit zero and finite
+real susceptibility, with the closed geometric-square majorant. This does not
+produce finite-box normalized DLR equations and therefore leaves crossed-class
+membership and high uniqueness open. See [the dual-decay guide](HIGH-SOURCE-DUAL-DECAY.md).
+
+`FK.RepeatedOpenGlobalMixture` sums the positive raw first-open strata into one
+probability law on tagged padded-history/restart outputs. It proves the exact
+(1/9)^n*(8/9) geometric weights, raw restrictions and normalized conditionals,
+the common restart marginal, and complete/fibrewise stopped-left interchange.
+Actual exterior pushforwards are not conflated: their all-open masses remain
+7/18 and 7/24. The null all-closed fibre is not normalized. This is a complete
+finite-family stopped-process construction but not arbitrary adaptive selection,
+an ordered-right equality, tail-DLR/source singleton or Theorem 5.1. See
+[the global mixture guide](REPEATED-OPEN-GLOBAL-MIXTURE.md).

@@ -486,6 +486,9 @@ theorem whose name resembles a result in the paper.
 
 - [Selected upper/lower square crossings](docs/UPPER-LEFT-CROSSING.md): upper/lower contact events exactly cover ordinary crossing, with verified finite-cylinder measurability and actual grid reflection exchanging them. Equal Bernoulli masses and FKG give 1−sqrt(1−P(cross)) lower bounds, hence ≥1−sqrt(1/2)≥1/4 in either half at every even scale. Selected-square input only; no wide RSW, lowest-contour conditioning or Harris/Kesten.
 
+- [Exponential decay for every high-source dual](docs/HIGH-SOURCE-DUAL-DECAY.md): arbitrary actual high SourceFK duals have explicit complementary eight-block bounds on two-point and arm masses, exact arm limit zero, finite real susceptibility and K((1+rho)/(1-rho))^2 majorant. 4(1-r)<1 suffices and no low-source/crossed-DLR premise is used. These quantitative bounds are not high uniqueness or DLR transport.
+- [Complete stopped first-open mixture](docs/REPEATED-OPEN-GLOBAL-MIXTURE.md): actual raw first-open restrictions yield one normalized tagged law with geometric weights, explicit history×restart products, literal global conditionals and exact renewal. Complete stopped left candidates agree, including on stopping fibres; true exterior laws retain different 7/18/7/24 masses. No null normalization, arbitrary stopping kernel or DLR/tail/source uniqueness claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
