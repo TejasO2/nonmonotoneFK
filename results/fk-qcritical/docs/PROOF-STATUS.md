@@ -961,3 +961,43 @@ trifurcations and associated open graphs still must be constructed, with their
 boundary estimates. The empty patch/all-open event still fails the necessary
 three-way exterior-splitting premise. See
 [the spanning-tree separation guide](SEPARATING-SPANNING-TREE.md).
+
+## Full infinite-cluster cardinal and its ergodic constancy
+
+`FK.InfiniteClusterErgodicity` proves the previously missing general dynamical
+statement, not merely a second two-cluster exclusion. Its `infiniteClusterCount`
+is the actual extended-natural cardinality of infinite connected components of
+`openGraph`. Under exact graph-automorphism transportation, every finite
+threshold is expressed as finite rooted infinite-cluster data, the whole card
+is measurable on every countable graph, and one genuine ergodicity hypothesis
+gives a single deterministic $\mathbb N\cup\{\infty\}$ value almost everywhere.
+Every nonzero grid translation instantiates this for ordinary Bernoulli bonds.
+The result retains the fundamental missing FK inputs: it does **not** show that
+this value is at most one or guarantee FK non-Bernoulli ergodicity, finite
+energy or a correct trifurcation-box construction. See
+[the cluster-count guide](INFINITE-CLUSTER-ERGODICITY.md).
+
+## Exact residual joint stopped tail
+
+`FK.RandomStoppedTail` identifies the infimum of every measurable pointwise-
+cofinal dominant-based stopped filtration with the infimum of all fixed-
+region histories, without assuming monotone regions. The latter has exactly
+ambient-measurable sets invariant under arbitrary finite changes to both
+candidates with the dominant retained. The limiting martingale therefore has
+an explicit joint-tail conditional expectation; both candidate tails and the
+entire dominant remain measurable. This fixes analytic identification of the
+history, not source-specific conditional agreement, nor recovery of a marginal
+extremal tail constant. See [the selective-tail guide](RANDOM-STOPPED-TAIL.md).
+
+## Explicit range-one stationary BBR enhancement
+
+`FK.StationaryBridgeShift` constructs an admissible two-neighbour
+site enhancement on $\mathbb Z^d$: range one, essentiality from a genuine
+punctured-axis no-bi-infinite-path proof, full translation invariance and
+actual independent site-activation mass. At $d\ge2$ and positive $s$, the full
+upstream BBR theorem produces a genuinely strict interval below the ordinary
+critical point on which ordinary origin percolation is zero while enhanced
+origin percolation is positive. Ordinary zero below `pcSite` is also proved,
+not just referenced. This is a useful concrete reference model, **not** a
+one-sided bridge for the inhomogeneous FK profile or a general FK phase window.
+See [the stationary bridge guide](STATIONARY-BRIDGE-SHIFT.md).

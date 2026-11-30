@@ -238,6 +238,10 @@ theorem whose name resembles a result in the paper.
 
 - [Spanning-tree vertex cuts](docs/SEPARATING-SPANNING-TREE.md): first-edge path transport proves genuine three-way separated neighbours retain degree in each connected spanning subgraph, with a scoped finite marked-count adapter. No FK trifurcation-box or infinite-cluster construction is supplied.
 
+- [Full infinite-cluster count dynamics](docs/INFINITE-CLUSTER-ERGODICITY.md): genuine $\mathbb N\cup\{\infty\}$ component cardinal with rooted measurability and constant a.e. value under ergodicity, using arbitrary grid translations; not a bound of one or FK-ergodicity result.
+- [Selective joint stopped tail](docs/RANDOM-STOPPED-TAIL.md): exact characterization of the joint finite-modification tail and every measurable pointwise-cofinal stopped infimum; the DLR conditional agreement remains input.
+- [Stationary range-one bridge window](docs/STATIONARY-BRIDGE-SHIFT.md): explicit admissible BBR site rule and positive strict enhanced window, with no assumed matching to the FK inhomogeneous profile.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

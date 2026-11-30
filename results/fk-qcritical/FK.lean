@@ -451,3 +451,6 @@ import FK.CombEncounter
 import FK.PeriodizedMeanObstruction
 import FK.FiniteClosedRegion
 import FK.SeparatingSpanningTree
+import FK.StationaryBridgeShift
+import FK.RandomStoppedTail
+import FK.InfiniteClusterErgodicity

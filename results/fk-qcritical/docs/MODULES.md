@@ -530,6 +530,9 @@ order. Read the actual imports when editing.
 | `EncounterTreeBound` | Adapter turning a supplied encounter tree with boundary leaves and high-degree marked vertices into a marked-count bound; tree geometry remains an input. |
 
 | `SeparatingSpanningTree` | Genuine pairwise vertex-avoidance-separated neighbours force degree at least three in every connected spanning subgraph, via first darts of simple paths. Includes the finite marked-count adapter with all forest/leaf inputs retained. No actual FK trifurcation boxes, probabilistic three-cluster input or Burton–Keane conclusion. |
+| `InfiniteClusterErgodicity` | Full $(\#\\text{infinite components})\\in\\mathbb N\\cup\\{\\infty\\}$ with genuine separated-root measurability, automorphism transport and a.e. constancy under one actual ergodic automorphism. Instantiated for every nonzero Bernoulli grid translation. No $\kappa\le1$, trifurcation-box or FK-ergodicity conclusion. |
+| `RandomStoppedTail` | Exact fixed-exterior finite-section characterization and identification of every measurable pointwise-cofinal stopped-history infimum with joint finite-modification tail. Dominant and both candidate tails retained. No marginal DLR or tail-trivial identification. |
+| `StationaryBridgeShift` | Explicit stationary essential range-one BBR site rule, with nonpercolating punctured-axis/bridge geometry, activation mass and strict ordinary/enhanced interval below $p_c$. Uses the full upstream theorem; not a match to FK inhomogeneous profiles. |
 
 ## Reused external code
 

@@ -451,9 +451,16 @@ infinite-volume FK or nonexchangeable Theorem 5.1 construction. A complementary
 also preserves genuine three-way separation under every connected spanning
 subgraph and supplies a genuine marked-count adapter. It does not construct the
 probabilistic trifurcation boxes or open forests still required by Burton–Keane.
+The newly checked
+[full infinite-cluster-cardinality theorem](results/fk-qcritical/docs/INFINITE-CLUSTER-ERGODICITY.md),
+[selective joint-tail identification](results/fk-qcritical/docs/RANDOM-STOPPED-TAIL.md),
+and [explicit stationary BBR bridge window](results/fk-qcritical/docs/STATIONARY-BRIDGE-SHIFT.md)
+add distinct analytic and reference-model components. They respectively do not
+bound the cluster cardinal by one, do not supply the FK conditional agreement,
+and do not identify the enhanced BBR law with the FK path profile.
 
-Current release check: **9,588 build jobs**, **4,086 audited declarations**, and
-**458 documented FK modules**.
+Current release check: **9,591 build jobs**, **4,137 audited declarations**, and
+**461 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
