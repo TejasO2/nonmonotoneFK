@@ -4685,3 +4685,18 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.Numeric.dominant_sourceExteriorOpen_sourceExteriorOpen
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.Numeric.positive_not_cofinal_witness
 #print axioms FKLimit.JointStoppedKernel.NonexchangeableFinite.TwoEdgeFK.Numeric.positive_closed_cofinal_witness
+
+/-! ## Split-rectangle external-configuration normalized FK duality -/
+#print axioms FK.PlaneTopology.GridRectangleExternal.rectangleEuler_split
+#print axioms FK.PlaneTopology.GridRectangleExternal.rectangle_external_fkPMF_duality
+#print axioms FK.PlaneTopology.GridRectangleExternal.rectangle_external_isDLR_map_cfgDual
+#print axioms FK.PlaneTopology.GridRectangleExternal.stage_external_fkPMF_duality
+#print axioms FK.PlaneTopology.GridRectangleExternal.oneLabelSplit
+#print axioms FK.PlaneTopology.GridRectangleExternal.oneLabelSplit_exterior_nonempty
+#print axioms FK.PlaneTopology.GridRectangleExternal.ambientPrimal_eq_reindex
+#print axioms FK.PlaneTopology.GridRectangleExternal.ambientDual_eq_reindex
+#print axioms FK.PlaneTopology.GridRectangleExternal.splitPrimalSource
+#print axioms FK.PlaneTopology.GridRectangleExternal.splitPrimalTarget
+#print axioms FK.PlaneTopology.GridRectangleExternal.splitDualEquiv
+#print axioms FK.PlaneTopology.GridRectangleExternal.splitDualSource
+#print axioms FK.PlaneTopology.GridRectangleExternal.splitDualTarget

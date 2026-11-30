@@ -1168,3 +1168,19 @@ giving exact conditional value $3/4$ for both candidates. Positive-mass open
 exterior events meet explicit noncofinality, preventing a global tail or
 Theorem 5.1 conclusion. See
 [the nonexchangeable finite coupling guide](NONEXCHANGEABLE-CLOSED-FRONTIER.md).
+
+## Finite external-configuration equation (12)
+
+`FK.RectangleExternalDuality` now provides actual finite external PMF duality
+rather than only the free primal spherical version. For any split
+$e:I\oplus O\simeq\operatorname{Edge}(m,n)$, the certified rectangle is
+reindexed to the ambient split, its Euler component identity transported, and
+`planeBox_pmf_dualParameter` applied at the proper dual parameter. The exterior
+components' setoids are genuinely computed from external configurations and
+dualized precisely once. `rectangle_external_isDLR_map_cfgDual` additionally
+transports genuine finite-label DLR measures along complementation, while
+`stage_external_fkPMF_duality` supplies the same identity at every centred
+stage and a `oneLabelSplit` has nonempty external coordinates. This still does
+not identify cofinal projects or full-grid arbitrary primal DLR conventions:
+finite-label DLR transport and carrier coverage are not weak/projective limits.
+See [the external rectangle guide](RECTANGLE-EXTERNAL-DUALITY.md).

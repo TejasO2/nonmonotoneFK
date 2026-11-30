@@ -554,6 +554,8 @@ order. Read the actual imports when editing.
 | `QuasiTransitiveOrbitCover` | Finite edge-orbit star covering with bounded radius, matched non-disjoint shared-support activation pivots at double-ray special edges, and exactly covariant vertex-star finite-product pivot comparison. Not general AG, infinite-limit derivative or strict critical shift. |
 | `NonexchangeableClosedFrontier` | Exact ordered product-join marginals, local fibre-symmetric condExp theorem and actual non-swap finite FK two-component example with common interior $3/4$ closed-frontier computation. Cofinality holds only on closed exterior; positive-mass noncofinality is explicit. |
 
+| `RectangleExternalDuality` | Arbitrary split of actual rectangle edges into interior/exterior, transported Euler component identity, normalized exterior-component FK duality at actual dualParameter, finite-label DLR transport, cofinal-stage version and nonempty-exterior witness. No projective/full-grid convention or phase conclusion. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

@@ -491,8 +491,10 @@ critical-window theorem.
 
 Five further scoped components are documented for [disjoint-tile normalization](results/fk-qcritical/docs/TRIFURCATION-BOX-FOLNER.md), [one-box contraction](results/fk-qcritical/docs/BOX-COMPONENT-CONTRACTION.md), [exact block posteriors](results/fk-qcritical/docs/POSITIVE-BLOCK-POSTERIOR.md), [quasi-transitive pivot bounds](results/fk-qcritical/docs/QUASI-TRANSITIVE-ORBIT-COVER.md), and [nonexchangeable finite coupling](results/fk-qcritical/docs/NONEXCHANGEABLE-CLOSED-FRONTIER.md). The last model really has unequal FK source marginals and a non-swap joint PMF, local closed-history agreement $3/4$, and explicit positive-mass loss of cofinality on open exteriors. The disjoint-clump count, enhanced phase, general AG and tail recovery remain open.
 
-Current release check: **9,604 build jobs**, **4,504 audited declarations**, and
-**474 documented FK modules**.
+The subsequent [external split-rectangle theorem](results/fk-qcritical/docs/RECTANGLE-EXTERNAL-DUALITY.md) now proves normalized FK duality for every finite interior/exterior split, with the actual exterior-component conventions and correct dual parameter, plus finite-label DLR transport and stage forms. This is equation (12) at the explicit finite-label scope; it does not prove a projective/full-grid convention or enhanced phase theorem.
+
+Current release check: **9,605 build jobs**, **4,517 audited declarations**, and
+**475 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

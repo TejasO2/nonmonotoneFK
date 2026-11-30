@@ -467,3 +467,4 @@ import FK.PositiveBlockPosterior
 import FK.BoxComponentContraction
 import FK.QuasiTransitiveOrbitCover
 import FK.NonexchangeableClosedFrontier
+import FK.RectangleExternalDuality

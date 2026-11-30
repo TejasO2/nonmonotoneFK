@@ -257,6 +257,8 @@ theorem whose name resembles a result in the paper.
 - [Quasi-transitive orbit covers](docs/QUASI-TRANSITIVE-ORBIT-COVER.md): bounded-radius edge-orbit covering and exact finite-product shared-support/covariant-star pivot bounds. No general critical shift or BBR sphere argument.
 - [Finite nonexchangeable coupling](docs/NONEXCHANGEABLE-CLOSED-FRONTIER.md): exact ordered join marginals and closed-exterior conditional identity $3/4$, with a positive-mass open-exterior noncofinal witness. No global tail/uniqueness theorem.
 
+- [External rectangle FK duality](docs/RECTANGLE-EXTERNAL-DUALITY.md): arbitrary rectangle splits, transported Euler identities and genuine normalized FK duality at the actual dual parameter with exterior-component conventions and finite-label DLR transport. Projective/full-grid conventions and phases remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
