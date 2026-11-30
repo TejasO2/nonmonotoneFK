@@ -691,6 +691,8 @@ order. Read the actual imports when editing.
 
 | `CactusMidpointDefect` | Constructs canonical exterior-component free SourceConvention from nested free DLR, and computes exact one-spoke conditional/joint masses on triangle cactus. Any canonical DLR/finite-region law dominated by literal upper has midpoint stratum strictly larger; singleton upper mass=(1-p')² and its full sum<1 throughout explicit q=1/2 interval. Refutes literal unit-total route, not source uniqueness. No alternative dominant or general Thm5.1. |
 
+| `OrdinaryTwoPoint` | FKG plus ae GlobalAtMostOne gives θxθy≤P(x↔y) under actual OpenConnected; graph automorphism/translation gives θx=θ0 for square lattice. Genuine Finset FKG induction products of joint rooted arms then all-pair collisions implies θ0^|S| lower bounds, unconditional above existing pc_aut root threshold and explicit positive formulas at ExplicitPeierls rate 564911/608400. No pc refinement/critical RSW or p=1/2 claim. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

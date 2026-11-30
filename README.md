@@ -896,8 +896,15 @@ whole upper series less than one. This invalidates that literal
 normalization route without providing source nonuniqueness or a replacement
 uniqueness proof.
 
-Current release check: **9,689 build jobs**, **5,849 audited declarations**, and
-**559 documented FK modules**.
+The [ordinary two-point collision estimates](results/fk-qcritical/docs/ORDINARY-TWO-POINT.md)
+combine FKG with almost-sure at-most-one to prove
+$\theta_x\theta_y\le P(x\leftrightarrow y)$ for actual open paths, with
+translation giving a distance-free root bound. A finite-set induction gives
+$\theta_0^{|S|}$ for all-pair collision. Explicit formulas are numerical
+consequences above the existing root threshold—not new threshold estimates.
+
+Current release check: **9,690 build jobs**, **5,858 audited declarations**, and
+**560 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

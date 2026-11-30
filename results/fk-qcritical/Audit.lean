@@ -6034,3 +6034,12 @@ import FK.ExteriorMarkov
 #print axioms FK.CactusMidpointDefect.CactusProbability.one_sub_prime_lt_measureReal_right_closed
 #print axioms FK.CactusMidpointDefect.CactusProbability.measureReal_both_spokes_closed
 #print axioms FK.CactusMidpointDefect.CactusProbability.one_sub_prime_sq_lt_measureReal_both_spokes_closed
+#print axioms FK.OrdinaryTwoPoint.mul_percolationProb_le_connection
+#print axioms FK.OrdinaryTwoPoint.percolationProb_map_iso
+#print axioms FK.OrdinaryTwoPoint.origin_mul_origin_le_connection_of_criticalProb_lt
+#print axioms FK.OrdinaryTwoPoint.explicit_twoPoint_lower
+#print axioms FK.OrdinaryTwoPoint.explicit_connection_pos
+#print axioms FK.OrdinaryTwoPoint.prod_percolationProb_le_jointInfinite
+#print axioms FK.OrdinaryTwoPoint.jointInfinite_le_pairwiseConnected
+#print axioms FK.OrdinaryTwoPoint.origin_pow_card_le_pairwiseConnected_of_criticalProb_lt
+#print axioms FK.OrdinaryTwoPoint.explicit_familyCollision_lower

@@ -377,6 +377,7 @@ theorem whose name resembles a result in the paper.
 
 - [Strict cactus midpoint defect](docs/CACTUS-MIDPOINT-DEFECT.md): coherent external-component free convention, exact FK spoke conditionals and insertion tolerance make both-closed mass strictly above (1-p')². Literal upper singleton-frontier mass is exactly (1-p')², so its full stratum sum is <1 throughout the explicit q=1/2 window. Literal unit-total route refuted, not source nonuniqueness.
 
+- [Ordinary two-point and finite-family collision bounds](docs/ORDINARY-TWO-POINT.md): FKG plus at-most-one proves θxθy≤P(x↔y), translation gives distance-free θ_0², and a Finset induction gives θ_0^|S| for all-pair open connection. Burton–Keane discharges uniqueness above the actual root threshold; explicit 564911/608400 formulas have positive supercritical mass. No new pc/Harris/RSW threshold.
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

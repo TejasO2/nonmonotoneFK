@@ -2547,3 +2547,27 @@ original $p$ in $[43/357,21501/178499]$ at $q=1/2$. It is not a counterexample
 to source uniqueness, general Theorem 5.1, or another upper replacement. Any
 future enhanced singleton needs an alternative common upper or valid defect
 cancellation/selection. See [the midpoint-defect guide](CACTUS-MIDPOINT-DEFECT.md).
+
+
+## Ordinary supercritical two-point and finite-family collision lower bounds
+
+`FK.OrdinaryTwoPoint` constructs true measurable increasing rooted-infinite
+and open-connection events on the square grid. Product FKG controls
+$\theta_x\theta_y$ by the joint rooted infinite-arm mass; almost-sure
+`GlobalAtMostOne` then gives inclusion in actual `OpenConnected`. Exact
+automorphism measure transport, specialized to lattice translation, proves
+$\theta_x=\theta_0$, yielding a distance-free two-point lower bound.
+Independence of the arm events is never assumed.
+
+A genuine Finset induction repeats ordinary-product FKG on joint rooted
+infinite arms to get $\prod_{x\in S}\theta_x$ as lower bound. Uniqueness turns
+joint infinitude into all-pair open connectivity, and translation reduces the
+left side to $\theta_0^{|S|}$. Burton--Keane provides the at-most-one input
+above the actual root pc for interior $p$.
+
+At the explicit outgoing-block Peierls rate, the previously verified
+$564911/608400$ root bound therefore controls pairwise open connection by its
+square and all-pair finite-family collision by its $|S|$ power. There is no
+new threshold computation or statement at $1/2$: these are strict-supercritical
+corollaries, not RSW, Harris, Kesten or enhanced/source uniqueness. See
+[the ordinary two-point guide](ORDINARY-TWO-POINT.md).
