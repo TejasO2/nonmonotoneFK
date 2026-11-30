@@ -869,8 +869,26 @@ glue into a horizontal crossing. Exact endpoint analysis gives this at every
 positive scale, and FKG gives premise mass at least $1/8$ for $n\ge2$. It is
 an obstruction to that naive shortcut only, not to a selected-path RSW proof.
 
-Current release check: **9,685 build jobs**, **5,767 audited declarations**, and
-**555 documented FK modules**.
+The [disagreement-cluster/interchange package](results/fk-qcritical/docs/DISAGREEMENT-CLUSTERS.md)
+shows disagreement nodes form finite clusters below a nonpercolating upper
+configuration, and isolates the required FK interchange symmetry. It includes
+exact general regional-swap identities and a real independent Bernoulli/Boolean
+join example, but no general FK-switching theorem.
+
+The [finite disjoint enhanced-device family](results/fk-qcritical/docs/DISJOINT-PARALLEL-STATE-DEPENDENT.md)
+proves state-dependent invariance and actual normalized FK factorization for
+arbitrary finite disjoint parallel-pair families. Joint half-parameter rates
+show the lower enhanced product remains strictly below FK; this is not an
+infinite volume AG shift.
+
+Finally, [translated and aspect-reversed limits](results/fk-qcritical/docs/TRANSLATED-WIDE-GEOMETRY.md)
+transport arbitrary-exterior conditional laws exactly, and construct a new
+fixed quarter-turn wide exhaustion with the same high limit. Translations
+remain explicitly pushforwards; arbitrary isometry/source uniqueness is not
+asserted.
+
+Current release check: **9,688 build jobs**, **5,837 audited declarations**, and
+**558 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -683,6 +683,12 @@ order. Read the actual imports when editing.
 
 | `WideCrossingJunctionObstruction` | At every n>0, actual left-half bottom and right-half top horizontal crossings plus far-right wide vertical crossing but no wide horizontal crossing. Exact endpoint/reachability classification is robust; shifted finite-support measurability/monotonicity and true half-rate FKG give naive premise mass ≥1/8 at n≥2. Rules out that naive junction only, not RSW/rightmost crossing/Harris/Kesten or any source theorem. |
 
+| `DisagreementClusters` | Ordered lower candidates have disagreement edges open in common dominant, hence configurationwise and ordered-triple a.e. finite disagreement clusters under upper nonpercolation. Finite-regional swap involution/order/disagreement invariance and exact finite cylinder/marginal equality under explicit measure preservation. Nonvacuous independent doubled Bernoulli/common-join realization proves interchange without representing FK. General FK closed-stratum invariance remains open. |
+
+| `DisjointParallelStateDependent` | Arbitrary finite sigma-disjoint parallel-pair families have exact own-auxiliary cutset, lower rate p+(p'-p)(1-p'), strict parameter improvement, global state-dependent modified-jump invariance, and normalized FK factorization/actual refresh invariance. Joint half cases (5/9)^|C| lower vs (4/7)^|C| FK, strict for nonempty families and 25/81<16/49 for two. No lower=FK, infinite/coupled-device AG result. |
+
+| `TranslatedWideGeometry` | Exact arbitrary-exterior finite-box conditional FK transport through a global edge equivalence, with transported weak limits and fixed-translated wide singleton rather than silent invariance. Explicit quarter turn R(x,y)=(1-y,x) preserves square-stage carriers/normalized free FK and hence highPrimalStageLaw. A distinct aspect-reversed wide exhaustion therefore has full-convergence/nonempty singleton to same law. Not arbitrary aspect/source or pc=1/2. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

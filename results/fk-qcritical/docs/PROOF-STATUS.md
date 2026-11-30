@@ -2460,3 +2460,60 @@ $n\ge2$. Hence this is a positive-probability geometric missing selection,
 not a null exception or mass-escape argument. It rules out only the stated
 naive inclusion; no rightmost/reflection/RSW/Harris/Kesten claim follows.
 See [the wide-junction obstruction guide](WIDE-CROSSING-JUNCTION-OBSTRUCTION.md).
+
+
+## Disagreement clusters and an explicit interchange interface
+
+`FK.DisagreementClusters` opens exactly disagreements of a lower candidate
+pair. These coordinates are open in any common upper configuration, so upper
+nonpercolation makes every disagreement component finite, configurationwise
+and in full ordered-triple AE form preserving all marginals and both orders.
+
+For finite $R$, exact involutive candidate exchange on $R$ retains the upper
+sample, orders and disagreement pattern. Event transport needs only support in
+$R$. If this interchange is measure preserving, exact cylinder/marginal
+identities follow; all-region invariance gives candidate equality by finitely
+supported measure extension. An independent doubled Bernoulli product with
+Boolean join realizes exact all-region preservation and genuine order.
+
+This is not the missing FK closed-stratum invariance. Finite disagreement
+clusters alone do not imply global bounded-region exchangeability, and the
+independent-join example says nothing about FK/source DLR laws. General
+Theorem 5.1 remains in need of the FK weight computation. See
+[the disagreement guide](DISAGREEMENT-CLUSTERS.md).
+
+## State-dependent dynamics on finite disjoint families
+
+`FK.DisjointParallelStateDependent` supplies the missing exact component
+locality: on actual sigma-disjoint sums of parallel pairs, only a device's own
+auxiliary can complete its selected connection. The singleton own auxiliary
+is therefore exactly the cutset certificate, with independent reference
+mass $1-r_aux$, lower rate $p+(p'-p)(1-p')$ and strict interval improvement.
+
+The actual state-dependent ordered product invariant holds for all $p\le p'$
+on a nonempty finite family. The actual normalized FK law factors under
+currying at all admissible parameters and is invariant under each honest FK
+refresh. At half, simultaneous selected-open masses are $(5/9)^{|C|}$ and
+$(4/7)^{|C|}$ under their **distinct** lower and FK measures, with
+$25/81<16/49$ realized on two devices. Nonempty-family stochastic comparison
+uses actual q<1 parameters. No lower=FK, infinite-connected-device, enhanced
+cactus or AG conclusion is inferred. See
+[the disjoint-device guide](DISJOINT-PARALLEL-STATE-DEPENDENT.md).
+
+## Exact isometry transport and a new same-law wide exhaustion
+
+`FK.TranslatedWideGeometry` carries arbitrary exteriors by an explicit
+outside-equivalence and proves exact normalized `map_conditionalLaw` under a
+global bond equivalence. Every fixed translated wide exhaustion converges to
+the pushforward selected high law, without asserting untranslated invariance.
+
+The fixed automorphism $R(x,y)=(1-y,x)$ preserves all square-stage bond
+carriers. Exact local/global $Sym2$ endpoint computations account for reversed
+vertical bond orientation, and genuine `Joins` transport identifies finite
+free normalized FK measures. Consequently the selected high limit is fixed
+by R. The R-image of the non-square wide exhaustion then converges, from
+every exterior schedule, to that same law with a nonempty singleton; the
+stage-one edge bottomEdge $(-2,0)$ proves this exhaustion differs from the
+original. This does not cover arbitrary isometries/aspects, canonical source
+families, enhanced windows or Harris/Kesten. See
+[the translated-wide guide](TRANSLATED-WIDE-GEOMETRY.md).
