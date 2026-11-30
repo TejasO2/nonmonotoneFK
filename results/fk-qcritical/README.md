@@ -356,6 +356,8 @@ theorem whose name resembles a result in the paper.
 
 - [Wide-box ordinary crossings and a primal junction](docs/WIDE-CROSSING.md): bottom-cylinder exact mass gives P_half(Cross_{2k,k})≥2^{-(2k+1)}>0; ordinary covariance/transposition/FKG and deterministic any-horizontal-vertical-walk shared vertex proved using explicit cell-chain blocks and support lift. Actual path geometry only, not uniform RSW/block amplification or criticality.
 
+- [Critical common four-wall contact](docs/FOUR-WALL-CONTACT.md): one open component touches all four walls exactly when both public crossings hold. CellChain junction plus ordinary FKG gives critical mass≥1/4 on the stated near-square scales and at every integer translate; no robust arms, wide RSW or critical threshold follows.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

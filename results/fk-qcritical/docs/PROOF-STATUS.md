@@ -2168,6 +2168,28 @@ uniform RSW proves.
 Still unproved are the rightmost-crossing/reflection/probabilistic RSW estimate,
 hard-aspect amplification, block supercriticality and Harris/Kesten threshold.
 See [the wide-crossing guide](WIDE-CROSSING.md).
+
+## Connected four-wall contact with critical mass at least one quarter
+
+`FK.OrdinaryFourWallContact` packages a new connected event. One finite-box
+vertex has open paths to left, right, bottom and top wall representatives.
+Nonetheless it is *exactly* the conjunction of public horizontal and vertical
+crossing: one direction composes the same component, and the other obtains `z`
+from the proven enlarged `CellChain` junction and splits both walks using
+`takeUntil`/`dropUntil`.
+
+The exact equality permits genuine finite-cylinder measurability and monotonicity.
+Ordinary-product FKG combines the actual half-mass horizontal and transposed-
+vertical bounds. Under $0<k$, $1<n$, $k\le n\le k+2$, the common-contact mass
+is at least $1/4$; in particular all squares $n\ge2$ qualify. Arbitrary integer
+translates give the same bound by measure-preserving bond permutations.
+
+The four paths are not required to be disjoint and the vertex is finite, so this
+is not a robust four-arm event or proof of room wide-percolation. The remaining
+rightmost-crossing/reflection/RSW and block criticality inputs stay separate; no
+FK source or new threshold is claimed. See
+[the four-wall contact guide](FOUR-WALL-CONTACT.md).
+[the wide-crossing guide](WIDE-CROSSING.md).
 (CYCLIC-LITERAL-UPPER.md).
 [the max-rate refresh obstruction guide](MAX-RATE-REFRESH-OBSTRUCTION.md).
 [the finite mixed-contact guide](FINITE-CONTACT-CERTIFICATE.md).

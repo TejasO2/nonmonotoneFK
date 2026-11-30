@@ -790,8 +790,14 @@ ordinary covariance/transpose FKG, and any-open-horizontal/vertical-walk meeting
 in a real finite box via explicit cell-chain separation. This is deterministic
 finite geometry, not uniform RSW or Kesten.
 
-Current release check: **9,673 build jobs**, **5,612 audited declarations**, and
-**543 documented FK modules**.
+The [ordinary four-wall contact result](results/fk-qcritical/docs/FOUR-WALL-CONTACT.md)
+proves an exact shared-vertex equivalence between horizontal-and-vertical
+crossing and one component meeting all four walls. Ordinary-product FKG gives
+critical mass at least 1/4 throughout the stated near-square scales and integer
+translations. No disjoint arms, wide RSW, or criticality is inferred.
+
+Current release check: **9,674 build jobs**, **5,621 audited declarations**, and
+**544 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

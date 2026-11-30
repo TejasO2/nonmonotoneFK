@@ -661,6 +661,8 @@ order. Read the actual imports when editing.
 | `WideCrossing` | Ordinary bottom-cylinder reachability and exact product measure ofReal(p)^(k+1) prove wide-orientation P_half(Cross_{2k,k})≥2^{-(2k+1)}>0 for all k. Explicit scale-dependent positive finite baseline, not uniform RSW/percolation/critical amplitude/threshold. |
 | `WideCrossingSymmetry` | Ordinary integer-origin covariance, no-complement transpose, measure FKG on literal percolation, and actual open primal left-right/bottom-top junction in every public box via enlarged-support lift, right extension, vertical CellChain, seam-zero/top-cap and closed-chain argument. No Jordan shortcut, uniform RSW or full phase result. |
 
+| `OrdinaryFourWallContact` | Exact FourWallContact ↔ horizontal∧vertical crossing via public junction and take/dropUntil. Ordinary-product FKG gives scale-uniform 1/4 mass for 0<k,1<n,k≤n≤k+2, including all squares n≥2, plus every integer-origin covariance. Bounded finite one-component event only; not robust/disjoint arms or hard RSW/percolation/threshold. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
