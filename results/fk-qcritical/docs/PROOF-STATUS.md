@@ -1552,3 +1552,15 @@ identification. The final canonical free-DLR singleton remains a genuine input;
 no all-arbitrary-boundary strong `q≠1` uniqueness follows, and fixed-exhaustion
 closed-boundary frequency cannot be discarded. See
 [the dual strong-uniqueness guide](STAGE-DUAL-STRONG-UNIQUENESS.md).
+
+## Sharp class-edge deactivation on the two-class tree
+
+`FK.TreeDeactivationShift` identifies the ordinary tree open-walk event with the
+AG global percolation event and proves `criticalProb = 1/4`, including
+nonpercolation at that endpoint. After thinning the class-`0` bonds, the actual
+two-class independent law is exactly `(b(1-s),b)`, not a mean-rate comparison.
+Using the exact branching criterion, every `0<s≤1` interval
+`1/4 < b < 1/4+s/16` gives zero global percolation, with the homogeneous law
+positive on every such nontrivial interval. Fixed-root and global
+`DeactivationShift` are proved genuinely; no FK/DLR/source or general phase
+claim follows. See [the tree deactivation guide](TREE-DEACTIVATION.md).

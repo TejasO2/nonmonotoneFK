@@ -304,6 +304,8 @@ theorem whose name resembles a result in the paper.
 
 - [Dual-stage strong uniqueness and crossed geometry](docs/STAGE-DUAL-STRONG-UNIQUENESS.md): actual dual q=1 singleton/family and primal Bernoulli limit, nonpercolating p>3/4 window, genuine EdgeRelabel and crossed source DLR transport. General q<1 canonical free-DLR singleton remains open.
 
+- [Two-class tree deactivation](docs/TREE-DEACTIVATION.md): exact `criticalProb = 1/4` including the critical value, exact two-rate class-zero deactivation, root/global shifts and a positive/zero interval contrast on the degree-five tree. Independent products only; not FK/source or general AG.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

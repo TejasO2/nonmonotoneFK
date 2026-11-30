@@ -312,6 +312,7 @@ import FK.CactusGeometry
 import FK.CactusDeactivationShift
 import FK.CactusLeftSpokeDevice
 import FK.CactusLeftSpoke
+import FK.TreeDeactivationShift
 import FK.CactusSourceDevices
 import FK.CactusSourceWindow
 import FK.CactusEnhancedUniqueness

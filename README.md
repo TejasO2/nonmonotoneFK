@@ -606,8 +606,14 @@ arbitrary-exterior primal Bernoulli limit and supplies nonpercolation for
 DLR transport; the canonical crossed free-DLR singleton needed for general
 `q<1` strong uniqueness remains unproved.
 
-Current release check: **9,639 build jobs**, **5,141 audited declarations**, and
-**509 documented FK modules**.
+The new [two-class tree deactivation theorem](results/fk-qcritical/docs/TREE-DEACTIVATION.md)
+proves `criticalProb = 1/4` with critical nonpercolation and an exact strict
+window `1/4 < b < 1/4+s/16` where deactivated class-zero bonds do not
+percolate while the homogeneous law does. This is an exact independent-product
+result, not an FK/DLR/source phase theorem.
+
+Current release check: **9,640 build jobs**, **5,159 audited declarations**, and
+**510 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -610,6 +610,8 @@ order. Read the actual imports when editing.
 
 | `StageDualStrongUniqueness` | Actual dual-stage q=1 singleton FKLimit/FKFamily and primal Bernoulli identification, nonpercolating p>3/4 phase, real nested crossed cell centres/source support, EdgeRelabel FK/order transport, and prime-subcritical source DLR/primal bridge. Canonical crossed free-DLR singleton remains for general q≠1. |
 
+| `TreeDeactivationShift` | Exact ordinary tree threshold criticalProb=1/4 including critical nonpercolation, exact two-class deactProduct=(b(1-s),b), explicit subcritical interval 1/4<b<1/4+s/16 with root/global DeactivationShift and homogeneous contrast. Independent product only; not FK/general AG. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
