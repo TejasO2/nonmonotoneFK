@@ -43,6 +43,7 @@ proves a.s. constant full count in `{0,1}`.
 
 This is classical Burton–Keane for interior Bernoulli percolation and the stated
 ergodic square-grid class. It does not decide which of `0` or `1` occurs in a
-particular phase, assert deterministic endpoints `p=0,1`, or instantiate any
-`q ≠ 1` FK/source measure. Further FK invariance, ergodicity, phase and planar
-arguments remain separate.
+particular phase or deterministic endpoints `p=0,1`. Separate
+[source-DLR and subcritical windows](SOURCE-CLUSTER-CONSEQUENCES.md) cover other
+measure classes, including `q≠1`; enhanced/supercritical source phases, general
+dynamics and planar arguments remain separate.

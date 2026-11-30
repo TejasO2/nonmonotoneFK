@@ -550,7 +550,9 @@ now proves three-cluster exclusion for translation-invariant probability
 measures with finite-pattern insertion tolerance. The [classical count assembly](results/fk-qcritical/docs/CLASSICAL-BURTON-KEANE.md)
 now proves full at-most-one and count constancy in `{0,1}` for interior
 Bernoulli bond percolation and the stated ergodic square-grid class. Phase,
-endpoint and `q≠1` instantiation remain open, as is Theorem 1.11.
+endpoint and enhanced/supercritical `q≠1` phases remain open, as is Theorem 1.11.
+Separate [source subcritical at-most-one windows](results/fk-qcritical/docs/SOURCE-CLUSTER-CONSEQUENCES.md)
+also exist for every bounded-degree graph and every positive `q`.
 
 A subsequent [fixed-clump counting adapter](results/fk-qcritical/docs/FIXED-CLUMP-MARKED-COUNT.md)
 now discharges the actual `hcount` for the constructed clump event on both
@@ -590,8 +592,15 @@ product has zero percolation. The comparison uses an exact penalty window and
 one-sided product domination, not a mean rate or cactus pivot surgery; it is
 not a general FK/DLR phase theorem.
 
-Current release check: **9,635 build jobs**, **5,047 audited declarations**, and
-**505 documented FK modules**.
+The new [proper infinite residual instance](results/fk-qcritical/docs/PROPER-INFINITE-RESIDUAL.md)
+uses strictly growing proper stages on an actual q=1 Bernoulli DLR source,
+retaining the non-regionally-cofinal residual branch while recovering full mass.
+The [cactus source-DLR bridge](results/fk-qcritical/docs/CACTUS-DLR-DOMINATION.md)
+extends the cactus dominant to every source-FK law and all source conventions,
+but leaves the singleton DLR class unproved.
+
+Current release check: **9,638 build jobs**, **5,103 audited declarations**, and
+**508 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

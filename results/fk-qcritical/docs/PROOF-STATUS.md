@@ -1510,3 +1510,28 @@ family. Unlike the refuted unsigned wrapper, coverage is proved internally.
 That all-rectangle family is still missing: the `m=n=1` example is not enough,
 so no unconditional Theorem 1.11 follows. See
 [the signed split assembly guide](SIGNED-SPLIT-ASSEMBLY.md).
+
+## Cactus DLR domination, proper residual stages, and source cluster windows
+
+`FK.CactusEnhancedUniqueness` upgrades domination from all source weak limits to
+all compatible source-DLR laws through extremal tail Choquet. On the cactus this
+gives a common nonpercolating dominant for every source-FK law and membership in
+every coherent source convention, with singletonness reduced exactly to any one
+such class; that singleton remains unproved. See
+[the cactus DLR bridge](CACTUS-DLR-DOMINATION.md).
+
+`FK.ProperInfiniteResidual` constructs a genuinely infinite equal-source q=1
+Bernoulli DLR family whose selected stages are proper at every finite index and
+strictly grow at every successor. Their union is the whole space and exact
+exchange gives zero posterior deviation. The all-closed branch is retained
+despite an explicit non-regional-cofinality proof; full-mass and regional
+cofinality are distinguished. No distinct-source uniqueness follows. See
+[the proper residual guide](PROPER-INFINITE-RESIDUAL.md).
+
+`FK.SourceClusterConsequences` keeps DLR insertion tolerance, translation
+invariance and ergodicity separate in source at-most-one results. It also proves
+strict subcritical at-most-one for the total source-FK family and constructs a
+positive-rate window on every bounded-degree graph where the unique source law
+is represented by an actual source weak limit, now including `q≠1`. The general
+dynamical and enhanced-phase gaps remain. See
+[the source cluster guide](SOURCE-CLUSTER-CONSEQUENCES.md).

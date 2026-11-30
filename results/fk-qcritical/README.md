@@ -280,7 +280,7 @@ theorem whose name resembles a result in the paper.
 - [Weighted residual recovery](docs/WEIGHTED-RESIDUAL-REVERSE.md): exact selected/residual identities, a `2μ(Cᶜ)` error bound and full-mass recovery for two distinct candidate stage families, plus complete stopped-history mixtures. Almost-sure exhaustion and vanishing posterior deviation remain open.
 
 - [Rectangular orientation obstruction](docs/RECTANGLE-ROTATION-OBSTRUCTION.md): the exact source/target premises of [the earlier assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md) are inconsistent for every rotation system, so that implication is vacuous. A repaired side-oriented rectangular realization is still missing.
-- [Classical Burton–Keane at-most-one](docs/CLASSICAL-BURTON-KEANE.md): [fixed-clump three-cluster exclusion](docs/FIXED-CLUMP-BURTON-KEANE.md) plus exactly-two exclusion and actual ergodicity gives full at-most-one/count-constancy in `{0,1}` for interior Bernoulli bond percolation and the stated ergodic square-grid class. Phase/endpoints and q≠1 instantiation remain open.
+- [Classical and source Burton–Keane consequences](docs/SOURCE-CLUSTER-CONSEQUENCES.md): the [classical Bernoulli assembly](docs/CLASSICAL-BURTON-KEANE.md) has full at-most-one/count-constancy in `{0,1}`; separately source-DLR dynamical inputs are explicit and bounded-degree strict-subcritical singleton weak-limit windows hold for every q>0. Enhanced/supercritical phases remain open.
 
 - [Fixed-clump marked counts](docs/FIXED-CLUMP-MARKED-COUNT.md): constructed boundary/affine bounds for the actual fixed clumpTileEvent, with injective center-to-tile reindexing and no residual geometric certificate. Does not replace the older square-event count or prove its probabilistic conclusion.
 
@@ -298,6 +298,9 @@ theorem whose name resembles a result in the paper.
 - [Left-spoke strict deactivation window](docs/CACTUS-LEFT-SPOKE.md): genuine separated left-spoke triangle devices, exact effective penalty, root/global shifts and homogeneous-positive/deactivated-zero interval on the explicit cactus. Independent-bond scope only; no source package or general AG/FK phase.
 
 - [Generic signed split/sealed assembly](docs/SIGNED-SPLIT-ASSEMBLY.md): correct structural endpoint swapping, signed rectangular windows, saturation and exterior cuts, four-cell strict interiors and cofinal GlobalAtMostOne from dual nonpercolation plus a genuine all-rectangle signed rotation family. Family construction remains open.
+
+- [Proper infinite residual stages](docs/PROPER-INFINITE-RESIDUAL.md): actual strict proper increasing stages on a q=1 Bernoulli DLR source with exact full-mass recovery and explicit retained non-regional-cofinal branch. Same-source only.
+- [Cactus source-DLR domination](docs/CACTUS-DLR-DOMINATION.md): Choquet upgrade from weak-limit to every source-DLR law, plus cactus common dominant/all-convention membership and singleton reduction. No singleton constructed.
 
 ## Verify the code
 

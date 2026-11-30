@@ -314,6 +314,7 @@ import FK.CactusLeftSpokeDevice
 import FK.CactusLeftSpoke
 import FK.CactusSourceDevices
 import FK.CactusSourceWindow
+import FK.CactusEnhancedUniqueness
 import FK.GraphConnectionTransport
 import FK.NestedStageConnection
 import FK.StageEscapeGeometry
@@ -491,10 +492,12 @@ import FK.FixedClumpMarkedCount
 import FK.FixedClumpFolner
 import FK.FixedClumpBurtonKeane
 import FK.ClassicalBurtonKeane
+import FK.SourceClusterConsequences
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual
 import FK.FullMassTwoEdgeStages
 import FK.FullMassClosedStages
+import FK.ProperInfiniteResidual
 import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed

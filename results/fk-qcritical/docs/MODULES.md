@@ -604,6 +604,10 @@ order. Read the actual imports when editing.
 
 | `SignedSplitAssembly` | Oriented geometric-side split dual windows with exact structural endpoint swap on side=true, full signed rectangular representation/restriction/saturation, exterior cuts, four-cell strict interiors and generic cofinal GlobalAtMostOne from dual nonpercolation plus explicit all-rectangle signed rotation data. Family construction remains. |
 
+| `CactusEnhancedUniqueness` | General source weak-limit-to-source-DLR domination through extremal tail Choquet, cactus common dominant/nonpercolation/all-convention membership and singleton equivalence once nonpercolation holds. No DLR singleton constructed; ordinary nested product not substituted. |
+| `ProperInfiniteResidual` | Actual infinite q=1 Bernoulli DLR source with proper strictly increasing full-mass residual stages, exact same-source swap posterior identity, positive interior probabilities and explicit non-regional-cofinal residual branch. Equal-source only; not general distinct uniqueness. |
+| `SourceClusterConsequences` | Source-DLR conditional Burton–Keane with insertion/translation/ergodicity properly separated; strict subcritical at-most-one for total source-FK, and constructive bounded-degree singleton weak-limit window for all q>0. No general dynamics or enhanced phase. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
