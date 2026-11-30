@@ -962,8 +962,16 @@ and—when those regions are increasing and edge-cofinal a.s.—equality of the 
 finite FK PMFs. A true nonexchangeable model confirms the symmetry is regional,
 not source exchange. General arbitrary-dominant Theorem 5.1 remains open.
 
-Current release check: **9,704 build jobs**, **6,106 audited declarations**, and
-**574 documented FK modules**.
+The final package formalizes [attached first-height primal/dual contours](results/fk-qcritical/docs/FIRST-CROSSING-CONTOUR.md):
+a projection induction locates a top cut dart, with a closed-cell dual endpoint
+exactly equal to its `dualLo`, while allowing non-bottom-to-top paths. A
+rightmost attachment column yields disjoint refined first-height strata,
+exact mass sums and off-support factorization. Reflection is reconstructed
+without a false pathwise-equivariance claim. Standard lowest-crossing/RSW
+remains open.
+
+Current release check: **9,705 build jobs**, **6,121 audited declarations**, and
+**575 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -567,3 +567,4 @@ import FK.ForestProjective
 import FK.HighParameterErgodicity
 import FK.SupercriticalBlockLimit
 import FK.StoppedFKAssembly
+import FK.FirstCrossingContour

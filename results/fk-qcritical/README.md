@@ -399,6 +399,8 @@ theorem whose name resembles a result in the paper.
 
 - [Finite stopped FK interchange and cofinal assembly](docs/STOPPED-FK-ASSEMBLY.md): sealed/free dominant-selected regions factor FK weights into own-exterior×common-free, so the full independent product–join is interchangeable. Normalized stopped-history fibres yield CofinalJointStoppedAgreement and finite source equality under monotone cofinal regions. Outer-cluster seal/free/wired instance included, but no arbitrary dominant or general DLR proof.
 
+- [Attached first-crossing contours](docs/FIRST-CROSSING-CONTOUR.md): projection forces a top dart over predecessor cut, with genuine closed-cell dual path ending at exact dualLo. Remembered start row supports top-to-top without false bottom-to-top assertion. Rightmost attachment column produces unique refined strata/sum/resampling. No standard lowest-contour, conditional path independence or RSW proof.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

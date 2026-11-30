@@ -2843,3 +2843,27 @@ conclusion really lives in stopped structure. No arbitrary nonpercolating
 dominant, ordinary main-source inference, generic infinite-volume limit,
 Theorem 5.1, or DLR singleton is claimed. See
 [the stopped assembly guide](STOPPED-FK-ASSEMBLY.md).
+
+
+## Actual attached primal/dual contour and refined first-height strata
+
+`FK.FirstCrossingContour` proves the projection dichotomy: a top cut is present,
+or every projected left/right walk vertex remains predecessor-left-reachable.
+The latter would contradict firstness, so a real top dart at hCut appears.
+Lifted collapsed cut walks correctly distinguish bottom-to-top from
+ top-to-top arcs, using a remembered starting exterior row, not an invalid
+common collapsed endpoint.
+
+The first-height attachment contains a simple primal crossing, one of these
+top darts and a closed-cell dual path ending exactly at dualLo of that dart,
+with genuine finite-grid face incidence. The separately proved predecessor
+DualBoxCrossing is not silently claimed to be that attached contour.
+
+A finite maximizer picks a rightmost attachment column; maximality is built
+into AttachedStratum so their disjointness is real, not just arbitrary
+existence components having duplicate states. Sum of their mass for every
+measure reconstructs the first-height total. Finite support yields ordinary
+off-support product—again not random-region conditional independence.
+Reflection regenerates the principle but is not called pathwise equivariance.
+A concrete `topTwoOnly` case is provided. No RSW/Harris/Kesten/pc/DLR
+conclusion is made. See [the attached-contour guide](FIRST-CROSSING-CONTOUR.md).

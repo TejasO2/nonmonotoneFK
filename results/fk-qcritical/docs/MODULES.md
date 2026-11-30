@@ -721,6 +721,8 @@ order. Read the actual imports when editing.
 
 | `StoppedFKAssembly` | Genuine finite FK weight factorization on dominant-selected sealed/free regions yields global adaptive swap invariance of independent product–join. Canonical outer-open-cluster proves seal. Normalized complete stopped-history law invariance gives enclosed conditional-cylinder equality, then CofinalJointStoppedAgreement and FK PMF equality under increasing a.s.-edge-cofinal selections. Non-null free/wired example proves region != source exchange; no arbitrary dominant or general Theorem 5.1. |
 
+| `FirstCrossingContour` | Projection dichotomy first successor height constructs a top dart aligned with predecessor left-reach cut. Lifted collapsed cut gives actual closed-cell dual path with start exterior row remembered and dualEnd=dualLo of the top dart; top-to-top arcs allowed. Rightmost attachment column yields unique disjoint refined strata, exact first-height sum, finite supports, resampling. Reflection reconstructed, no lowest-contour/pathwise equivariance/RSW. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
