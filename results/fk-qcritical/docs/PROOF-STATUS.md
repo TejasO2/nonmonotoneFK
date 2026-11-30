@@ -3085,3 +3085,56 @@ induced exhaustion. Strong singleton uniqueness is equivalent to all source
 laws sharing that trim, still unproved. Primal existence and the zero/one branch
 outside p>criticalProb remain open; no arbitrary dual FK law is identified.
 See [the general high-window guide](GENERAL-SOURCE-HIGH-WINDOW.md).
+
+
+## Reversed square-grid planar global uniqueness
+
+`FK.DualGlobalUniqueness` computes gridCrossEquiv² as translation (-1,-1) and
+constructs general graph-automorphism invariance for nonpercolation and at-most-
+one. Double complementation therefore returns only a translated copy, which is
+handled explicitly rather than suppressed. Applying the signed-grid theorem to
+the complementary configuration proves that primal NoInfiniteOpenCluster gives
+complementary dual GlobalAtMostOne, and discharges the existing reversed-pairing
+predicate. All-closed primal/all-open dual proves nonvacuity with an actual dual
+infinite cluster. This is configurationwise reverse geometry, not existence,
+coexistence, source uniqueness, pc evaluation or numbered-theorem completion.
+See [the reverse uniqueness guide](DUAL-GLOBAL-UNIQUENESS.md).
+
+## Forced-axis Peierls tails improve the explicit ordinary upper bound
+
+`FK.PeierlsTail` replaces the full-shell subtraction by a geometric tail after
+forcing axis 0..N open. The shell's distinguished positive-axis point proves
+all shell cardinalities are >N. The exact tail T_N has ratio T_N/p^(N+1)→0 when
+0≤r<p and ||r||<1, yielding positive site-root mass. At shell coefficient 169,
+existing bond-site transport gives positive ordinary bond-root percolation at
+sqrtRate s for s>169/170 and almost-sure GlobalExactlyOne for s<1. Taking the
+open interval down to its boundary proves pc≤sqrt(169/170), strictly smaller
+than sqrt(2703/2704)=old explicitBondRate. No positivity at the endpoint is
+asserted, nor pc=1/2, critical nonpercolation, RSW or FK enhancement. See
+[the forced-axis Peierls guide](PEIERLS-TAIL.md).
+
+## Positive-mass anchored blocks recur spatially
+
+`FK.AnchoredBlockRecurrence` proves recurrent orbit events measurable and exactly
+invariant. Poincaré recurrence makes their mass positive and ergodicity makes it
+one, with no independence between nonlocal visits. Exact automorphism covariance
+covers connected contacts, the attachment and the exterior arm avoiding every
+core-incident edge. A forward orbit visit is hence an inverse-power translated
+anchored certificate. Above ordinary pc, positive seed selection and every
+nonzero square-grid translation yield almost-sure arbitrarily late translates.
+Different arms may overlap: no separation, positive density, joining, RSW or
+coarse-grained percolation follows. See
+[the anchored-block recurrence guide](ANCHORED-BLOCK-RECURRENCE.md).
+
+## Nonbacktracking first moments give pc≥1/(d−1)
+
+`FK.PcPred` proves that the predecessor is an already visited neighbour after
+every nonempty self-avoiding prefix, so at most b extensions remain under a
+b+1 degree bound. Walk lists satisfy (b+1)b^n and the arm mass is at most
+p(b+1)(pb)^n, without pretending path events are independent. Geometric decay
+for pb<1 yields 1/(d−1)≤pc and square-grid 1/3≤pc. The Bernoulli q=1 law is
+nonpercolating for 3p<1. The existing upper-root source theorem extends to
+3*upperRateNN<1 (prime for interior q<1), with actual source singleton and
+nonpercolation at q=1/2,p=1/6 where prime=2/7. This is a first-moment estimate,
+not sharp/exponential subcritical, pc=1/2, Harris/Kesten or AG. See
+[the nonbacktracking guide](PC-PRED.md).

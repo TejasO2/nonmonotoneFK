@@ -579,3 +579,7 @@ import FK.HighParameterCountWindow
 import FK.DependentStoppedMixture
 import FK.SquareExtensionGluing
 import FK.GeneralSourceHighWindow
+import FK.DualGlobalUniqueness
+import FK.PeierlsTail
+import FK.AnchoredBlockRecurrence
+import FK.PcPred

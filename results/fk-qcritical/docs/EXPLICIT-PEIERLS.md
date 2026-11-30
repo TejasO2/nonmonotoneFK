@@ -56,3 +56,13 @@ For the earlier existential construction, see
 [the coarse block/site exact-one guide](ORDINARY-EXACT-ONE.md). The new
 contribution here is an explicit numerical lower bound and an exhibited high
 bond parameter at which it holds.
+
+## Forced-axis tail improvement
+
+The follow-up [PeierlsTail](PEIERLS-TAIL.md) forces an open finite axis, so the
+shell union starts only beyond its length. Comparing the exact geometric tail
+with the axis mass gives site-root positivity whenever $0\le r<p$ and
+$\lVert r\rVert<1$. At dimension two this proves ordinary bond positivity for
+site rates above $169/170$ and $p_c\le\sqrt{169/170}$, strictly stronger
+than the explicit bound above. It does not claim positivity at that endpoint
+or replace any Harris–Kesten input.

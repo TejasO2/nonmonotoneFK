@@ -998,8 +998,10 @@ A subsequent [unequal-width square extension](results/fk-qcritical/docs/SQUARE-E
 
 The new [general-source high-window theorem](results/fk-qcritical/docs/GENERAL-SOURCE-HIGH-WINDOW.md) proves `dual(μ) ≼ Ber(1-p)` for every actual source-FK law from the empty-device lower comparison and complement order reversal. In the window $0<q<1$, $0<p<1$, $4(1-p)<1$, **every** source law now has almost-sure primal at-most-one without $p>p_c$, belongs to every compatible source-DLR class, and shares that same total class across conventions. Equality with the selected high law is reduced exactly to exterior-tail agreement. Cluster existence, the zero/one branch, and that tail agreement remain open; this is not source uniqueness or $p_c=1/2$.
 
-Current release check: **9,716 build jobs**, **6,288 audited declarations**, and
-**585 documented FK modules**.
+Four more independently rebuilt packages are included. [Reverse planar global uniqueness](results/fk-qcritical/docs/DUAL-GLOBAL-UNIQUENESS.md) uses the exact fact that double grid duality is a translation to prove primal nonpercolation implies dual at-most-one. [Forced-axis Peierls tails](results/fk-qcritical/docs/PEIERLS-TAIL.md) improve the explicit ordinary upper bound to $p_c\le\sqrt{169/170}$, without claiming endpoint positivity or $p_c=1/2$. [Anchored block recurrence](results/fk-qcritical/docs/ANCHORED-BLOCK-RECURRENCE.md) proves positive deterministic seeds recur along ergodic nonlocal translations, not that they are disjoint or dense. Finally, [nonbacktracking first moments](results/fk-qcritical/docs/PC-PRED.md) prove $p_c\ge1/(d-1)$, hence $p_c\ge1/3$ on the square grid, and enlarge the controlled upper-rate source window to $3\,upperRateNN<1$, including source singleton/nonpercolation at $q=1/2,p=1/6$.
+
+Current release check: **9,720 build jobs**, **6,338 audited declarations**, and
+**589 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

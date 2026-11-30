@@ -80,3 +80,12 @@ and supporting declarations were elaborated with fully qualified
 `Quot.sound`. These 11 audits are included in `Audit.lean`. The module uses
 default heartbeats and no forbidden or custom trust declarations. Run
 `./check.sh` for the complete project verification.
+
+## Nonbacktracking refinement completed
+
+The follow-up [PcPred](PC-PRED.md) now proves the previously missing
+$1/(d-1)\le p_c$ estimate by excluding the predecessor from every nonempty
+self-avoiding prefix. On the square grid $1/3\le p_c$, and the ordinary upper
+source window extends from $4\,upperRateNN<1$ to $3\,upperRateNN<1$, including
+actual source uniqueness/nonpercolation at $q=1/2,p=1/6$. The sharp critical
+value remains open.

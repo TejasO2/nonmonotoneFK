@@ -415,6 +415,11 @@ theorem whose name resembles a result in the paper.
 - [Selected high-law zero/one count and enlarged DLR window](docs/HIGH-PARAMETER-COUNT-WINDOW.md): genuine source-FK crossed dual and its classical nonpercolation give exact dual transfer and high-primal at-most-one without pc<p. Selected compatible source-DLR/FK membership and extremality now use only 4(1-p)<1; ergodic count is 0 or 1 but the branch is undecided, and all-source uniqueness remains open.
 - [Shared-latent stopped FK mixtures](docs/DEPENDENT-STOPPED-MIXTURE.md): componentwise adaptive interchange passes through dependent PMF mixtures, preserving normalized stopped histories and enclosed-cylinder agreement. Exact finite FK values give joint 25/486 versus independent 49/972 and excess 1/972, with full swap failing; no general cofinal or source-uniqueness conclusion.
 
+- [Reverse square-grid global uniqueness](docs/DUAL-GLOBAL-UNIQUENESS.md): gridCrossEquiv² is translation (-1,-1), so generic automorphism invariance plus the signed-grid theorem proves primal nonpercolation implies dual at-most-one, with reversed predicate discharged. Not primal existence or phase/source uniqueness.
+- [Forced-axis Peierls tails](docs/PEIERLS-TAIL.md): exact shell tail versus open-axis mass gives site positivity when 0≤r<p, ||r||<1; at 169/170 this gives ordinary bond positive roots and global exact-one on sqrtRate s, and pc≤sqrt(169/170)<old explicitBondRate. No endpoint positivity or Harris/Kesten.
+- [Anchored block recurrence](docs/ANCHORED-BLOCK-RECURRENCE.md): Poincaré recurrence plus ergodicity gives infinitely frequent positive-mass orbits, with exact covariance of entire anchored certificates and explicit inverse-power translates above pc. No block disjointness/density or coarse percolation claim.
+- [Nonbacktracking first moments](docs/PC-PRED.md): predecessor exclusion gives (b+1)b^n lists and Arm_{n+1}≤p(b+1)(pb)^n, hence pc≥1/(d-1) and grid pc≥1/3. Upper-rate source singleton/nonpercolation extends to 3*upperRateNN<1, including q=1/2,p=1/6; no sharp threshold or enhanced result.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

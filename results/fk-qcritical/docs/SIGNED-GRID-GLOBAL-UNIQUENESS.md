@@ -49,3 +49,12 @@ primal cluster or identify `criticalProb = 1/2`.
 The subsequent [crossed-DLR singleton](CROSSED-FREE-DLR-UNIQUENESS.md) supplies
 its prime-subcritical uniqueness/primal-limit window. Enhanced supercritical
 phase and full Theorem 1.11 outside that window remain separate.
+
+## Reverse primal-to-dual orientation
+
+The follow-up [DualGlobalUniqueness](DUAL-GLOBAL-UNIQUENESS.md) computes that
+squaring `gridCrossEquiv` is translation by $(-1,-1)$. After proving invariance
+of nonpercolation and at-most-one under arbitrary graph automorphisms, it applies
+the forward theorem to the complementary configuration and proves that primal
+nonpercolation implies dual at-most-one. It discharges the reversed pairing
+predicate; primal existence and all measure/phase obligations remain separate.

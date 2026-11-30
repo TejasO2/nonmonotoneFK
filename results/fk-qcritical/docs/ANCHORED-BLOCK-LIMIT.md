@@ -60,3 +60,12 @@ conclusion, RSW estimate, Harris/Kesten theorem, or computation of
 $\operatorname{criticalProb}=1/2$. See the earlier
 [common-contact block limit](SUPERCRITICAL-BLOCK-LIMIT.md) for the version
 without an anchored external arm.
+
+## Recurrent translates of a positive deterministic seed
+
+The follow-up [AnchoredBlockRecurrence](ANCHORED-BLOCK-RECURRENCE.md) proves
+exact automorphism covariance of each anchored component and applies Poincaré
+recurrence plus ergodicity to fixed positive seeds. Above the actual threshold,
+inverse translates recur infinitely often along every nonzero grid translation.
+This adds recurrence, not disjointness, positive spatial density or an adaptive
+near-field/exterior-arm product.

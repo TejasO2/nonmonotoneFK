@@ -743,6 +743,12 @@ order. Read the actual imports when editing.
 
 | `DependentStoppedMixture` | Componentwise adaptive interchange survives a shared-latent PMF mixture, with full normalized stopped-history law, enclosed-cylinder and CofinalJointStoppedAgreement consequences. A real q=p=1/2 three-one-edge FK-boundary mixture has exact joint/marginal/independent masses and dependence defect 1/972; full swap fails. Finite mixture only, not arbitrary dominant/cofinal selection or source uniqueness. |
 
+
+| `DualGlobalUniqueness` | gridCrossEquiv² equals translation (-1,-1), with generic automorphism invariance of nonpercolation and GlobalAtMostOne. Dualizing twice therefore proves primal NoInfiniteOpenCluster implies complementary dual GlobalAtMostOne, discharging reversed predicate. All-closed/all-open nonvacuity. Not primal existence, unique law or pc. |
+| `PeierlsTail` | Forcing an open finite axis restricts finite-cluster shell union to the tail n>N, evaluated exactly. If 0≤r<p and ||r||<1, tail/axis mass→0 implies positive site-root percolation. At shell constant 169 this gives s>169/170, positive bond roots at sqrtRate s and ae GlobalExactlyOne, pc≤sqrt(169/170)<old explicitBondRate. No endpoint/critical identity. |
+| `AnchoredBlockRecurrence` | Poincaré recurrence plus invariant zero-one gives almost-sure infinitely frequent visits to any positive-mass event under ergodicity. Exact covariance of anchored contact core, attachment and incidence-avoiding external arm identifies inverse-power translates, instantiated above pc along every nonzero square translation. Recurrence not disjointness, density or coarse percolation. |
+| `PcPred` | Nonbacktracking removes predecessor after first step, counting (b+1)b^n self-avoiding paths and Arm_{n+1}≤p(b+1)(pb)^n. Hence 1/(d-1)≤pc, grid pc≥1/3, and source singleton/nonpercolation when 3*upperRateNN<1 (or 3*prime q,p<1), including q=1/2,p=1/6. Not sharp/critical exponential-decay theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
