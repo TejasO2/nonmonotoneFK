@@ -665,6 +665,10 @@ order. Read the actual imports when editing.
 
 | `ParallelCutsetStateDependent` | Exact auxiliary-closed certificate for the two-edge FK model gives general p+(p'-p)(1-p') and strict base/enhanced/prime bounds, at half rate 1/3/5/9 and true FK mass 4/7. Explicit IID ordered stationary pair plus certificate-dependent modified-jump invariance and actual off-edge FK refresh invariance; lowerFinProb stochastically below FK, finite two-edge only. |
 
+| `ExplicitCactusGate` | Exact length-three enhancement on real cactus upper weights: interval [43/357,21501/178499] at q=1/2 with p'>pc0 and strictly subcritical three-rate penalties. Every actual source-FK member has literal upper dominance, ae nonpercolation, and all compatible source-DLR membership; endpoint exact rate equality and fixed-interval domination. Not source/hAG or uniqueness total. |
+| `HighParameterBoundaryObstruction` | Genuine one-bond grid box and open three-edge exterior detour send canonical source partition to wired boundary while free rectangle stays free. Exact Zfree=pq+(1-p)q² and Zwired=q, all-open mass prime versus p, plus unequal PMF/measure/global conditionalLaw at q≠1,0<p<1. Obstruction to pointwise identification only, not DLR nonuniqueness or all-region class failure. |
+| `CountablySupportedDominator` | Countable family of adaptive closed-frontier exhaustions and a.e. pointwise good-set intersections give same ordered-cylinder conditional limits and equality for ordered-DLR laws under a countable-frequently-closed-boundary family. Instantiated to pairwise/singleton source uniqueness from countable full-mass nonpercolating carriers, with compactness and Prop1.8(2). Remains strictly countable-scoped, not arbitrary-dominant Theorem 5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

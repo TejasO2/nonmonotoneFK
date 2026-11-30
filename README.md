@@ -802,8 +802,28 @@ IID ordered stationary density invariant for the actual modified jump, and
 lower stochastic domination below actual FK 4/7. This is a finite calculation,
 not an infinite AG/phase proof or an FK law equality.
 
-Current release check: **9,675 build jobs**, **5,650 audited declarations**, and
-**545 documented FK modules**.
+The [explicit enhanced cactus interval](results/fk-qcritical/docs/EXPLICIT-CACTUS-GATE.md)
+covers every original parameter in $[43/357,21501/178499]$ at $q=1/2$. Its
+literal source upper products are nonpercolating, dominate all actual source-FK
+laws, and retain all compatible geometric source-DLR memberships. The enhanced
+prime rates exceed ordinary cactus criticality, but neither source singleton
+nor general AG follows.
+
+An [actual-grid boundary obstruction](results/fk-qcritical/docs/HIGH-PARAMETER-BOUNDARY-OBSTRUCTION.md)
+opens a three-edge exterior detour that exactly wires the canonical boundary
+of a one-bond primal box. Constant-free and source specifications have
+normalizations $pq+(1-p)q^2$ versus $q$ and all-open masses
+$\operatorname{prime}(q,p)$ versus $p$. This blocks a naive pointwise
+identification, not a claim of infinite-volume DLR nonuniqueness.
+
+The [countable-carrier dominant theorem](results/fk-qcritical/docs/COUNTABLY-SUPPORTED-DOMINATOR.md)
+intersects reverse-martingale good sets before selecting one of countably many
+selected closed-frontier exhaustions. It proves pairwise and strong source
+uniqueness for a common dominant with a countable full-mass nonpercolating
+carrier. The arbitrary-dominant form of Theorem 5.1 remains open.
+
+Current release check: **9,678 build jobs**, **5,685 audited declarations**, and
+**548 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

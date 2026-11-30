@@ -360,6 +360,10 @@ theorem whose name resembles a result in the paper.
 
 - [State-dependent parallel-edge enhancement](docs/PARALLEL-CUTSET-STATE-DEPENDENT.md): exact auxiliary-closed certificate yields 5/9 rather than constant maximum, an explicit IID ordered stationary law invariant for the real modified jump, and a lower marginal strictly below actual FK 4/7. Finite free two-edge enhancement only; no AG or infinite phase.
 
+- [Explicit enhanced triangle-cactus interval](docs/EXPLICIT-CACTUS-GATE.md): for every positive original p in a displayed nontrivial interval at q=1/2, each actual source-FK law has exact literal enhanced upper domination, ae nonpercolation and every compatible source-DLR membership. Strictly enhanced p'>pc0 with exact three-rate subcriticality; source singleton and unit-total identity remain open.
+- [Boundary-convention mismatch on the actual grid](docs/HIGH-PARAMETER-BOUNDARY-OBSTRUCTION.md): an exterior open three-edge detour wires a one-bond box, separating source/free and constant-free laws exactly on PMFs and global conditional kernels. Finite obstruction to naive pointwise source-identification, not DLR-class nonuniqueness or arbitrary-exhaustion counterexample.
+- [Countable-carrier dominant uniqueness](docs/COUNTABLY-SUPPORTED-DOMINATOR.md): intersect reverse-martingale good sets across countably many adaptive exhaustions, then choose closed subsequences to prove pairwise source-DLR equality and strong singleton forms from countable full-mass nonpercolating dominants. Not arbitrary-dominant Theorem 5.1.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

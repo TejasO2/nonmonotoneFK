@@ -2213,6 +2213,74 @@ The enhanced state law and the FK state law remain distinctly identified.
 All conclusions are restricted to finite two-parallel-edge FK normalization,
 leaving general critical-shift and infinite-volume AG open. See
 [the state-dependent theorem guide](PARALLEL-CUTSET-STATE-DEPENDENT.md).
+
+## Explicit enhanced nonpercolation interval on the triangle cactus
+
+`FK.ExplicitCactusGate` gives a nondegenerate original-parameter interval in the
+positive enhanced gate previously only shown existentially. At $q=1/2$, choose
+$p\in[43/357,21501/178499]$. The exact direct length-three decrement and its
+pointwise identity target the literal cactus upper weights, not a raw stationary
+overlay. At the lower endpoint, the upper law is exactly the relevant `penaltyRates`
+product and effective rate $8425063573/33703180000<1/4$.
+
+The critical convention is important: `tri pc0 = 1/4` is the effective triangle
+threshold, not the number $1/4$ as a direct-bond parameter. The displayed gate's
+prime $43/200$ is proved above pc0 by strict monotonicity. Along the whole interval,
+the direct expression has at least this fixed decrement, while the prime law is
+bounded by $21501/100000$ and effective strictly below $1/4$. Oracle external
+projection then gives zero percolation mass, and the exact source upper family
+is nonpercolating by a separate direct comparison.
+
+Every actual SourceFKMeasures member has literal upper domination, ae
+NonPercolating, and every compatible geometric all-region SourceDLR membership
+through the existing tail Choquet and source Prop 1.8(2). It does not show
+source-family uniqueness: the unit-total input remains open. No general AG or
+one-instance threshold equality follows. See
+[the explicit cactus gate guide](EXPLICIT-CACTUS-GATE.md).
+
+## Real exterior path changes the source boundary specification
+
+`FK.HighParameterBoundaryObstruction` constructs the induced one-bond box on the
+square grid, opens the three other sides of its unit square in the exterior,
+and proves this exactly makes the canonical exterior-component partition wired.
+The constant-free rectangle partition stays free. Normalizations compute
+$Z_	ext{free}=pq+(1-p)q^2$ instead of $Z_	ext{wired}=q$.
+The all-open probability is prime$(q,p)$ under constant-free versus $p$ under
+the detoured source convention, with $p<p'$ for interior q<1.
+
+Consequently actual fkPMFs, measures, and global conditionalLaw at **the same
+exterior** differ whenever $0<q<1$ and $0<p<1$. The supplied instance sits in
+the established high-parameter window while retaining the dual identity
+$\operatorname{prime}(q,p_D)=1-p$. This blocks naive pointwise specification
+identification, not DLR nonuniqueness or global/class equality. Exhaustion
+replacement still requires handling that explicit detour-wire behavior rather
+than erasing it. See
+[the high-parameter boundary guide](HIGH-PARAMETER-BOUNDARY-OBSTRUCTION.md).
+
+## Countably carried nonpercolating dominants yield genuine source uniqueness
+
+`FK.CountablySupportedDominator` proves a nontrivial core uniqueness theorem:
+if each one of a countable family supplies ordered DLR/Markov data, and almost
+all dominant samples have frequent closed boundaries somewhere in that family,
+the ordered-DLR candidates are equal. Intersecting all marginal reverse-
+martingale good sets lets coupled points choose appropriate fixed exhaustions.
+Closed subsequences match free FK conditional masses on the cylinder, then
+their limits coincide. No unit total, fixed-stage averaging, random filtration,
+tail triviality, Choquet or conditional independence is required.
+
+With a countable full-mass nonpercolating carrier instead of a fixed Dirac point,
+each carrier configuration supplies an adaptive exhaustion. Ordered coupling
+uses the common dominance and boundary-closure propagation. Source Proposition 1.8(2)
+converts genuine members of the geometric class only. Compactness adds actual
+source weak-limit existence, giving a genuine common singleton with ae
+nonpercolation and all compatible source-DLR unions. This extends the finite
+fixed-configuration branch not only notationally, but a whole countable class,
+without arbitrary non-atomic/uncountable dominant claim.
+
+The remaining input is the general dominant with its required regularity:
+unbounded adaptive-exhaustion selection still needs more than countable good-
+set intersection even though the core ordered-cylinder argument is proved.
+See [the countable-dominant guide](COUNTABLY-SUPPORTED-DOMINATOR.md).
 [the four-wall contact guide](FOUR-WALL-CONTACT.md).
 [the wide-crossing guide](WIDE-CROSSING.md).
 (CYCLIC-LITERAL-UPPER.md).
