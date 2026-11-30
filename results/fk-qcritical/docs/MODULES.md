@@ -614,6 +614,9 @@ order. Read the actual imports when editing.
 
 | `FSubcriticalPlanar` | Literal upper-product first-moment drives full square-grid source-FK and every compatible source-DLR singleton with a.s. nonpercolation/on-at-most-one, interior q<1 prime-rate and exact q=1/2,p=1/16 example; q=1 primal full family and arbitrary-exterior Bernoulli-p. No threshold/enhanced/crossed-DLR or all-rectangle completion. |
 
+| `CoarseBondSite` | Exact two-bond/BBR-site p² law coupling with coarse-root bond-cluster inclusion; positive root percolation, criticalProb<1/1/4≤pc, actual GlobalExactlyOne/count-one above root threshold and zero below, plus explicit nonvacuous examples. No equality critical value, FK phase or planar assembly. |
+| `CactusCriticalSourceUniqueness` | Ordinary nonpercolation at r≤pc0 including equality, yielding total cactus SourceFKMeasures and all compatible source-DLR classes singleton at upperRateNN/primeNN≤pc0, with explicit q=1 endpoint and q<1 cases. Above-pc0 ordinary premise ruled out; enhanced window not completed. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

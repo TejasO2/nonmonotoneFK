@@ -316,6 +316,7 @@ import FK.TreeDeactivationShift
 import FK.CactusSourceDevices
 import FK.CactusSourceWindow
 import FK.CactusEnhancedUniqueness
+import FK.CactusCriticalSourceUniqueness
 import FK.GraphConnectionTransport
 import FK.NestedStageConnection
 import FK.StageEscapeGeometry
@@ -495,6 +496,7 @@ import FK.FixedClumpMarkedCount
 import FK.FixedClumpFolner
 import FK.FixedClumpBurtonKeane
 import FK.ClassicalBurtonKeane
+import FK.CoarseBondSite
 import FK.SourceClusterConsequences
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger

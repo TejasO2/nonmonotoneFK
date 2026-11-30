@@ -308,6 +308,9 @@ theorem whose name resembles a result in the paper.
 
 - [Ordinary subcritical primal/source assembly](docs/SUBCRITICAL-PLANAR-ASSEMBLY.md): full source-FK and source-DLR singleton with nonpercolation/on-at-most-one in the literal 4·upperRateNN<1 window; interior q<1 prime-rate/example and q=1 primal external Bernoulli-p identification. Not an enhanced/all-rectangle result.
 
+- [Ordinary exact-one bond percolation](docs/ORDINARY-EXACT-ONE.md): exact BBR-site p² block coupling proves positive root percolation and threshold<1, then GlobalExactlyOne/count-one above threshold and zero below, with nonvacuous examples. No critical value or FK phase identification.
+- [Critical-endpoint cactus source singleton](docs/CACTUS-CRITICAL-SOURCE-UNIQUENESS.md): total source-FK and every compatible DLR singleton at upperRateNN≤pc0 including equality. Above-pc0 ordinary nonpercolation is null, so enhanced singleton still needs new fibre input.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

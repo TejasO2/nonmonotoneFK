@@ -1579,3 +1579,24 @@ interior p are identified and nonpercolating too, using the q=1 dual singleton.
 These are ordinary source windows; no threshold, supercritical exact-one,
 enhanced general q<1 crossed-DLR singleton or all-rectangle assembly follows.
 See [the subcritical planar assembly guide](SUBCRITICAL-PLANAR-ASSEMBLY.md).
+
+## Ordinary exact-one and cactus critical-endpoint source uniqueness
+
+`FK.CoarseBondSite` constructs exact outgoing two-bond blocks with independent
+BBR-site law `p²` and injects any infinite coarse cluster into an ordinary bond
+cluster. Peierls positivity therefore supplies actual positive ordinary root
+percolation and `criticalProb<1`, complemented by `1/4≤criticalProb`.
+Combined with zero-one existence and classical Burton–Keane, ordinary
+`GlobalExactlyOne` follows above the actual threshold, with count zero below and
+nonvacuous examples at concrete parameter classes. No identification of
+`criticalProb=1/2` or enhanced FK phase is asserted. See
+[the ordinary exact-one guide](ORDINARY-EXACT-ONE.md).
+
+`FK.CactusCriticalSourceUniqueness` uses the established exact cactus critical
+nonpercolation to obtain zero root percolation for every rate `≤pc0`, including
+equality. The all-parameter source theorem then yields the complete SourceFK
+singleton and every compatible source-DLR singleton whenever
+`upperRateNN ≤ pc0` (prime-rate for q<1), including a concrete q=1,p=pc0 instance.
+Above pc0, ordinary NonPercolating is null, so this is not an enhanced-window
+singleton: a new fibre/likelihood identity is still needed for that range. See
+[the cactus critical guide](CACTUS-CRITICAL-SOURCE-UNIQUENESS.md).

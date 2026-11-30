@@ -619,8 +619,16 @@ as `q=1/2,p=1/16`. It also identifies ordinary primal Bernoulli limits and
 their arbitrary-exterior free conditionals on the same grid. This is not an
 enhanced window, threshold result, or completed all-rectangle theorem.
 
-Current release check: **9,641 build jobs**, **5,169 audited declarations**, and
-**511 documented FK modules**.
+Two further results now close ordinary phase scopes rather than merely naming
+inputs: [ordinary exact-one above the actual threshold](results/fk-qcritical/docs/ORDINARY-EXACT-ONE.md),
+with zero count below, and [cactus source-FK and all-compatible source-DLR
+singleton through upperRateNN ≤ pc0](results/fk-qcritical/docs/CACTUS-CRITICAL-SOURCE-UNIQUENESS.md).
+The exact Bernoulli critical value is not asserted, and the enhanced cactus
+`pc0+δ'` uniqueness remains open because above `pc0` ordinary NonPercolating is
+null; a new fibre/likelihood argument is needed there.
+
+Current release check: **9,643 build jobs**, **5,199 audited declarations**, and
+**513 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
