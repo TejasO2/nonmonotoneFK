@@ -392,6 +392,11 @@ theorem whose name resembles a result in the paper.
 
 - [Sharp multi-shared-bank enhancement obstruction](docs/PARALLEL-MULTI-ENHANCEMENT-OBSTRUCTION.md): sole-open enhanced witness defeats eligible cutsets. Non-subsingleton A forces empty certificate and full lower law=base Bernoulli product, whereas normalized FK has open marginal>p for interior q<1,p. A subsingleton recovers strict singleton enhancement; no generic AG/no-go.
 
+- [Nonpivotal completion cannot alter stratum defects](docs/CLUSTER-COMPLETION-OBSTRUCTION.md): completing only already-connected edges is measurable/idempotent and preserves connectivity, regions, frontier masses and HasUnitStratumTotals. Completed literal upper is still nonpercolating common dominant in the explicit cactus gate but cannot repair the defective normalization. No source-DLR replacement or general uniqueness inference.
+- [Projective forest law and sharp tree phase](docs/FOREST-PROJECTIVE.md): exact eventual cylinder equality gives free prime-product source law on every acyclic vertex exhaustion and actual SourceFKMeasures membership. On Ultra.G, threshold p=q/(q+3) gives tabletop critical nonpercolation and positive above; for 0<q≤1 at/below threshold whole SourceFKMeasures equals that free forest law.
+- [High-primal translation ergodicity](docs/HIGH-PARAMETER-ERGODICITY.md): wandering coordinate shifts plus finite-modification-tail zero-one are ergodic on arbitrary BoxExhaustion without independence. Crossed-DLR singleton supplies tail triviality, proving ergodicity under every nonzero square translation of highPrimalStageLaw; cluster count is a.e.-constant but not identified. No all-source pc/Harris claim.
+- [Supercritical block-contact limits](docs/SUPERCRITICAL-BLOCK-LIMIT.md): cofinal common infinite contact blocks exactly exhaust infinite-cluster existence, so classes approach mass one. CommonExit continues those k+1 contacts to one exterior z∉S at any finite ambient schedule, exact identity and bad-block mass →0. Uses ordinary pc<p; no crossing or Harris result.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

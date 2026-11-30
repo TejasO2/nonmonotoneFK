@@ -2743,3 +2743,74 @@ a subsingleton A recovers the singleton formula and positive certificate
 whenever p<p'<1. The negative statement therefore identifies the precise
 absence of eligible cutsets, not a general failure of essential enhancement.
 See [the multi-enhancement obstruction guide](PARALLEL-MULTI-ENHANCEMENT-OBSTRUCTION.md).
+
+
+## Cluster completion preserves but does not repair the cactus defect
+
+`FK.ClusterCompletionObstruction` opens an edge exactly when its endpoints
+were already openly connected. Actual countable graph measurable
+`OpenConnected` gives idempotent stochastic strengthening; completed paths
+can always be replaced by already-existing paths, so connectivity remains
+unchanged. Regions, closed frontier, global nonpercolation, actual stratum
+masses and every term/total sum therefore stay the same.
+
+The pushforward preserves order against the same lower law and retains
+nonpercolation. It also preserves exact unit-total truth (and failure). A
+two-edge triangle really does become all-open though no component merges, so
+this is a nontrivial law change whose invariants are precisely identified. On
+the explicit enhanced interval, completion is a genuine nonpercolating common
+dominant of every SourceFK member, but still cannot satisfy normalization. No
+new source-DLR/convention membership is generated. See
+[the cluster-completion guide](CLUSTER-COMPLETION-OBSTRUCTION.md).
+
+## Exact projective free-forest law and source uniqueness on a sharp tree
+
+`FK.ForestProjective` uses genuine finite free-forest normalization to prove
+eventual **literal cylinder equality** with the homogeneous prime product on
+every labelled-forest exhaustion. On every acyclic locally finite simple
+graph, any vertex exhaustion yields its real free SourceFKLimit and therefore
+actual SourceFKMeasures membership for all interior q,p.
+
+On Ultra.G, exact algebra identifies $p=q/(q+3)$ with $p'=1/4$. The same free
+law is nonpercolating at/below including equality and has positive percolating
+mass above. For $0<q\le1$ at/below, ordinary upper nonpercolation is already
+proved, and classical source uniqueness gives the entire `SourceFKMeasures`
+equal to this constructively witnessed free law. Above threshold/nonclassical
+graphs there is no such claim. This is not a general Harris/Kesten or AG
+inference. See [the forest projective guide](FOREST-PROJECTIVE.md).
+
+## Ergodic selected high-primal law via a general wandering-tail engine
+
+`FK.HighParameterErgodicity` proves on any BoxExhaustion: measure-preserving
+wandering coordinate permutation plus zero-one finite-modification tail =>
+Ergodic, with no independence assumption. Invariant-event cylinder errors
+are summable geometrically; shifted supports avoid every finite exhaustion,
+first Borel--Cantelli gives eventual agreement, and the resulting limsup is
+tail-measurable and a.e. equal to the invariant event.
+
+Singleton DLR yields extremality and actual tail zero-one; configuration
+permutation and cfgDual transport it correctly. Crossed dual singleton uses
+this to zeroize tail ambiguity for the selected law. Previously proved
+translation measure preservation and nonzero-lattice wandering prove ergodicity
+under every nonzero translation, not merely stationarity. A full ℕ∞ cluster
+count is a.e.-constant, but its value need not be zero/finite/one as far as the
+new theorem shows. No arbitrary-source ergodicity, tail agreement or
+threshold/dlr-main-theorem inference is made. See
+[the high-parameter ergodicity guide](HIGH-PARAMETER-ERGODICITY.md).
+
+## Common contact and common-exit blocks converge to mass one
+
+`FK.SupercriticalBlockLimit` proves that, as $s_n$ exhausts vertices, the
+CommonInfiniteContacts(s_n,k) represent exactly the existence of an infinite
+open cluster at any k. Infinite root clusters have cardinal-k subsets and
+cofinality places each fixed subset in s_n eventually. Full existence mass
+therefore gives block mass→1 in ENNReal and real forms. Continuity from below,
+not independence or FKG, is used.
+
+BlockClusterCertificate(s,S,k) adds one ordinary z outside finite S so that
+all k+1 contacts have an open route to z in the same global cluster. It equals
+CommonInfiniteContacts(s,k+1) exactly, by transitivity at r. Mass also tends
+to one and complementary real mass to zero for arbitrary finite ambient
+blocks S_n. Ordinary criticalProb<p uses ReferenceBaseline; actual centered
+squareWindow cofinality is computed. These are not crossing RSW or critical pc
+statements. See [the block limit guide](SUPERCRITICAL-BLOCK-LIMIT.md).

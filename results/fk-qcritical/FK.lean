@@ -562,3 +562,7 @@ import FK.FirstCrossingHeight
 import FK.TranslatedHighParameter
 import FK.DetourFreeSourceLimits
 import FK.ParallelMultiEnhancementObstruction
+import FK.ClusterCompletionObstruction
+import FK.ForestProjective
+import FK.HighParameterErgodicity
+import FK.SupercriticalBlockLimit

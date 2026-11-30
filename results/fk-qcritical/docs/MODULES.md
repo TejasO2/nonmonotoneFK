@@ -711,6 +711,14 @@ order. Read the actual imports when editing.
 
 | `ParallelMultiEnhancementObstruction` | Sole-open enhanced connection witness defeats cutsets forced to avoid enhanced labels. On actual parallel bank, distinct e,a in A force certificate event empty, probability and lower cutset weight zero and the entire lower law base product. Genuine normalized FK marginal>p for interior q<1,p. A subsingleton recovers the positive singleton certificate formula; finite obstruction only. |
 
+| `ClusterCompletionObstruction` | Nonpivotal completion edge iff its endpoints already openly connected is measurable/idempotent strengthening preserving all OpenConnected, regions, closed frontiers, stratum terms, totals and nonpercolation. Completed upper is still common nonpercolating dominant on explicit cactus gate and yet fails unit totals. No source DLR replacement/uniqueness by saturation. |
+
+| `ForestProjective` | Any free-labelled-forest exhaustion has eventual exact cylinder equality, hence actual free prime law, and every acyclic induced vertex exhaustion has this SourceFKLimit and SourceFKMeasures membership. On Ultra.G p=q/(q+3) iff p'=1/4: nonpercolating at/below including equality, positive above; source singleton for 0<q≤1 in same range. Models confined to forests and tree phase specificity. |
+
+| `HighParameterErgodicity` | General wandering coordinate shift + finite-modification tail zero-one gives ergodicity on any BoxExhaustion via cylinder approximants, Borel–Cantelli and tail limsup (no independence). Crossed-DLR singleton supplies tail triviality, transport via config and cfgDual. Consequently selected highPrimalStageLaw is ergodic under each nonzero square translation and has a.e. constant but UNIDENTIFIED full cluster count. Not all source laws or new pc. |
+
+| `SupercriticalBlockLimit` | CommonInfiniteContacts(s_n,k) unions exactly HasInfiniteCluster with monotone cofinal vertex cover, giving measure/real masses→1 whenever existence has full mass. BlockClusterCertificate adds one common exterior z outside arbitrary finite S and equals contacts(k+1). Ordinary criticalProb<p supplies target at actual centered square windows; no crossings/critical shift or new pc. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -944,8 +944,18 @@ base at interior parameters, while the subsingleton mechanism retains positive
 improvement. It is a cutset failure only, not evidence against general
 essential enhancement.
 
-Current release check: **9,699 build jobs**, **5,988 audited declarations**, and
-**569 documented FK modules**.
+Four new packages analyze [cluster completion](results/fk-qcritical/docs/CLUSTER-COMPLETION-OBSTRUCTION.md),
+[forest projective laws](results/fk-qcritical/docs/FOREST-PROJECTIVE.md),
+[high-parameter ergodicity](results/fk-qcritical/docs/HIGH-PARAMETER-ERGODICITY.md),
+and [supercritical block contacts](results/fk-qcritical/docs/SUPERCRITICAL-BLOCK-LIMIT.md).
+Completion preserves rather than repairs the cactus normalization defect. The
+forest projective law has a sharp tree phase. The high-primal law is ergodic
+under every nonzero translation, with a still-unidentified cluster-count
+constant. Block common-contact/exit probabilities tend to one above the
+ordinary critical point, not at a computed critical value.
+
+Current release check: **9,703 build jobs**, **6,076 audited declarations**, and
+**573 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
