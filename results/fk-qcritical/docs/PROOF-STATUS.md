@@ -2517,3 +2517,33 @@ stage-one edge bottomEdge $(-2,0)$ proves this exhaustion differs from the
 original. This does not cover arbitrary isometries/aspects, canonical source
 families, enhanced windows or Harris/Kesten. See
 [the translated-wide guide](TRANSLATED-WIDE-GEOMETRY.md).
+
+
+## Literal enhanced cactus unit totals are false at the explicit interval
+
+`FK.CactusMidpointDefect` first constructs an actual coherent source
+exterior-component convention through the nested free DLR identity. Its
+members therefore have genuine canonical finite-region specifications, with
+no almost-everywhere substitution of constant-free partitions. A midpoint has
+exactly its two auxiliary spokes as external frontier.
+
+On each one-spoke box, finite insertion tolerance and the alternate two-edge
+path give positive off-edge connection mass. Under $q<1$, this forces
+$\mu(\text{right closed})>1-p'$. If the right spoke is closed, there is no
+off-left path from the midpoint, so exact FK conditioning yields
+$\mu(\text{both closed})=(1-p')\mu(\text{right closed})>(1-p')^2$. This is
+computed from true FK conditional laws, not assumed independence.
+
+The literal enhanced product realizes exactly $(1-p')^2$ on the same frontier.
+At the singleton base, the upper stratum term is consequently strictly less
+than every canonical DLR term. Termwise stochastic comparison and unique
+sum-one DLR totals prove that the upper total is strictly below one. The
+interval wrapper obtains a true source weak-limit member and discharges its
+dominance, nonpercolation and source-DLR conditions from the public gate.
+
+The new result settles a previously unproved branch negatively: the
+cactus-enhancement literal unit-total hypothesis is impossible for every
+original $p$ in $[43/357,21501/178499]$ at $q=1/2$. It is not a counterexample
+to source uniqueness, general Theorem 5.1, or another upper replacement. Any
+future enhanced singleton needs an alternative common upper or valid defect
+cancellation/selection. See [the midpoint-defect guide](CACTUS-MIDPOINT-DEFECT.md).

@@ -689,6 +689,8 @@ order. Read the actual imports when editing.
 
 | `TranslatedWideGeometry` | Exact arbitrary-exterior finite-box conditional FK transport through a global edge equivalence, with transported weak limits and fixed-translated wide singleton rather than silent invariance. Explicit quarter turn R(x,y)=(1-y,x) preserves square-stage carriers/normalized free FK and hence highPrimalStageLaw. A distinct aspect-reversed wide exhaustion therefore has full-convergence/nonempty singleton to same law. Not arbitrary aspect/source or pc=1/2. |
 
+| `CactusMidpointDefect` | Constructs canonical exterior-component free SourceConvention from nested free DLR, and computes exact one-spoke conditional/joint masses on triangle cactus. Any canonical DLR/finite-region law dominated by literal upper has midpoint stratum strictly larger; singleton upper mass=(1-p')² and its full sum<1 throughout explicit q=1/2 interval. Refutes literal unit-total route, not source uniqueness. No alternative dominant or general Thm5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

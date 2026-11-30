@@ -69,6 +69,11 @@ membership in geometric source-DLR classes.
 
 ## What remains open
 
+The subsequent [midpoint-defect theorem](CACTUS-MIDPOINT-DEFECT.md) proves that
+this literal upper dominant cannot have unit stratum totals anywhere in the
+above interval. This does not supply source nonuniqueness. Source uniqueness
+still requires a different argument or dominant.
+
 This is a finite-device comparison applied to a particular infinite cactus. No
 literal unit-stratum-total identity is supplied, so the package does not infer
 source uniqueness. It also does not assert an arbitrary-dominant uniqueness

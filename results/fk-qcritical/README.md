@@ -375,6 +375,8 @@ theorem whose name resembles a result in the paper.
 - [Disjoint state-dependent devices](docs/DISJOINT-PARALLEL-STATE-DEPENDENT.md): arbitrary finite sigma-disjoint parallel-pair families have exact own-auxiliary certificates, true modified-jump invariance and normalized FK product factorization. Joint lower mass (5/9)^|C| remains strictly below FK (4/7)^|C| at half on nonempty C. No infinite/coupled-device or lower=FK claim.
 - [Translated/aspect-reversed free limits](docs/TRANSLATED-WIDE-GEOMETRY.md): exact arbitrary-exterior law transport gives translated wide singleton with explicitly pushforward law. Fixed R(x,y)=(1-y,x) preserves square-stage free FK and highPrimalStageLaw, hence a distinct aspect-reversed wide exhaustion converges to the same law. No arbitrary isometry/source uniqueness.
 
+- [Strict cactus midpoint defect](docs/CACTUS-MIDPOINT-DEFECT.md): coherent external-component free convention, exact FK spoke conditionals and insertion tolerance make both-closed mass strictly above (1-p')². Literal upper singleton-frontier mass is exactly (1-p')², so its full stratum sum is <1 throughout the explicit q=1/2 window. Literal unit-total route refuted, not source nonuniqueness.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

@@ -887,8 +887,17 @@ fixed quarter-turn wide exhaustion with the same high limit. Translations
 remain explicitly pushforwards; arbitrary isometry/source uniqueness is not
 asserted.
 
-Current release check: **9,688 build jobs**, **5,837 audited declarations**, and
-**558 documented FK modules**.
+The [cactus midpoint-defect theorem](results/fk-qcritical/docs/CACTUS-MIDPOINT-DEFECT.md)
+proves that the literal enhanced upper common dominant does **not** have unit
+stratum totals anywhere in the explicit enhanced interval. A true canonical
+DLR law has both spokes closed with mass exceeding $(1-p')^2$, while the
+independent upper product has exactly $(1-p')^2$. One strict term makes the
+whole upper series less than one. This invalidates that literal
+normalization route without providing source nonuniqueness or a replacement
+uniqueness proof.
+
+Current release check: **9,689 build jobs**, **5,849 audited declarations**, and
+**559 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

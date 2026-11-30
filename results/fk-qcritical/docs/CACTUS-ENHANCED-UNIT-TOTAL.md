@@ -2,6 +2,13 @@
 
 Public module: `FK.CactusEnhancedUnitTotal`.
 
+A later [midpoint-defect theorem](CACTUS-MIDPOINT-DEFECT.md) proves that the
+literal upper dominant in the explicit $q=1/2$ enhanced interval has strictly
+sub-unit stratum totals. The generic sufficient reduction still holds, but its
+positive-window *hypothesis* is false at that concrete interval; source
+uniqueness is not thereby refuted either. See the new guide before treating
+the remaining positive-rate identity as still available at that interval.
+
 This is a checked **sufficient reduction**, not the still-missing positive-rate
 $q<1$ enhanced singleton. It isolates the exact likelihood identity needed for
 the literal enhanced dominant and proves two genuinely nonvacuous endpoint
