@@ -539,7 +539,9 @@ Two further checked packages added the [cofinal exterior assembly](results/fk-qc
 and [constructed disjoint trifurcation clumps](results/fk-qcritical/docs/DISJOINT-TRIFURCATION-CLUMPS.md).
 The subsequent [rectangular orientation obstruction](results/fk-qcritical/docs/RECTANGLE-ROTATION-OBSTRUCTION.md)
 proves the first package's exact incidence premises inconsistent, so its Global
-AtMostOne implication is vacuous and an orientation repair is required. The
+AtMostOne implication is vacuous. A later [signed coverage adapter](results/fk-qcritical/docs/SIGNED-RECTANGLE-COVERAGE.md)
+proves the required whole-grid exterior-avoiding coverage condition, but the
+compatible rotation and signed split-window assemblies are still missing. The
 second genuinely constructs fixed connected clumps, sparse disjoint translates
 and finite arm data. The subsequent [fixed-clump Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
 now proves three-cluster exclusion for translation-invariant probability
@@ -566,8 +568,8 @@ construct a global `BoxExhaustion` and transport free-primal/exterior-wired-dual
 conditional weak limits at the exact dual parameter. This is genuine external
 convergence, not arbitrary-convention projectivity or supplied dual uniqueness.
 
-Current release check: **9,627 build jobs**, **4,940 audited declarations**, and
-**497 documented FK modules**.
+Current release check: **9,628 build jobs**, **4,953 audited declarations**, and
+**498 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

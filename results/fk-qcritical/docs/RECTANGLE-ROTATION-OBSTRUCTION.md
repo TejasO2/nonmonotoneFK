@@ -42,4 +42,6 @@ compatible `rotation/face` construction and coverage proof. This module does
 not implement that repair. Any new oriented interface still requires actual
 all-rectangle rotation data, nonempty strict interiors and cofinality; it is
 not enough to rename a `CellularSphere` or reuse the unrelated square/domino
-examples.
+examples. The subsequent [signed coverage adapter](SIGNED-RECTANGLE-COVERAGE.md)
+now proves the whole-grid coverage condition from that side convention. The
+compatible rotation/family and signed split/sealed assembly are still missing.

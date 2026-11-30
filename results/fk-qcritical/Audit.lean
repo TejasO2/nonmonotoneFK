@@ -5125,3 +5125,16 @@ import FK.ExteriorMarkov
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.isFKLimit_map_cfgDual_stage
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.eq_map_of_unique_dual_stage_generalExterior
 #print axioms FK.PlaneTopology.GridRectangleDualLimit.eq_map_of_unique_dualFamily_stage_generalExterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.dualSide
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.signedDualSource
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.signedDualTarget
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.nominatedExterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.signedSource_eq_exterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.signedTarget_eq_exterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.coverage_witness_of_joins
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.strict_coordinates_of_avoids_exterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.concreteSource_eq_none_of_exterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.concreteTarget_eq_none_of_exterior
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.avoids_exterior_of_strict_coordinates
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.exists_exteriorAvoiding_vertex_of_one_le
+#print axioms FK.PlaneTopology.SignedRectangleCoverage.exteriorAvoidingCoverage_of_signed_faces

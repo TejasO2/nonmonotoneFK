@@ -453,6 +453,7 @@ import FK.ArbitraryGridTranslation
 import FK.GridSquareCellRepair
 import FK.GridSquareSplitWindow
 import FK.GridDualExteriorAssembly
+import FK.SignedRectangleCoverage
 import FK.RectangleRotationObstruction
 import FK.DominoAssembly
 import FK.CombEncounter

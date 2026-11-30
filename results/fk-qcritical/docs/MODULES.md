@@ -590,6 +590,8 @@ order. Read the actual imports when editing.
 | `CactusSourceWindow` | Upper-law zero-window from actual global cactus deactivation plus true canonical device/Proposition 4.2 domination, yielding global and root-uniform nonpercolation for every interior cactus source weak limit. Not all source DLR laws, uniqueness, general FK phase or q>=1. |
 | `StageDualLimits` | Injective global rectangular labels and actual BoxExhaustion, exact free-primal/exterior-wired finite duality at dualParameter, arbitrary-exterior conditional weak-limit transport and dual-uniqueness identification. Not law projectivity, arbitrary boundary conventions or supplied dual uniqueness. |
 
+| `SignedRectangleCoverage` | Edge-type-signed dual side/source/target, exact strict-interior/exterior-dart characterization and four-direction actual whole-grid coverage for compatible rotation data. Nonvacuous at m,n≥1 but does not construct signed rotations, split assembly, dual nonpercolation or uniqueness. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

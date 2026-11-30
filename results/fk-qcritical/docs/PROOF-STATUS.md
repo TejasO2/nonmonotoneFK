@@ -1427,3 +1427,16 @@ dual exhaustion does identify the primal limit, but is retained as an input.
 The source does not assert finite-law projectivity, arbitrary boundary
 conventions, strong dual uniqueness or Theorem 1.11. See
 [the stage dual-limit guide](STAGE-DUAL-LIMITS.md).
+
+## Signed planar coverage adapter
+
+`FK.SignedRectangleCoverage` implements the edge-type-dependent orientation
+suggested by the rectangular obstruction: horizontal dual source/target use
+`false/true`, vertical uses `true/false`. It proves the exact equivalence
+between avoiding the nominated exterior and strict local coordinates, then
+covers every whole-grid neighbour of such a vertex by a literal local edge
+with the correct subtype label. Coverage is nonvacuous at `m,n≥1` for supplied
+compatible data, but the signed rotation/face family is not constructed. A
+signed split-window/saturation/sealed assembly and actual dual nonpercolation
+remain open, so this is not `GlobalAtMostOne` or Theorem 1.11. See
+[the signed coverage guide](SIGNED-RECTANGLE-COVERAGE.md).

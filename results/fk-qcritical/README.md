@@ -289,6 +289,8 @@ theorem whose name resembles a result in the paper.
 - [Actual cactus source weak-limit window](docs/CACTUS-SOURCE-WINDOW.md): global and root-uniform nonpercolation for every interior cactus source weak limit through the exact device/deactivation/upperLaw match. No all-DLR or general FK phase claim.
 - [External rectangular dual limits](docs/STAGE-DUAL-LIMITS.md): actual global box exhaustion, exact free/exterior-wired finite duality and arbitrary-exterior weak-limit transport at dualParameter. Projectivity and strong dual uniqueness are not supplied.
 
+- [Signed rectangular coverage](docs/SIGNED-RECTANGLE-COVERAGE.md): edge-type-oriented source/target darts, exact strict-interior/exterior characterization and real four-direction coverage for compatible rotation data. Signed rotations and sealed/cofinal assembly remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
