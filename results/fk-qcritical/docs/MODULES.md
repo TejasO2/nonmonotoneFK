@@ -799,6 +799,8 @@ order. Read the actual imports when editing.
 
 | `PcSquareSixExponent` | Fills all residue distances from six-block bound: Arm_n≤4p*r^floor((n-1)/6), then ordinary exponential Kρ^n with ρ=(543p^6)^(1/6), K=max(1,4p/r). Diamond-level point-to-point paths yield Kρ^|x| and finite χ≤K(∑z ρ^|z|)^2. Every source-FK law under 543*upperRate^6<1 inherits via upper domination/q=1, no new DLR singleton. |
 
+| `RepeatedOpenProjective` | One fixed Base×LeftInfinite probability law with independentPi of symmetric normalized one-edge pairs has exact stageTransport marginal repeatedMixedLaw for every n via true FK factorization. Full anyOpen gated left interchange is measure preserving; prefix residual (1/9)^n/null intersection/full anyOpen and convergence. Infinite LEFT candidate laws equal; no exterior/DLR/tail/source uniqueness or Theorem 5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

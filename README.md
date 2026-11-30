@@ -1038,8 +1038,10 @@ A genuine longer-block refinement now follows in [PcSquareEight](results/fk-qcri
 
 The next analytic extension, [PcSquareSixExponent](results/fk-qcritical/docs/PC-SQUARE-SIX-EXPONENT.md), fills all residue classes of the six-block estimate and proves an ordinary sixth-root exponential bound with explicit prefactor. Graph-distance/diamond-level containment produces point-to-point exponential decay and finite susceptibility bounded by the product of two integer geometric series. The same statements hold for every actual source-FK law in the strict six-block upper-rate window, using the literal upper comparison and exact $q=1$ identification without introducing new source uniqueness.
 
-Current release check: **9,745 build jobs**, **6,643 audited declarations**, and
-**613 documented FK modules**.
+The final package in this batch, [RepeatedOpenProjective](results/fk-qcritical/docs/REPEATED-OPEN-PROJECTIVE.md), realizes every normalized repeated FK stage as an exact marginal of one infinite-coordinate measure, proved by independent product splitting and normalized FK factorization. Its gated left interchange preserves the full mixed joint law. The prefix residual is exactly $(1/9)^n$, so residuals vanish on that same fixed measure; the global any-open event has mass one, and the two infinite candidate-LEFT laws are proved equal. The right boundary conventions are not identified, and no infinite-volume DLR, source singleton, tail agreement or Theorem 5.1 conclusion follows.
+
+Current release check: **9,746 build jobs**, **6,650 audited declarations**, and
+**614 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

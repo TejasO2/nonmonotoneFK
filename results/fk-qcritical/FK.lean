@@ -608,3 +608,4 @@ import FK.ApproximateStoppedMixture
 import FK.AlternatingFixedPoint
 import FK.PcSquareEight
 import FK.PcSquareSixExponent
+import FK.RepeatedOpenProjective

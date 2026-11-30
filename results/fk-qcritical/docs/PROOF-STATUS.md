@@ -3517,3 +3517,23 @@ these pointwise and aggregate conclusions via the literal upper comparison for
 q≠1 and the exact Bernoulli identification q=1. No new source singleton, sharp pc,
 correlation length, enhanced/RSW or main paper result is added. See
 [the exponent guide](PC-SQUARE-SIX-EXPONENT.md).
+
+
+## Fixed-space projective realization of repeated FK regions
+
+`FK.RepeatedOpenProjective` constructs one probability measure on
+Base×LeftInfinite: baseLaw carries the exact shared latent exterior conventions
+and independentPi supplies symmetric normalized free one-edge pairs. Independent
+splitting and cross-reassociation plus actual fkPMF factorization prove every
+finite repeatedMixedLaw n is an exact marginal of this law, not a model merely
+defined by comparisons.
+
+The infinite left interchange is measure preserving, including gated anyOpen:
+dominant openness is invariant and the right block stays fixed. Prefix residuals
+are exactly (1/9)^n, antitone, null in intersection and convergent on the same point.
+AnyOpen has full mass. Outside AnyOpen the two candidates coincide pointwise;
+inside it the proved gated swap identifies left candidate cylinders, yielding
+actual equality of two infinite LEFT pushforward laws. The right boundary
+conventions are unchanged and no fixed/global pointwise interchange simulation,
+infinite-volume DLR, exterior/tail equality, source singleton or Theorem 5.1 is
+inferred. See [the projective realization guide](REPEATED-OPEN-PROJECTIVE.md).

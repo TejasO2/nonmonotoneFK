@@ -56,3 +56,14 @@ and the two exterior conventions are not made equal. There is no infinite-volume
 FK/DLR law, Theorem 5.1, RSW or phase-window result. The next gap is a fixed-space
 realization or random regions that also enclose the distinguishing supports.
 See [the exact singleton residual](OPEN-REGION.md).
+
+## Fixed common-space realization supplied
+
+The follow-up [RepeatedOpenProjective](REPEATED-OPEN-PROJECTIVE.md) realizes
+every normalized repeated stage as an exact marginal of one infinite-coordinate
+measure via explicit FK factorization. It therefore discharges the central
+“growing graph types rather than fixed common space” limitation above for this
+coupling. Prefix residuals have the same $(1/9)^n$ mass on that measure and a gated
+global interchange yields equality of candidate LEFT laws. Exterior conventions,
+infinite-volume DLR, general stopped/uniqueness assembly and Theorem 5.1 remain
+outside scope.

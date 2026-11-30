@@ -463,6 +463,8 @@ theorem whose name resembles a result in the paper.
 
 - [Six-block exponential decay and finite susceptibility](docs/PC-SQUARE-SIX-EXPONENT.md): all residue classes get Kρ^n with r=543p^6, ρ=r^(1/6) and K=max(1,4p/r). Point-to-point ∈ diamond arms gives Kρ^|x|, finite χ≤K(∑z ρ^|z|)^2. Every actual source-FK law at 543*upperRate^6<1 inherits the same decay/summability by upper domination, not new DLR uniqueness.
 
+- [Repeated FK regions on a fixed probability space](docs/REPEATED-OPEN-PROJECTIVE.md): actual independentPi common measure has every repeatedMixedLaw stage as exact marginal via normalized FK gluing. Gated anyOpen interchange is measure preserving, residual (1/9)^n converges, and infinite candidate-LEFT pushforwards are equal even at all-closed complement handled separately. No exterior-DLR/tail identity, new source singleton or Theorem 5.1.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
