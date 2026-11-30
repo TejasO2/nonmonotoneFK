@@ -572,6 +572,8 @@ order. Read the actual imports when editing.
 
 | `CactusDeactivationShift` | Actual root/global `DeactivationShift` on the explicit Husimi triangle cactus at exact `pc0`, using the two-rate penalty recursion and a proved direct-bond profile majorant. No cactus pivot surgery, general AG, source-device matching or FK phase claim. |
 
+| `SparseTileAssembly` | Marked-only simultaneous multi-clump contraction, actual first-exit square-boundary terminals and sparse-tile count `markedCount ≤ 8*tileBound+12` from an explicit finite clump certificate, feeding established C=8,D=12 Følner corollaries. Certificate/global clump packaging remains unconstructed; not unconditional Burton–Keane. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

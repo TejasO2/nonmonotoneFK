@@ -1306,3 +1306,20 @@ percolation. This uses no bounded-radius cactus pivot surgery and assumes no
 source device package matching `D.Scycle` to the direct bonds, source-FK window,
 general quasi-transitive essential enhancement or main theorem follows. See
 [the cactus deactivation guide](CACTUS-DEACTIVATION-SHIFT.md).
+
+## Sparse-tile simultaneous counting and its remaining clump certificate
+
+`FK.SparseTileAssembly` strengthens terminal-forest counting to injectivity on
+marked indices only and contracts all disjoint open-preconnected clumps
+simultaneously. Representative-class injectivity follows from disjointness;
+paths through other clumps are handled by the actual `MultiClump` lift. Separate
+first-exit theorems truncate real infinite incidence-avoiding arms at
+`squareBoundary`, retaining terminals outside the clump and all three separated
+ambient connections. An explicit `SparseTileClumpCertificate` at radius
+`tileBound+1` then gives the actual tile count by the square boundary and by
+$8\,\mathrm{tileBound}+12$, including the previously problematic `n=0` scale.
+The existing Følner corollaries consume this with `C=8,D=12`. The certificate
+has no probability or positive-mass premise, but is not constructed: pairwise-
+disjoint finite clumps, arm terminals and global-to-finite packaging remain as
+genuine geometric inputs. Thus the new theorem is not unconditional Burton–Keane
+or `GlobalAtMostOne`. See [the sparse-tile guide](SPARSE-TILE-ASSEMBLY.md).

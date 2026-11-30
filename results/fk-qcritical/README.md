@@ -275,6 +275,8 @@ theorem whose name resembles a result in the paper.
 
 - [Actual cactus deactivation](docs/CACTUS-DEACTIVATION-SHIFT.md): exact `criticalProb = pc0` and direct-bond `DeactivationShift` for fixed roots and global percolation via the proved two-rate penalty majorant. Model-specific; no source-device matching, general AG or FK phase claim.
 
+- [Sparse-tile affine counting](docs/SPARSE-TILE-ASSEMBLY.md): simultaneous disjoint-clump contraction, genuine first-exit boundary terminals and `markedCount ≤ 8*tileBound+12` from an explicit finite clump/arm certificate. The certificate remains unconstructed; no unconditional Burton–Keane claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

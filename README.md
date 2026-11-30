@@ -521,8 +521,14 @@ cactus's exact ordinary critical value, using its two-rate branching penalty
 window rather than pivot surgery. Matching the direct-bond family to a source
 device package and obtaining an FK/source phase remain separate open steps.
 
-Current release check: **9,616 build jobs**, **4,780 audited declarations**, and
-**486 documented FK modules**.
+The [sparse-tile assembly](results/fk-qcritical/docs/SPARSE-TILE-ASSEMBLY.md)
+now proves simultaneous marked-clump contraction, real first-exit square-
+boundary terminals and the affine count `markedCount ≤ 8 * tileBound + 12`
+from one explicit finite clump certificate. The certificate and its global-to-
+finite clump packaging are still missing, so Burton–Keane is not yet proved.
+
+Current release check: **9,617 build jobs**, **4,798 audited declarations**, and
+**487 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
