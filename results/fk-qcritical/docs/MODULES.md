@@ -723,6 +723,8 @@ order. Read the actual imports when editing.
 
 | `FirstCrossingContour` | Projection dichotomy first successor height constructs a top dart aligned with predecessor left-reach cut. Lifted collapsed cut gives actual closed-cell dual path with start exterior row remembered and dualEnd=dualLo of the top dart; top-to-top arcs allowed. Rightmost attachment column yields unique disjoint refined strata, exact first-height sum, finite supports, resampling. Reflection reconstructed, no lowest-contour/pathwise equivariance/RSW. |
 
+| `BBRSourceObstruction` | Actual normalized BBR cell overlay probability law has positive global percolation mass whenever BBR theta bridgeAtOrigin>0, uniformly in base profile. For 0<q<1 at p'<pc, all SourceFKMeasures are zero global percolating via existing upper domination => overlay is outside full source family and NO source member stochastically dominates it. Sync wrapper nonempty source too. Comparison-level obstruction, not FK phase/pc/no go other parameters. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

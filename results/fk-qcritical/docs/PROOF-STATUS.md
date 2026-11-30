@@ -2867,3 +2867,25 @@ off-support product—again not random-region conditional independence.
 Reflection regenerates the principle but is not called pathwise equivariance.
 A concrete `topTwoOnly` case is provided. No RSW/Harris/Kesten/pc/DLR
 conclusion is made. See [the attached-contour guide](FIRST-CROSSING-CONTOUR.md).
+
+
+## Full-source exclusion and directed comparison obstruction for BBR overlay
+
+`FK.BBRSourceObstruction` uses the upstream nonpercolation of exact upper
+Bernoulli p' to force zero GLOBAL percolation for every actual SourceFKMeasures
+member when 0<q<1, 0<p<1 and p'<criticalProb. The ordinary stochastic transfer does not require uniqueness or tail
+agreement.
+
+Independently, total-mass-one bbrEnhancedBondLaw has positive GLOBAL
+percolation mass whenever genuine BBR theta at bridgeAtOrigin is positive,
+because BBR root-event positivity transmits through inclusion. Positive
+overlay therefore is NOT source FK at the same parameters. More strongly, an actual source-FK law cannot dominate the overlay on
+increasing events: stochastic order would force positive percolation mass
+below a measure-zero source member, a contradiction.
+
+The synchronized interval has nonvanishing source weak-limit existence and
+exact-prime base profile positivity simultaneously, excluding its own overlay
+and all corresponding dominations. This makes normalized BBR distinctiveness a
+mechanism membership/comparison result, not a proof that no mechanism can
+produce enhanced FK percolation elsewhere. See
+[the BBR source obstruction guide](BBR-SOURCE-OBSTRUCTION.md).

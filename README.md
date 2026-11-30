@@ -970,8 +970,16 @@ exact mass sums and off-support factorization. Reflection is reconstructed
 without a false pathwise-equivariance claim. Standard lowest-crossing/RSW
 remains open.
 
-Current release check: **9,705 build jobs**, **6,121 audited declarations**, and
-**575 documented FK modules**.
+A [source-family BBR obstruction](results/fk-qcritical/docs/BBR-SOURCE-OBSTRUCTION.md)
+now separates percolation classes, not just formulas: all actual source-FK laws
+have zero global percolation when $p'<p_c$, but positive BBR activation forces
+mass $>0$ for its cell overlay. That overlay is excluded from the source family
+and no source member can stochastically dominate it. A synchronized window
+retains genuine source existence and base-profile positivity; it does not
+construct an FK enhancement or identity.
+
+Current release check: **9,706 build jobs**, **6,128 audited declarations**, and
+**576 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -401,6 +401,8 @@ theorem whose name resembles a result in the paper.
 
 - [Attached first-crossing contours](docs/FIRST-CROSSING-CONTOUR.md): projection forces a top dart over predecessor cut, with genuine closed-cell dual path ending at exact dualLo. Remembered start row supports top-to-top without false bottom-to-top assertion. Rightmost attachment column produces unique refined strata/sum/resampling. No standard lowest-contour, conditional path independence or RSW proof.
 
+- [Full-source BBR overlay and domination obstruction](docs/BBR-SOURCE-OBSTRUCTION.md): when p'<actual pc, all actual SourceFKMeasures have zero percolation mass, while positive BBR theta gives normalized cell-overlay positive global percolation uniformly in base profile. Overlay is outside full source family and cannot be dominated by any source member. Sync nonempty wrapper included, but no enhanced/source-threshold construction.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
