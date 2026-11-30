@@ -3420,3 +3420,21 @@ At q=1/2,p=7/33, prime is 7/20. The six-block mass 0.998178234375 is below one
 while 75*prime^4 fails, establishing a new full-source singleton example. This
 is not an evaluated connective constant, endpoint, pc=1/2, DLR or main-theorem
 claim. See [the six-block guide](PC-SQUARE-SIX.md).
+
+
+## Exact dual preimage determines a high singleton condition
+
+`FK.HighSourceDualPreimage` strengthens the above selected identification into a
+complete inverse-image computation. For any arbitrary high-side law whose
+actual dual belongs to the low-primal source family, applying the low forward
+identification twice and using translation injectivity forces it to be the
+selected high law. The selected crossed law gives the reverse witness. Hence the
+whole dual preimage is exactly {highPrimalStageLaw}, not merely its intersection
+with source laws.
+
+Intersecting with the high source family gives a genuine dual-compatible
+singleton. Unrestricted high-family uniqueness is then equivalent to the precise
+missing condition that every high source law has actual dual in the low source
+family. That clause is still unresolved, and no arbitrary-high tail agreement or
+bounded-rectangle transport is asserted. See
+[the dual preimage guide](HIGH-SOURCE-DUAL-PREIMAGE.md).

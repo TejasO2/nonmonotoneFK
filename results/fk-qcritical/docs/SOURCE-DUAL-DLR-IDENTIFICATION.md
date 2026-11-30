@@ -58,3 +58,13 @@ $p_c=1/2$. The exact-one phase retains both the first-moment and stated Peierls
 inequalities.
 See the preceding [dual-phase window](SOURCE-DUAL-EXACT-WINDOW.md) and
 [reverse planar geometry](DUAL-GLOBAL-UNIQUENESS.md).
+
+## Exact reverse image and high singleton condition
+
+The follow-up [HighSourceDualPreimage](HIGH-SOURCE-DUAL-PREIMAGE.md) shows that
+the full inverse image of the low-primal source family under the actual dual
+map is precisely `{highPrimalStageLaw}`, even over arbitrary probability
+measures. The diagonal translation's injectivity is decisive. Dual-compatible
+high sources are therefore a singleton, while unrestricted high uniqueness is
+equivalent to the still-missing assertion that every high-source dual lies in
+the low-primal source family.

@@ -785,6 +785,8 @@ order. Read the actual imports when editing.
 | `PcSquareSixCodes` | Independent 16 two-step-prefix and direction-specific 256-suffix kernel computations give exactly 543 admissible six-step codes per incoming direction, rejecting immediate reversals and all 4-/6-edge closures incl predecessor. Not a 75² wrapper; finite enumeration only. |
 | `PcSquareSix` | Actual seven-edge whole-path noduplicity proves every self-avoiding six-step extension belongs to the 543-code family. Gives Arm_{6k+1}≤4p(543p^6)^k, grid pc≥350/1000, full source singleton/nonpercolation when 543*upperRate^6<1 (prime for q<1). q=1/2,p=7/33 prime 7/20 new while 75r^4 fails. No sharp threshold/endpoint. |
 
+| `HighSourceDualPreimage` | Actual dual preimage of low-primal source family is exactly {highPrimalStageLaw} over arbitrary high-side probability measures: low identification twice gives D²ν=H and diagonal translation injectivity forces ν=H. Reverse uses selected crossed member. High dual-compatible subclass is singleton; unrestricted singleton iff every high dual is low source, still missing. No arbitrary tail agreement. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -451,6 +451,8 @@ theorem whose name resembles a result in the paper.
 
 - [Six-block square-lattice first moments](docs/PC-SQUARE-SIX.md): sixteen prefix-wise kernel counts yield 543 valid six-step codes with all square/hexagon closures rejected, and whole-path Nodup proves real coverage. Arm_{6k+1}≤4p(543p^6)^k, pc≥350/1000, source singleton for 543*upperRate^6<1, including q=1/2,p=7/33 outside four-block test. Not sharp pc or DLR.
 
+- [Exact high-source dual preimage](docs/HIGH-SOURCE-DUAL-PREIMAGE.md): the actual inverse image of low SourceFKMeasures is exactly {highPrimalStageLaw}, by low identification plus diagonal translation injectivity and reverse selected membership. High dual-compatible laws form a singleton; full high uniqueness is equivalent to every high dual being low source, still missing. Not arbitrary tail agreement.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

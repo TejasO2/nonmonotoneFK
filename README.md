@@ -1028,8 +1028,10 @@ The new [SourceDualDLRIdentification](results/fk-qcritical/docs/SOURCE-DUAL-DLR-
 
 The final accepted package of this batch is a genuine six-block strengthening in [PcSquareSix](results/fk-qcritical/docs/PC-SQUARE-SIX.md), with 16 disjoint two-step prefix enumerations proving **543** codes per incoming direction. Real whole-path noduplicity proves containment rather than relying on a loop shape guess. It gives $Arm_{6k+1}\le4p(543p^6)^k$, $p_c\ge350/1000$, and extends full source singleton/nonpercolation to $543\,upperRate^6<1$. At $q=1/2,p=7/33$, the exact prime is $7/20$, so the six-block test holds with value $0.998178234375$ although the previous $75p'^4$ test fails.
 
-Current release check: **9,738 build jobs**, **6,556 audited declarations**, and
-**606 documented FK modules**.
+The next [HighSourceDualPreimage](results/fk-qcritical/docs/HIGH-SOURCE-DUAL-PREIMAGE.md) package proves that the **whole inverse image** of the low-primal source family under the actual face-dual map is exactly `{highPrimalStageLaw}`. Double dualization gives a diagonal translation whose injectivity determines every preimage element, while the selected crossed law supplies the reverse witness. Dual-compatible high sources are therefore a singleton. Unrestricted high uniqueness is now exactly equivalent to the remaining premise that every high source dual belongs to the low source family; that transport is still open.
+
+Current release check: **9,739 build jobs**, **6,562 audited declarations**, and
+**607 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
