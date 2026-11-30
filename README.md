@@ -700,8 +700,13 @@ tree for $q>1$ and $1/4<p<q/(q+3)$, including an explicit prime-product member.
 This is not canonical SourceFK/source-DLR uniqueness, a $q<1$ window, or general
 AG enhancement.
 
-Current release check: **9,656 build jobs**, **5,377 audited declarations**, and
-**526 documented FK modules**.
+The [general ordinary rectangle package](results/fk-qcritical/docs/RECTANGLE-SELF-DUAL.md)
+proves exact swapped-dimension complementary crossing bounds and a $1/2$ bound for
+long rectangles with $0<k\le n$, including $n=2k$. These are valid one-sided
+inclusion results, not the missing hard wide-aspect RSW estimate.
+
+Current release check: **9,657 build jobs**, **5,383 audited declarations**, and
+**527 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -519,3 +519,4 @@ import FK.CriticalSelfDuality
 import FK.SelfDualCrossing
 import FK.AdaptiveFrontierDefect
 import FK.EmptyCutsetWindow
+import FK.RectangleSelfDual

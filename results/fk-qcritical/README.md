@@ -328,6 +328,8 @@ theorem whose name resembles a result in the paper.
 - [Adaptive frontier defects](docs/ADAPTIVE-FRONTIER-DEFECT.md): selective joint stopped one-stage replacement plus a quantitative non-DLR upper-law defect controlling canonical-DLR cylinder disagreement; vanishing implies equality. No zero-defect common dominant or general Theorem 5.1 construction.
 - [Acyclic prime-rate FK window](docs/EMPTY-CUTSET-WINDOW.md): empty cutsets give full prime-rate comparison, Ultra.G acyclicity and genuine constant-free product DLR membership yield nonpercolation for q>1 at 1/4<p<q/(q+3). Restricted to shifted metric/free DLR, not canonical SourceDLR, q<1 or general AG.
 
+- [Arbitrary-rectangle self-dual transport](docs/RECTANGLE-SELF-DUAL.md): quarter-turn/complement bijections on general public grid boxes yield P_p(Cross_{n,k})+P_{1-p}(Cross_{k,n})≥1 and a self-dual swapped-sum bound. The k≤n and n=2k critical crossing bounds use only the long-orientation square inclusion; no wide-RSW or Kesten claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

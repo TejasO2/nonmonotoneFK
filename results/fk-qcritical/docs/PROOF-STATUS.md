@@ -1808,3 +1808,20 @@ on the chosen metric exhaustion. It does not prove source/canonical exterior-
 component class membership or equality, a singleton, a $q<1$ or square-grid
 enhanced window, or general Aizenman–Grimmett enhancement. See
 [the acyclic FK window guide](EMPTY-CUTSET-WINDOW.md).
+
+## Arbitrary-rectangle rotated duality and one-sided non-square bounds
+
+`FK.RectangleSelfDual` extends the rotated complement/path construction to all
+public rectangle dimensions. It proves inverse subtype maps between
+`BVert k n` and `DCell n k`, then transports
+$1\le P_p(C_{n,k})+P_{1-p}(C_{k,n})$ for $k>0$ and its swapped sum bound at
+$1/2$. This extension is mathematically useful because the planar construction
+does not require equal width and height.
+
+Separately, for $0<k\le n$, an ordinary square crossing embeds in the taller
+rectangle, so its $1/2$ horizontal crossing bound gives the same bound for a
+long rectangle, including $n=2k$. This is a nonsquare **inclusion** bound, not
+RSW amplitude or a hard wide-orientation result. No reverse event identity,
+percolation block construction, Kesten proof, FK phase or source uniqueness is
+claimed. The coexistence exclusion and independent supercritical directions
+remain exactly as before. See [the rectangle guide](RECTANGLE-SELF-DUAL.md).

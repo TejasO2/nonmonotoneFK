@@ -633,6 +633,8 @@ order. Read the actual imports when editing.
 | `AdaptiveFrontierDefect` | Selective one-stage joint stopped tower replacement and a real totalDefect for arbitrary common upper laws; exact DLR cylinder disagreement bound from corrected free/stratum event expansions, zero/limits imply equality. Source geometric version retains nonpercolation. No zero-defect construction or general source uniqueness. |
 | `EmptyCutsetWindow` | Empty-certificates give whole FK gap and exact prime products; acyclic graph free certificates, Ultra.G acyclicity by descendant cuts, genuine prime-product constant-free DLR membership. On shifted metric boxes, every such DLR is nonpercolating for q>1 and 1/4<p<q/(q+3), including explicit law. Not source/canonical complete class, q<1, grid or AG. |
 
+| `RectangleSelfDual` | Arbitrary-dimension quarter-turn/complement cell/primal transport and swapped-rectangle Bernoulli bound P_p(Cross_{n,k})+P_{1-p}(Cross_{k,n})≥1. At 1/2, swapped sum≥1 and long orientation 0<k≤n crossing≥1/2, including n=2k. Inclusion from square only, not hard-aspect RSW/gluing/percolation or pc=1/2. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
