@@ -745,8 +745,14 @@ global obstruction for four robust directional arms, with simultaneous split-
 ray witnesses for those arms. No positive arm probability, RSW or critical bound
 has been derived.
 
-Current release check: **9,664 build jobs**, **5,519 audited declarations**, and
-**534 documented FK modules**.
+The [robust-contact nullity theorem](results/fk-qcritical/docs/ROBUST-CONTACT-NULLITY.md)
+proves ordinary critical Bernoulli mass zero for the full four-infinite-contact
+robust-arm package. Same-sample primal/dual at-most-one creates contradiction
+through the actual collision, without assuming Harris nonpercolation. Weaker,
+bounded or alternative positive-probability arms remain necessary.
+
+Current release check: **9,665 build jobs**, **5,526 audited declarations**, and
+**535 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

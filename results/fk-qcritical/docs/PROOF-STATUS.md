@@ -1981,4 +1981,22 @@ missing remaining input is a positive-probability construction of the robust
 arms in the actual critical phase, so no Harris critical nonpercolation,
 criticality equality, RSW or source-FK theorem is proved. See
 [the Harris contact-collision guide](HARRIS-CONTACT-COLLISION.md).
+[the Harris contact-collision guide](HARRIS-CONTACT-COLLISION.md).
+
+## Full robust-contact event has critical measure zero
+
+`FK.RobustContactNullity` defines the event with arbitrary primal and dual
+infinite contacts and all four robust directional arms, on the actual `dualConfig`
+of one sample. It does not assume CriticalCoexistence.
+On the full-probability intersection of primal and complementary-dual
+GlobalAtMostOne, every such sample supplies exact-one coexistence, so the proved
+robust collision is impossible. Hence the full robust-contact event is a.s.
+absent at Bernoulli $p=1/2$ and has exactly measure zero.
+
+The crucial no-coexistence premise is not assumed. The event's possible emptiness
+at nonpercolation means that no criticality bound follows, and the proof leaves
+bounded, non-robust or positive-probability contact families untouched. Along
+with the finite-patch coexistence obstruction it shows why a real stationary
+bounds proof must use different quantitative event structure. See
+[the robust-contact nullity guide](ROBUST-CONTACT-NULLITY.md).
 (LITERAL-UPPER-UNIT-TOTAL-OBSTRUCTION.md).

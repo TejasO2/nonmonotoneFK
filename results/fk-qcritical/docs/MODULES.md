@@ -645,6 +645,8 @@ order. Read the actual imports when editing.
 | `RayCoexistenceObstruction` | Primal positive ray and face dual have exact-one clusters, stable under every finite Boolean patch by tail/incidence avoidance and negated dualPatch. Finite-patch obstruction only; no stationary Harris exclusion or p_c result. |
 | `HarrisContactCollision` | Actual primal/complementary-dual walk localization, exterior-row collapse and alternating-contact collision in origin/translated boxes. Robust-arm/coexistence global collision plus simultaneous split-ray arm witness; positive critical arm probability and Harris bound remain absent. |
 
+| `RobustContactNullity` | Unconditional critical Bernoulli-nullity of the full four-infinite-contact/robust-alternating-arm package, using a.s. primal/dual at-most-one and the actual collision. No positivity for weaker arms, Harris critical nonpercolation, pc bound, stationarity or finite-patch rejection. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

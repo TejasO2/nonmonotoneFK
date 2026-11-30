@@ -341,6 +341,8 @@ theorem whose name resembles a result in the paper.
 - [Robust exact-one coexistence under finite patches](docs/RAY-COEXISTENCE-OBSTRUCTION.md): the positive primal ray and its complementary face dual each have exactly one infinite cluster, and every finite Boolean patch preserves both. This rules out a purely configurationwise coexistence exclusion, not stationary Harris geometry or p_c.
 - [Alternating-contact collision](docs/HARRIS-CONTACT-COLLISION.md): actual primal/complementary-dual walk localization and finite contact collision in all integer boxes, with a global collision from coexistence and four robust directional arms and nonvacuous split-ray arm example. No positive-probability arm estimate or Harris bound.
 
+- [Nullity of full robust-contact arms](docs/ROBUST-CONTACT-NULLITY.md): actual critical Bernoulli(1/2) has zero probability of all four infinite contacts with full robust arms, proved by same-sample primal/dual Burton–Keane and collision. This rules out only the naive full robust route; bounded/weaker arms and every p_c statement remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
