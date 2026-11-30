@@ -388,6 +388,8 @@ theorem whose name resembles a result in the paper.
 
 - [Actual high-primal translation invariance](docs/TRANSLATED-HIGH-PARAMETER.md): exact free-box and induced-exhaustion transport, plus crossed-dual source uniqueness give highPrimalStageLaw(map edgeTranslation a)=itself for every square-lattice a in the first-moment phase. Any singleton SourceFKMeasures law is graph-automorphism invariant at interior q,p. Every translated wide free limit is the original singleton; no arbitrary source-tail or pc claim.
 
+- [Cofinal detour-free source limits](docs/DETOUR-FREE-SOURCE-LIMITS.md): arbitrary wide schedules and strictly increasing selected detour-free stages still converge to highPrimalStageLaw; convergent frequently-detour-free full sequences have the same unique limit, and eventual detour-freeness proves convergence. The explicit nonempty class is witnessed by nonclosed picket fence. No arbitrary-source tail agreement or direct source-weak-limit identification.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

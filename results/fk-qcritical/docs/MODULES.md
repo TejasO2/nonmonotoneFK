@@ -707,6 +707,8 @@ order. Read the actual imports when editing.
 
 | `TranslatedHighParameter` | Exact free-FK box transport by endpoint-preserving vertex equivalence and mapped induced vertex exhaustions. Every singleton SourceFKMeasures law is graph-automorphism invariant at interior rates. Face crossing commutes with translation on genuine bonds only. Crossed dual extremality/source uniqueness then gives actual highPrimalStageLaw translation invariance and original singleton for every translated wide free exhaustion. Not primal source singleton/all exhaustion/pc. |
 
+| `DetourFreeSourceLimits` | Any strict cofinal wide source subsequence with selected detour-free stages uses source/free exact conditional-law identity to reach highPrimalStageLaw; full convergent frequently-detour-free sequence singleton identified, eventual condition gives convergence directly. Nonempty class includes nonclosed picket stage, and at ordinary supercritical hp is contained in actual source DLR/FK through existing high-law membership. Not arbitrary-tail/source family membership.
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

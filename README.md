@@ -927,8 +927,17 @@ More generally, every singleton `SourceFKMeasures` law is invariant under every
 graph automorphism at interior parameters. This is not arbitrary-source tail
 agreement or an enhanced threshold theorem.
 
-Current release check: **9,697 build jobs**, **5,960 audited declarations**, and
-**567 documented FK modules**.
+A new [detour-free source-limit theorem](results/fk-qcritical/docs/DETOUR-FREE-SOURCE-LIMITS.md)
+shows every strictly increasing cofinal selected detour-free source sequence
+converges to `highPrimalStageLaw`, with omitted stages unrestricted. A
+convergent full frequently-detour-free sequence is identified, and eventual
+detour-freeness proves convergence. The explicit frequent-detour-free limit
+class is nonempty by the nonclosed picket schedule, with published high-law
+membership at the usual additional supercritical premise. No arbitrary
+schedule is shown to have these geometric properties.
+
+Current release check: **9,698 build jobs**, **5,967 audited declarations**, and
+**568 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

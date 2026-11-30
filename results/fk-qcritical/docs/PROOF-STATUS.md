@@ -2702,3 +2702,25 @@ This still does not prove tail trim agreement or source-family singleton,
 any arbitrary isometry/exhaustion result, AG/pc/Harris/Kesten, or any
 Theorem 5.1/1.11 assembly. See
 [the high-translation guide](TRANSLATED-HIGH-PARAMETER.md).
+
+
+## Cofinal and frequent detour-free canonical source convergence
+
+`FK.DetourFreeSourceLimits` proves that every strict cofinal subsequence with
+actual detour-free selected wide exteriors converges to highPrimalStageLaw.
+It uses exact source/free normalized laws at those indices and the already
+proved wide convergence theorem composed with `φ.tendsto_atTop`. The other
+stages have no geometric restrictions.
+
+A convergent full sequence with this property infinitely often has the same
+limit by strict subsequence selection, not by unjustified subsequence
+convergence manufacture. If the property holds eventually, the full source
+and free sequences agree eventually, proving full convergence directly.
+
+Its explicit frequent-detour-free limit class is exactly the nonempty
+singleton of the high law: the always-detour-free picket-fence schedule is a
+nonclosed witness with every main component already proved. Actual source-DLR
+or source-FK membership for the singleton at additional pc<p is inherited
+from high-law membership and not constructed as a rectangular-to-induced
+exhaustion WeakLimit. No tail agreement or arbitrary exhaustion/pc result is
+implied. See [the detour-free limit guide](DETOUR-FREE-SOURCE-LIMITS.md).
