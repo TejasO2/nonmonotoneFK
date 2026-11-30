@@ -612,8 +612,15 @@ window `1/4 < b < 1/4+s/16` where deactivated class-zero bonds do not
 percolate while the homogeneous law does. This is an exact independent-product
 result, not an FK/DLR/source phase theorem.
 
-Current release check: **9,640 build jobs**, **5,159 audited declarations**, and
-**510 documented FK modules**.
+The [ordinary subcritical assembly](results/fk-qcritical/docs/SUBCRITICAL-PLANAR-ASSEMBLY.md)
+proves full source-FK and compatible source-DLR singleton/nonpercolation/on-
+at-most-one under `4 * upperRateNN < 1`, including actual `q<1` instances such
+as `q=1/2,p=1/16`. It also identifies ordinary primal Bernoulli limits and
+their arbitrary-exterior free conditionals on the same grid. This is not an
+enhanced window, threshold result, or completed all-rectangle theorem.
+
+Current release check: **9,641 build jobs**, **5,169 audited declarations**, and
+**511 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

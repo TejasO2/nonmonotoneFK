@@ -1564,3 +1564,18 @@ Using the exact branching criterion, every `0<s≤1` interval
 positive on every such nontrivial interval. Fixed-root and global
 `DeactivationShift` are proved genuinely; no FK/DLR/source or general phase
 claim follows. See [the tree deactivation guide](TREE-DEACTIVATION.md).
+
+## Ordinary subcritical primal/source assembly with concrete q<1 instance
+
+`FK.FSubcriticalPlanar` proves nonpercolation of the literal ordinary upper
+product by the square-grid first-moment theorem and feeds exactly that input to
+the all-parameter source uniqueness theorem. Whenever
+`4 * upperRateNN q p < 1`, the total `SourceFKMeasures` and each compatible
+source-DLR class are singleton with a.s. nonpercolation/on-at-most-one. For
+interior `q<1` this becomes `4p'<1`; `q=1/2,p=1/16` yields `4p'=8/17` and is a
+fully discharged interior example. For `4p<1`, primal stage `FKFamily` and global
+source-FK are singleton Bernoulli-p. Arbitrary-exterior free-primal limits at
+interior p are identified and nonpercolating too, using the q=1 dual singleton.
+These are ordinary source windows; no threshold, supercritical exact-one,
+enhanced general q<1 crossed-DLR singleton or all-rectangle assembly follows.
+See [the subcritical planar assembly guide](SUBCRITICAL-PLANAR-ASSEMBLY.md).

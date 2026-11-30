@@ -486,6 +486,7 @@ import FK.NonexchangeableClosedFrontier
 import FK.RectangleExternalDuality
 import FK.StageDualLimits
 import FK.StageDualStrongUniqueness
+import FK.FSubcriticalPlanar
 import FK.ConnectedTrifurcationCore
 import FK.TerminalForest
 import FK.SparseTileAssembly

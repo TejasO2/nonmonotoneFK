@@ -612,6 +612,8 @@ order. Read the actual imports when editing.
 
 | `TreeDeactivationShift` | Exact ordinary tree threshold criticalProb=1/4 including critical nonpercolation, exact two-class deactProduct=(b(1-s),b), explicit subcritical interval 1/4<b<1/4+s/16 with root/global DeactivationShift and homogeneous contrast. Independent product only; not FK/general AG. |
 
+| `FSubcriticalPlanar` | Literal upper-product first-moment drives full square-grid source-FK and every compatible source-DLR singleton with a.s. nonpercolation/on-at-most-one, interior q<1 prime-rate and exact q=1/2,p=1/16 example; q=1 primal full family and arbitrary-exterior Bernoulli-p. No threshold/enhanced/crossed-DLR or all-rectangle completion. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

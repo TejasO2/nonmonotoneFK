@@ -306,6 +306,8 @@ theorem whose name resembles a result in the paper.
 
 - [Two-class tree deactivation](docs/TREE-DEACTIVATION.md): exact `criticalProb = 1/4` including the critical value, exact two-rate class-zero deactivation, root/global shifts and a positive/zero interval contrast on the degree-five tree. Independent products only; not FK/source or general AG.
 
+- [Ordinary subcritical primal/source assembly](docs/SUBCRITICAL-PLANAR-ASSEMBLY.md): full source-FK and source-DLR singleton with nonpercolation/on-at-most-one in the literal 4·upperRateNN<1 window; interior q<1 prime-rate/example and q=1 primal external Bernoulli-p identification. Not an enhanced/all-rectangle result.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
