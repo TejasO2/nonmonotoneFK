@@ -415,10 +415,14 @@ proved [exterior-separated bridge trifurcation theorem](results/fk-qcritical/doc
 constructs a canonical acyclic bridge forest preserving all marked centres’
 degree whenever the stronger arm condition holds. It explicitly includes a
 nonvacuous four-star witness and central-cycle exclusions; the percolation and
-Følner instantiation is separate work.
+Følner instantiation is separate work. I subsequently recovered and freshly
+compiled an abandoned worker's explicit [Bernoulli east-shift ergodicity proof](results/fk-qcritical/docs/BERNOULLI-SHIFT.md)
+on the actual square grid. It gets general wandering-coordinate ergodicity,
+all constant product laws, and zero probability of exactly two clusters at
+interior rates; this does not establish the separate three-cluster theorem.
 
-Current release check: **9,579 build jobs**, **4,001 audited declarations**, and
-**449 documented FK modules**.
+Current release check: **9,580 build jobs**, **4,007 audited declarations**, and
+**450 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -4154,3 +4154,11 @@ import FK.ExteriorMarkov
 #print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar
 #print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar_threeBridgeArms
 #print axioms FK.BurtonKeane.ExteriorSeparatedTrifurcation.fourStar_degree
+
+/-! ## Actual Bernoulli shift ergodicity and the two-cluster stratum -/
+#print axioms FK.BernoulliShift.measure_eq_zero_or_one_of_invariant
+#print axioms FK.BernoulliShift.ergodic_coordShift
+#print axioms FK.BernoulliShift.SquareGrid.wandering_eastEdgeTranslation
+#print axioms FK.BernoulliShift.SquareGrid.ergodic_eastTranslation_percolation
+#print axioms FK.BernoulliShift.SquareGrid.measure_eq_zero_or_one_of_eastInvariant
+#print axioms FK.BernoulliShift.SquareGrid.measure_exactlyTwoInfiniteClusters_eq_zero_percolation

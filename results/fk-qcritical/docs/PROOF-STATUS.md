@@ -829,3 +829,20 @@ checked stronger geometry adapter, not a multi-centre FK first-moment or BK
 conclusion: non-isolated vertices/leaf boundaries and actual positive-density
 bridge encounters/Følner data still remain to be supplied. All 22 audits are
 clean. See [the trifurcation guide](EXTERIOR-SEPARATED-TRIFURCATION.md).
+
+## Actual ergodic horizontal square-grid shift
+
+`FK.BernoulliShift` now proves genuine ergodicity for Bernoulli bond
+percolation on the actual `gridGraph`, rather than assuming it. A generic
+wandering-coordinate result uses finite-cylinder approximation and disjoint-
+support independence to prove invariant events have probability zero or one.
+The explicit east translation is a graph automorphism, has its edge action
+identified exactly with `permConfig`, and satisfies wandering by an explicit
+minimum-endpoint-$x$ bound. Consequently
+`ergodic_eastTranslation_percolation` holds for every Bernoulli rate, with the
+corresponding exact invariant-event zero/one theorem. At interior rates,
+`measure_exactlyTwoInfiniteClusters_eq_zero_percolation` gives probability zero
+for the exactly-two event using the existing deterministic patch merge and
+Bernoulli insertion tolerance. This does not solve the separate three-cluster,
+full count constancy or FK-exterior-Følner obligations. See
+[the Bernoulli shift guide](BERNOULLI-SHIFT.md).
