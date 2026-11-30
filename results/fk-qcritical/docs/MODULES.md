@@ -574,6 +574,8 @@ order. Read the actual imports when editing.
 
 | `SparseTileAssembly` | Marked-only simultaneous multi-clump contraction, actual first-exit square-boundary terminals and sparse-tile count `markedCount ≤ 8*tileBound+12` from an explicit finite clump certificate, feeding established C=8,D=12 Følner corollaries. Certificate/global clump packaging remains unconstructed; not unconditional Burton–Keane. |
 
+| `WeightedResidualReverse` | Exact selected-plus-ordinary residual identity, `≤2 μ(Cᶜ)` posterior error, full-mass conditional recovery, two-family/source and joint-tail wrappers, plus complete selected stopped-history mixture. Requires real full-mass exhaustion and vanishing selected-posterior deviation; not Theorem 5.1. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

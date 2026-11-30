@@ -479,4 +479,5 @@ import FK.SparseTileAssembly
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual
+import FK.WeightedResidualReverse
 import FK.ExteriorForcedCellularSealed

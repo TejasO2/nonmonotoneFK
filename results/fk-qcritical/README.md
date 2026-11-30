@@ -277,6 +277,8 @@ theorem whose name resembles a result in the paper.
 
 - [Sparse-tile affine counting](docs/SPARSE-TILE-ASSEMBLY.md): simultaneous disjoint-clump contraction, genuine first-exit boundary terminals and `markedCount ≤ 8*tileBound+12` from an explicit finite clump/arm certificate. The certificate remains unconstructed; no unconditional Burton–Keane claim.
 
+- [Weighted residual recovery](docs/WEIGHTED-RESIDUAL-REVERSE.md): exact selected/residual identities, a `2μ(Cᶜ)` error bound and full-mass recovery for two distinct candidate stage families, plus complete stopped-history mixtures. Almost-sure exhaustion and vanishing posterior deviation remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

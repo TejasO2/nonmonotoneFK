@@ -1323,3 +1323,20 @@ has no probability or positive-mass premise, but is not constructed: pairwise-
 disjoint finite clumps, arm terminals and global-to-finite packaging remain as
 genuine geometric inputs. Thus the new theorem is not unconditional Burton–Keane
 or `GlobalAtMostOne`. See [the sparse-tile guide](SPARSE-TILE-ASSEMBLY.md).
+
+## Weighted selected-stage residual recovery
+
+`FK.WeightedResidualReverse` proves the exact identity
+$\mu(C)\mu[B\mid C]+\mu(B\setminus C)=\mu(B)$ and the estimate
+$|\mu[B\mid C]-\mu(B)|\le2\mu(C^c)$, including null selected stages under the
+standard conditional convention. Selected normalizers tending to one therefore
+recover original masses, with no monotonicity needed for that convergence.
+Two laws and their source joint marginals may use different stage families and
+normalizers; equality follows only when each has full limiting selected mass
+and their posterior deviation vanishes. Increasing exhaustion of an almost-
+sure `jointTailSigma` event supplies the first input. A positive-stage wrapper
+also expresses the selected law as the actual complete stopped-history kernel
+mixture before adding the ordinary residual. The FK closed-stage/full-mass
+exhaustion and model-specific vanishing posterior deviation remain genuine
+unconstructed inputs, so this is not Theorem 5.1 or source-DLR uniqueness. See
+[the residual recovery guide](WEIGHTED-RESIDUAL-REVERSE.md).

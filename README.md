@@ -527,8 +527,15 @@ boundary terminals and the affine count `markedCount ≤ 8 * tileBound + 12`
 from one explicit finite clump certificate. The certificate and its global-to-
 finite clump packaging are still missing, so Burton–Keane is not yet proved.
 
-Current release check: **9,617 build jobs**, **4,798 audited declarations**, and
-**487 documented FK modules**.
+The [weighted residual recovery layer](results/fk-qcritical/docs/WEIGHTED-RESIDUAL-REVERSE.md)
+proves the exact selected-plus-ordinary decomposition and the bound
+$|\mu[B|C]-\mu(B)|\le2\mu(C^c)$, with convergence when selected normalizers
+tend to one and complete positive-stage stopped-history mixtures. Full-mass
+closed-stage exhaustion and vanishing posterior deviation remain explicit FK
+inputs; this does not complete Theorem 5.1.
+
+Current release check: **9,618 build jobs**, **4,815 audited declarations**, and
+**488 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
