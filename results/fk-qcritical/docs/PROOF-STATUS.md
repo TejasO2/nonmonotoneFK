@@ -3553,3 +3553,89 @@ literal q=1/2,p=11/56 case has effective prime 22/67 and all source and phase fa
 checked. Supercritical q<1 uniqueness remains unproved, and this is no cyclic,
 hAG, square-grid or main-paper claim. See
 [the strict q-shift guide](FOREST-STRICT-Q-SHIFT.md).
+
+
+## All-region free DLR equals crossed DLR; high-source membership still missing
+
+`FK.HighSourceDLRTransport` proves the parameter-global identification of the
+canonical exterior-component free source-DLR class on every finite induced
+square-dual region with the rectangular crossed free-DLR class. Cofinal nested
+stages restrict to arbitrary regions; conversely each crossed stage embeds in
+the induced box on its represented vertices. Source-FK membership follows from
+the proved source geometry. No low-source singleton, extremality or tail
+premise is used in these containments.
+
+For high primal parameters with 4(1-r)<1, every actual high source law has an
+a.s.-nonpercolating true face dual, directly via the arbitrary-law Bernoulli
+bound and ordinary first moments. Consequently high-source singleton is proved
+equivalent to putting each of those duals in the explicit crossed free class.
+That class-membership premise is **not** supplied; arbitrary tail agreement and
+high-source uniqueness stay open. The equality of classes is not a proof that
+all high duals belong to them. See [the transport guide](HIGH-SOURCE-DLR-TRANSPORT.md).
+
+## Projective exterior nonidentification and simultaneous stopped sharpness
+
+`FK.ProjectiveExteriorObstruction` identifies both infinite candidate-left laws
+in the fixed RepeatedOpenProjective construction as exact independent products
+of the normalized one-edge FK law. An exterior-only sample exchange produces a
+probability law with precisely the same two left products, yet first-exterior
+all-open masses 7/24 instead of 7/18, difference 7/72. The example does not
+preserve the repeated ordered FK stages by assertion, is not claimed as DLR or
+source, and separates a finite cylinder rather than the tail. It demonstrates
+nonidentification from the left marginal alone, not failure of uniqueness under
+the paper's hypotheses. See [the exterior guide](PROJECTIVE-EXTERIOR-OBSTRUCTION.md).
+
+`FK.ApproximateStoppedJointSharpness` constructs an actual normalized three-
+Dirac-fibre PMF mixture for every latent law τ on Fin 3. First mass is one,
+second is τ0, nonenclosure is τ2 and weighted defect is τ1. Both the stopped
+mixture bound and the actual swapped-mixed singleton defect are attained.
+The numerical residual 1/6 and defect 1/3 jointly give discrepancy 1/2.
+No convergent normalized FK approximation, adaptive class uniqueness or general
+Theorem 5.1 follows. See [the sharpness guide](APPROXIMATE-STOPPED-JOINT-SHARPNESS.md).
+
+## Finite circuit block and stronger ordinary connectivity windows
+
+`FK.CrossCapCircuitBlock` adds the cap base to form a genuine four-cycle and
+extends it with two fresh risers, with exactly 4+m+n bonds, exact finite product
+mass and the simultaneous simple cross-cap path. Half-rate gives cycle mass
+1/16 and FKG intersection lower bound 2^(-(5+m+n)); independence is not
+asserted. The old fork is separated by a base-closed witness. This finite
+Bernoulli block is not uniform RSW, random-contour independence or an infinite
+arm. See [the circuit guide](CROSS-CAP-CIRCUIT-BLOCK.md).
+
+`FK.PcSquareEightExponent` uses the actual 4067-code arm bound, not six-block
+renaming, to fill all residue classes. For r=4067p^8 and rho=r^(1/8), positive
+distances obey Arm_n≤4p r^floor((n-1)/8), then an explicit K rho^n. Diamond
+level inclusion and the exact Z-series yield finite real point-to-point
+susceptibility bounded by K*((1+rho)/(1-rho))^2. Every actual source-FK member
+inherits these at 4067 upperRate^8<1 by the established comparisons, including
+the nonvacuous q=1/2,p=1769/8231 instance where six-block fails. See
+[the eight-block exponent guide](PC-SQUARE-EIGHT-EXPONENT.md).
+
+`FK.PcSquareNine` first proves depth-generic coverage by displacing real
+self-avoiding grid chains through the existing local DFS; no collision shape
+guess is used. Four separate kernel computations certify 11025 valid codes per
+incoming direction. Arm_(9k+1)≤4p(11025p^9)^k and strict nonpercolation under
+11025p^9<1 give pc≥711/2000=0.3555, with the older eight-block test failing at
+that rate. Existing source subcritical assembly transfers singleton/nonpercolation
+to 11025 upperRate^9<1, including q=1/2,p=711/3289. Neither these nor the
+finite-block results supply all-distance nine-block exponents, a critical value,
+endpoint theorem, RSW, Harris/Kesten, general DLR or numbered main theorems.
+See [the nine-block guide](PC-SQUARE-NINE.md).
+
+
+## Normalized stopped-history factorization and renewal
+
+`FK.RepeatedOpenStoppedHistory` identifies finite history with an actual product
+prefix and restart with the latent/right base and shifted future. Their joint
+law on RepeatedOpenProjective.commonMeasure is exactly a product; conditioning
+on a positive finite-history event leaves restart exactly unchanged. All-closed
+histories are Dirac, without conditioning on the null limiting all-closed fibre.
+
+The exact first-open mass is (1/9)^n*(8/9). Normalized histories consist of
+closed point masses and a terminal normalized openPairLaw; the existing real
+leftPairLaw candidate swap invariance proves equality of the two stopped-history
+pushforwards. This is an actual normalized finite-stratum advance, not a general
+adaptive-time kernel, null-fibre conditioning, right/exterior or full ordered-
+triple identity, DLR/tail agreement, source singleton, or Theorem 5.1. See
+[the stopped-history guide](REPEATED-OPEN-STOPPED-HISTORY.md).

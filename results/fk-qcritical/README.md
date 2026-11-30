@@ -467,6 +467,21 @@ theorem whose name resembles a result in the paper.
 
 - [Projective FK source phase contrast](docs/FOREST-STRICT-Q-SHIFT.md): genuine q<1 projective free Forest law is a SourceFK measure with positive global percolation when q/(q+3)<p<1/4, while full q=1 source family at that original p is the nonpercolating forest singleton. Explicit midpoint and q=1/2,p=11/56/prime 22/67 included. True normalized membership, not an independent model; no supercritical uniqueness or hAG.
 
+
+- [Projective exterior nonidentification](docs/PROJECTIVE-EXTERIOR-OBSTRUCTION.md): both infinite candidate-left laws are explicitly independent products of the one-edge FK law. Exchanging only exterior samples preserves both but changes an exterior mass from 7/18 to 7/24. The exchanged law is not assumed to preserve FK stages or to be a source/DLR law; this is finite-cylinder, not tail, nonidentification.
+
+- [High-source and crossed free-DLR transport](docs/HIGH-SOURCE-DLR-TRANSPORT.md): for every interior q,p, canonical all-region free source-DLR equals crossed rectangular free-DLR on the square dual. Arbitrary high-law duals are first-moment nonpercolating directly. High uniqueness is exactly reduced to putting every such dual in that crossed class; this premise and tail agreement remain open.
+
+- [Circuit-and-riser finite blocks](docs/CROSS-CAP-CIRCUIT-BLOCK.md): the cap base completes an actual four-cycle; adding both risers gives 4+m+n exact bonds/mass and retains their simple tips path. At half the cycle mass is 1/16, and crossing∩block is ≥(1/2)^(5+m+n) by FKG. Finite ordinary Bernoulli geometry, not uniform RSW or disjoint infinite arms.
+
+- [Eight-block exponential and susceptibility](docs/PC-SQUARE-EIGHT-EXPONENT.md): r=4067p^8 yields all-distance Kρ^n and finite point-to-point susceptibility with K((1+ρ)/(1-ρ))^2, through exact diamond-level inclusion and Z series. Every actual source law with 4067 upperRate^8<1 inherits this by known comparisons, including q=1/2,p=1769/8231 where six-block fails. No new DLR singleton or critical value.
+
+- [Nine-block square-lattice first moments](docs/PC-SQUARE-NINE.md): depth-generic exact path coverage and four kernel checks give 11025 valid codes in each incoming direction. The resulting Arm_(9k+1) bound proves pc≥711/2000=0.3555, where eight-block fails. Source singleton/nonpercolation for 11025 upperRate^9<1 includes q=1/2,p=711/3289. No critical-identity, endpoint or all-distance claim.
+
+- [Joint stopped-mixture sharpness](docs/APPROXIMATE-STOPPED-JOINT-SHARPNESS.md): an actual three-fibre latent PMF mixture has first mass 1, second τ0, nonenclosure τ2 and weighted defect τ1, with discrepancy exactly their sum and actual pushforward defect attained. Weights 1/2,1/3,1/6 give residual 1/6, defect 1/3 and discrepancy 1/2. Finite analytic example only, not FK realization or Theorem 5.1.
+
+- [Normalized stopped histories and renewal](docs/REPEATED-OPEN-STOPPED-HISTORY.md): real prefix/future independence gives history×restart factorization on the projective common measure. Positive-history conditioning restores it exactly. All-closed histories are Dirac; first-open strata have mass (1/9)^n*(8/9), explicit normalized closed/open-pair histories and exact renewal. Existing swap invariance identifies both stopped candidate laws. No null branch, right/tail source singleton or Theorem 5.1 conclusion.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
