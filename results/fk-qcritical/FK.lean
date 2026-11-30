@@ -624,3 +624,4 @@ import FK.HighSourceDualDecay
 import FK.RepeatedOpenGlobalMixture
 import FK.NormalizedFrontierResidual
 import FK.CoarseStoppedFibre
+import FK.HighSourceFrontierCollision

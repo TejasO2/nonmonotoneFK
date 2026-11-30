@@ -3734,3 +3734,21 @@ laws and actual proved stopped-swap invariance, not an invented independent-
 stopped hypothesis or a Bernoulli-upper claim. These are finite coherence tools;
 no common-limit, DLR singleton or Theorem 5.1 conclusion follows. See
 [the coarse-fibre guide](COARSE-STOPPED-FIBRE.md).
+
+
+## High-source finite-frontier collisions and exterior component conditionals
+
+`FK.HighSourceFrontierCollision` bounds joint-infinite masses of every actual
+high source law by the ordinary root-percolation product, proves positivity of
+those normalizers, and uses exact-one to make their normalized pairwise-connected
+probability one (including `Measure.real`). It does not assert independence of
+the source arms, and no null fibre is conditioned on.
+
+`FK.HighSourceExteriorFibre` uses actual compatible source-DLR disintegration and
+positive finite-interior FK support to make all relevant glued configurations
+exactly-one a.e. on every induced region. On those exterior fibres, each
+compatible convention has canonical `sourceComponents` boundary and canonical
+normalized conditional `ProbabilityMeasure`. This gives finite-region
+conditional agreement but not equality of the potentially different exterior
+marginals or tails. It is therefore not high-source singleton, strong 1.10/1.11 or
+Theorem 5.1. See [the frontier guide](HIGH-SOURCE-FRONTIER-COLLISION.md).

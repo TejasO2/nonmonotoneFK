@@ -824,6 +824,8 @@ order. Read the actual imports when editing.
 
 | `CoarseStoppedFibre` | A measure-preserving adaptive R-swap with R inside revealed Tn acts inside the exact history fibre, hence preserves its entire normalized conditional law; original-weight residual recovery holds for every fibre incl null. Disjoint exchange maps commute/equal union, composites preserve the same law, enclosed first/second masses agree. Monotone towers and true finite sealed/free FK product–join corollaries incl disjoint selections; no independent fibre/Bernoulli-upper or infinite DLR/source uniqueness. |
 
+| `HighSourceFrontierCollision` | Arbitrary actual high-source μ in ordinary-pc<p and 4(1-p)<1 windows has finite JointInfinite lower product-arm bound and positive normalizer; exact-one makes JointInfinite⊂PairwiseConnected, raw and conditional collision masses exact (normalized prob 1, including empty set). On every induced region, compatible partitions equal sourceComponents a.e. and normalized conditional probabilities are canonical via real DLR+FK full support. No exterior marginal/tail agreement, high singleton or main theorem. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

@@ -493,6 +493,8 @@ theorem whose name resembles a result in the paper.
 
 - [Coarse stopped-fibre tower coherence](docs/COARSE-STOPPED-FIBRE.md): a measure-preserving swap inside the revealed stopped region preserves the whole normalized coarse conditional law, not only its own fibre. Original-weight residual recovery, disjoint composite/union transport and enclosed candidate equality extend to monotone towers and actual finite sealed-FK product–join choices. No independence or Bernoulli-upper construction, null-fibre positive normalization or infinite/source uniqueness claim.
 
+- [High-source frontier collisions and exterior conditionals](docs/HIGH-SOURCE-FRONTIER-COLLISION.md): for every actual high source law, joint-infinite finite frontiers have positive lower-product normalizers and conditional pairwise collision probability one. On every induced region, exact-one plus actual DLR disintegration makes compatible boundary partitions and normalized FK conditionals agree with canonical source components almost everywhere. No different-law/tail equality or high singleton follows: exterior marginals still differ in general.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

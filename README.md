@@ -1059,8 +1059,10 @@ Two new accepted packages strengthen different quantitative aspects without clos
 
 [CoarseStoppedFibre](results/fk-qcritical/docs/COARSE-STOPPED-FIBRE.md) adds the actual normalized forest-fibre tower transport needed to control later stages. A subregion swap inside revealed $T_n$ preserves the exact history fibre, so any explicitly measure-preserving swap preserves the entire coarse conditional law and original-weight residual recovery. Disjoint swaps commute, compose as their union, and retain those identities; monotone stages have earlier-to-later coherence. Finite corollaries discharge the preservation premises via the actual sealed/free FK product–join law, including disjoint selections. No conditional-independence, Bernoulli-upper, infinite DLR or source uniqueness conclusion is added.
 
-Current release check: **9,760 build jobs**, **6,849 audited declarations**, and
-**628 documented FK modules**.
+[HighSourceFrontierCollision](results/fk-qcritical/docs/HIGH-SOURCE-FRONTIER-COLLISION.md) proves actual normalized finite-frontier collisions for every high source law: joint-infinite events have positive lower-Bernoulli bounds, and exact-one makes their conditional pairwise-connection probability one. Its exterior-fibre results identify compatible source partitions and normalized conditional FK probability laws with canonical exterior components almost everywhere, using genuine DLR disintegration and finite FK full support. These are not arbitrary sources' marginal/tail identities: common conditional probabilities can still integrate to different masses under different exterior marginals. High-source singleton, strong Theorem 1.10/1.11 and Theorem 5.1 remain open.
+
+Current release check: **9,761 build jobs**, **6,861 audited declarations**, and
+**629 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
