@@ -487,6 +487,7 @@ import FK.DisjointTrifurcationClumps
 import FK.FixedClumpMarkedCount
 import FK.FixedClumpFolner
 import FK.FixedClumpBurtonKeane
+import FK.ClassicalBurtonKeane
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
 import FK.GlobalClosedResidual

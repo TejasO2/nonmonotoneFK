@@ -61,4 +61,6 @@ count constancy still needs ergodicity and the exactly-two/zero-one analysis in
 the setting where it is used. No existence of an infinite cluster, enhanced FK
 phase, planar dual result, or application to a particular FK `(p,q)` law is
 supplied. Such an application must verify probability normalization, actual
-translation invariance and finite-pattern insertion tolerance for that law.
+translation invariance and finite-pattern insertion tolerance for that law. The subsequent [classical count assembly](CLASSICAL-BURTON-KEANE.md)
+uses exactly-two exclusion and actual ergodicity to complete at-most-one for
+interior Bernoulli percolation and the stated ergodic square-grid class.

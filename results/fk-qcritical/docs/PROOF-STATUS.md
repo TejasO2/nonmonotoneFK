@@ -1467,3 +1467,18 @@ vacuity is thereby bypassed, but only at this size. All-rectangle rotations,
 signed split/sealed/cofinal windows, dual nonpercolation and global uniqueness
 remain unconstructed. See
 [the two-by-two rotation guide](SIGNED-RECTANGLE-TWO-BY-TWO.md).
+
+## Classical Burton–Keane completion for interior Bernoulli percolation
+
+`FK.ClassicalBurtonKeane` proves the exact equivalences between separated-root
+events and the full $\mathbb N\cup\{\infty\}$ cluster count, including
+`GlobalAtMostOne ↔ infiniteClusterCount ≤ 1`. Exactly-two and three-cluster
+nullity therefore assemble a.s. at-most-one without any count-constancy input.
+Under one ergodic automorphism, its constant value is additionally restricted to
+`{0,1}`. On the square grid, finite-pattern insertion tolerance, lattice
+translation invariance and one ergodic automorphism suffice; translation
+invariance alone is not claimed to imply at-most-one. For actual interior-rate
+Bernoulli bond percolation on $\mathbb Z^2$, all inputs are discharged,
+establishing classical Burton–Keane at-most-one and full count constancy in
+`{0,1}`. Phase selection, endpoints and `q≠1` FK instantiations remain outside.
+See [the classical Burton–Keane guide](CLASSICAL-BURTON-KEANE.md).

@@ -597,6 +597,8 @@ order. Read the actual imports when editing.
 
 | `SignedRectangleTwoByTwo` | Genuine 24-dart RotationSphere on the 2x2-cell rectangle with explicit local/face orbit proofs, five-face quotient and Euler 5+9=12+2, exact signed incidence and actual translated whole-grid coverage. One example only; no all-rectangle/split/cofinal assembly. |
 
+| `ClassicalBurtonKeane` | Exact separated-root/infiniteClusterCount equivalences, exactly-two+three exclusion to a.e. GlobalAtMostOne, ergodic full count in {0,1}, and actual interior-rate Z² Bernoulli at-most-one/count-constancy proofs. No q≠1 or endpoint phase instantiation. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

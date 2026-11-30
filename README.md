@@ -545,8 +545,10 @@ compatible rotation and signed split-window assemblies are still missing. The
 second genuinely constructs fixed connected clumps, sparse disjoint translates
 and finite arm data. The subsequent [fixed-clump Følner composition](results/fk-qcritical/docs/FIXED-CLUMP-BURTON-KEANE.md)
 now proves three-cluster exclusion for translation-invariant probability
-measures with finite-pattern insertion tolerance. Full at-most-one/count
-constancy and particular FK-law instantiation remain open, as is Theorem 1.11.
+measures with finite-pattern insertion tolerance. The [classical count assembly](results/fk-qcritical/docs/CLASSICAL-BURTON-KEANE.md)
+now proves full at-most-one and count constancy in `{0,1}` for interior
+Bernoulli bond percolation and the stated ergodic square-grid class. Phase,
+endpoint and `q≠1` instantiation remain open, as is Theorem 1.11.
 
 A subsequent [fixed-clump counting adapter](results/fk-qcritical/docs/FIXED-CLUMP-MARKED-COUNT.md)
 now discharges the actual `hcount` for the constructed clump event on both
@@ -579,8 +581,8 @@ now constructs a genuine 24-dart `RotationSphere`, proves its five face cycles
 and signed incidence, and instantiates whole-grid coverage at every translation.
 It is a nonvacuous finite example, not the all-rectangle or global assembly.
 
-Current release check: **9,631 build jobs**, **4,994 audited declarations**, and
-**501 documented FK modules**.
+Current release check: **9,632 build jobs**, **5,009 audited declarations**, and
+**502 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

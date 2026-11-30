@@ -280,7 +280,7 @@ theorem whose name resembles a result in the paper.
 - [Weighted residual recovery](docs/WEIGHTED-RESIDUAL-REVERSE.md): exact selected/residual identities, a `2μ(Cᶜ)` error bound and full-mass recovery for two distinct candidate stage families, plus complete stopped-history mixtures. Almost-sure exhaustion and vanishing posterior deviation remain open.
 
 - [Rectangular orientation obstruction](docs/RECTANGLE-ROTATION-OBSTRUCTION.md): the exact source/target premises of [the earlier assembly](docs/GRID-DUAL-EXTERIOR-ASSEMBLY.md) are inconsistent for every rotation system, so that implication is vacuous. A repaired side-oriented rectangular realization is still missing.
-- [Fixed-clump three-cluster exclusion](docs/FIXED-CLUMP-BURTON-KEANE.md): using [disjoint connected clumps](docs/DISJOINT-TRIFURCATION-CLUMPS.md), centered counts and direct Følner normalization, proves box-event nullity for translation-invariant probability laws and three-cluster nullity with finite-pattern insertion tolerance. Full at-most-one and particular FK-law instantiation remain open.
+- [Classical Burton–Keane at-most-one](docs/CLASSICAL-BURTON-KEANE.md): [fixed-clump three-cluster exclusion](docs/FIXED-CLUMP-BURTON-KEANE.md) plus exactly-two exclusion and actual ergodicity gives full at-most-one/count-constancy in `{0,1}` for interior Bernoulli bond percolation and the stated ergodic square-grid class. Phase/endpoints and q≠1 instantiation remain open.
 
 - [Fixed-clump marked counts](docs/FIXED-CLUMP-MARKED-COUNT.md): constructed boundary/affine bounds for the actual fixed clumpTileEvent, with injective center-to-tile reindexing and no residual geometric certificate. Does not replace the older square-event count or prove its probabilistic conclusion.
 
