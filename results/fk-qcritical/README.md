@@ -449,6 +449,8 @@ theorem whose name resembles a result in the paper.
 
 - [Selected true dual/source-DLR identification](docs/SOURCE-DUAL-DLR-IDENTIFICATION.md): in the complementary first-moment window, every source law at low p=dualParameter q r dualizes exactly to highPrimalStageLaw q r. Low source singleton plus double-cross translation and invariance give real high source-DLR/FK membership, with exact-one under additional Peierls inequality and explicit q=1/2,r=999/1001. Still not arbitrary high uniqueness or tail agreement.
 
+- [Six-block square-lattice first moments](docs/PC-SQUARE-SIX.md): sixteen prefix-wise kernel counts yield 543 valid six-step codes with all square/hexagon closures rejected, and whole-path Nodup proves real coverage. Arm_{6k+1}≤4p(543p^6)^k, pc≥350/1000, source singleton for 543*upperRate^6<1, including q=1/2,p=7/33 outside four-block test. Not sharp pc or DLR.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

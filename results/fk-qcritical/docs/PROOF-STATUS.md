@@ -3400,3 +3400,23 @@ instance. This is only the selected low-primal singleton image, not arbitrary
 high-source uniqueness or tail agreement, finite-rectangle assembly, general
 strong planar uniqueness or Theorem 1.11. See
 [the selected identification guide](SOURCE-DUAL-DLR-IDENTIFICATION.md).
+
+
+## Six-block first moments reach pc≥350/1000
+
+`FK.PcSquareSixCodes` uses 16 disjoint two-step prefixes, four incoming
+orientations and separately kernel-evaluated 256-suffix families to obtain 543
+valid six-displacement codes for every incoming direction. The filter captures
+immediate reversals and all four-/six-edge closures, including those through the
+predecessor.
+
+`FK.PcSquareSix` proves actual six-step extensions are covered by whole-path
+Nodup rather than only a presumed loop enumeration. Consequently
+Arm_{6k+1}≤4p(543p^6)^k, root nonpercolation for 543p^6<1 and grid
+pc≥350/1000, strictly above 339/1000. Actual source singleton/nonpercolation/
+GlobalAtMostOne follows for 543*upperRate^6<1, with the prime form for q<1.
+
+At q=1/2,p=7/33, prime is 7/20. The six-block mass 0.998178234375 is below one
+while 75*prime^4 fails, establishing a new full-source singleton example. This
+is not an evaluated connective constant, endpoint, pc=1/2, DLR or main-theorem
+claim. See [the six-block guide](PC-SQUARE-SIX.md).

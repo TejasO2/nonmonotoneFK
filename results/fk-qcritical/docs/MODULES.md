@@ -781,6 +781,10 @@ order. Read the actual imports when editing.
 
 | `SourceDualDLRIdentification` | For 0<q<1, 4(1-r)<1, low p=dualParameter q r has source singleton by prime-subcriticality. Every low source μ dualizes exactly to highPrimalStageLaw q r after explicit double-cross translation (-1,-1) and its invariance; hence genuine membership in compatible high source-DLR/FK. Peierls sqrt gives dual exact-one; explicit q=1/2,r=999/1001 vs p=1/1000. Not arbitrary high uniqueness. |
 
+
+| `PcSquareSixCodes` | Independent 16 two-step-prefix and direction-specific 256-suffix kernel computations give exactly 543 admissible six-step codes per incoming direction, rejecting immediate reversals and all 4-/6-edge closures incl predecessor. Not a 75² wrapper; finite enumeration only. |
+| `PcSquareSix` | Actual seven-edge whole-path noduplicity proves every self-avoiding six-step extension belongs to the 543-code family. Gives Arm_{6k+1}≤4p(543p^6)^k, grid pc≥350/1000, full source singleton/nonpercolation when 543*upperRate^6<1 (prime for q<1). q=1/2,p=7/33 prime 7/20 new while 75r^4 fails. No sharp threshold/endpoint. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

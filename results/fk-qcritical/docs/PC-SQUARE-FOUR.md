@@ -53,3 +53,13 @@ This is only a four-step first-moment improvement. It does not establish
 exponential decay through the subcritical phase, a sharp threshold, $p_c=1/2$,
 Harris–Kesten, enhanced FK/AG, RSW or any numbered main theorem. See the
 [nonbacktracking predecessor](PC-PRED.md).
+
+## Six-block square/hexagon refinement
+
+The follow-up modules [PcSquareSix and PcSquareSixCodes](PC-SQUARE-SIX.md) use
+16 independent two-step prefix checks to prove 543 accepted six-step codes.
+Besides immediate reversals and square closures, all six-step closures through
+the predecessor are excluded. The resulting arm bound is $4p(543p^6)^k$ and the
+explicit threshold improves to $350/1000$. A source-FK singleton at
+$q=1/2,p=7/33$ goes beyond the present four-block test, while remaining far from
+an evaluated connective constant or critical identity.

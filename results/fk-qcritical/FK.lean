@@ -599,3 +599,5 @@ import FK.SourceDualScaledAxisWindow
 import FK.AnchoredBlockSeparatedPairs
 import FK.RiserTower
 import FK.SourceDualDLRIdentification
+import FK.PcSquareSixCodes
+import FK.PcSquareSix

@@ -1026,8 +1026,10 @@ The next package, [RiserTower](results/fk-qcritical/docs/RISER-TOWER.md), uses f
 
 The new [SourceDualDLRIdentification](results/fk-qcritical/docs/SOURCE-DUAL-DLR-IDENTIFICATION.md) establishes true dual/source membership for a selected family, rather than only a dual phase comparison. For $4(1-r)<1$ and low primal $p=\operatorname{dualParameter}(q,r)$, every source law dualizes exactly to `highPrimalStageLaw(q,r)` after low-primal singleton uniqueness and a rigorously cancelled $(-1,-1)$ double-cross translation. The pushforward therefore belongs to compatible high source-DLR/source-FK classes, and is exact-one when the additional Peierls inequality holds. At $q=1/2,r=999/1001$, the primal rate is exactly $1/1000$. Arbitrary high-source uniqueness and tail agreement remain open.
 
-Current release check: **9,736 build jobs**, **6,544 audited declarations**, and
-**604 documented FK modules**.
+The final accepted package of this batch is a genuine six-block strengthening in [PcSquareSix](results/fk-qcritical/docs/PC-SQUARE-SIX.md), with 16 disjoint two-step prefix enumerations proving **543** codes per incoming direction. Real whole-path noduplicity proves containment rather than relying on a loop shape guess. It gives $Arm_{6k+1}\le4p(543p^6)^k$, $p_c\ge350/1000$, and extends full source singleton/nonpercolation to $543\,upperRate^6<1$. At $q=1/2,p=7/33$, the exact prime is $7/20$, so the six-block test holds with value $0.998178234375$ although the previous $75p'^4$ test fails.
+
+Current release check: **9,738 build jobs**, **6,556 audited declarations**, and
+**606 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
