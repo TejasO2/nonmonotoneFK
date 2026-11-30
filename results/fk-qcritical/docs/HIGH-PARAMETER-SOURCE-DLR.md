@@ -61,3 +61,12 @@ This is an exact statement boundary. No `hAG`, enhanced equation (9),
 nonvacuous-source-singleton, classical critical value or new pc bound is
 asserted. For the fixed-stage convergence proof used here, see
 [the high square-stage uniqueness guide](HIGH-PARAMETER-STAGE-UNIQUENESS.md).
+
+## Enlarged selected-law window
+
+The follow-up [HighParameterCountWindow](HIGH-PARAMETER-COUNT-WINDOW.md) proves
+primal at-most-one from actual dual nonpercolation rather than ordinary
+supercriticality. Replaying the closure above removes $p_c<p$ for the
+**selected law's** compatible source-DLR/FK membership and restricted-DLR
+extremality, leaving only $0<q<1$, $0<p<1$ and $4(1-p)<1$. This does not remove
+that premise from all-source results or make any class a singleton.

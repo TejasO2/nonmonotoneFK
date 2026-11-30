@@ -733,6 +733,13 @@ order. Read the actual imports when editing.
 
 | `OverlapCrossingGluing` | Actual support-preserving overlap junction glues two width-two horizontals by shared vertical overlap, with c²/2 at width three assuming c on width-two. Forced easy overlap ≥1/2 gives unconditional additive extension c²/2, hence (1/2)^(2^(m+1)-1) lower bound for Cross(n+2m,n) from n≥2 and 1/8 at n+2. Additive, NOT uniform multiplicative RSW. Off-attachment resampling stays disjoint support only and exact conditional FKG. |
 
+
+| `AnchoredBlockLimit` | Finite internally open-connected contact hulls have an open attachment to an infinite arm avoiding every hull-incident edge, by last-exit decomposition. Two monotone cofinal exhaustions make these events exactly HasInfiniteCluster; full-mass existence gives probability→1 and fixed cores/attachments have exact Bernoulli near-field/exterior-arm factorization. No adaptive product, RSW or FK result. |
+
+| `HighParameterCountWindow` | Selected crossed dual is source-FK and prime-subcritically nonpercolating; exact dual pushforward gives high-primal GlobalAtMostOne without pc<p. Replaying closure and tail triviality gives compatible source-DLR/FK membership and restricted-DLR extremality throughout 4(1-p)<1. Ergodic cluster count is 0 or 1, but which branch remains open; no arbitrary-source uniqueness or pc identity. |
+
+| `DependentStoppedMixture` | Componentwise adaptive interchange survives a shared-latent PMF mixture, with full normalized stopped-history law, enclosed-cylinder and CofinalJointStoppedAgreement consequences. A real q=p=1/2 three-one-edge FK-boundary mixture has exact joint/marginal/independent masses and dependence defect 1/972; full swap fails. Finite mixture only, not arbitrary dominant/cofinal selection or source uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

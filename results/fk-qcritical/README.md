@@ -409,6 +409,10 @@ theorem whose name resembles a result in the paper.
 - [Nonparallel mandatory bypass enhancement](docs/NONPARALLEL-MULTI-ENHANCEMENT.md): closing shared unenhanced g creates valid certificates for multiple enhanced edges, with positive lower rate increment. Genuine nonparallel enhanced pair in free triangle gives both lower rates 5/9 vs normalized FK open mass 14/23. No general essential/critical-window or lower=FK claim.
 - [Overlap gluing and additive critical crossing estimates](docs/OVERLAP-CROSSING-GLUING.md): true two-junction constructions give width-two c to width-three c²/2 and unconditional two-column c²/2 extensions. Hence P_half(Cross(n+2m,n)) ≥ (1/2)^(2^(m+1)-1) for n≥2 and ≥1/8 at n+2. Aspect tends 1 only, not uniform multiplicative RSW; attached off-support exact conditional resampling uses deterministic disjoint coordinates.
 
+- [Anchored block certificates](docs/ANCHORED-BLOCK-LIMIT.md): internally connected contact cores have open attachments and exterior infinite arms avoiding their entire incidence. Exact cofinal exhaustion gives certificate mass→1 under full-mass existence; fixed cores/attachments factor Bernoulli near-field and arm probabilities. Not adaptive support independence, RSW or FK-source theory.
+- [Selected high-law zero/one count and enlarged DLR window](docs/HIGH-PARAMETER-COUNT-WINDOW.md): genuine source-FK crossed dual and its classical nonpercolation give exact dual transfer and high-primal at-most-one without pc<p. Selected compatible source-DLR/FK membership and extremality now use only 4(1-p)<1; ergodic count is 0 or 1 but the branch is undecided, and all-source uniqueness remains open.
+- [Shared-latent stopped FK mixtures](docs/DEPENDENT-STOPPED-MIXTURE.md): componentwise adaptive interchange passes through dependent PMF mixtures, preserving normalized stopped histories and enclosed-cylinder agreement. Exact finite FK values give joint 25/486 versus independent 49/972 and excess 1/972, with full swap failing; no general cofinal or source-uniqueness conclusion.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

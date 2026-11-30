@@ -56,3 +56,11 @@ $p_c=1/2$, FK/source/DLR, enhanced AG or tail triviality statement.
 See [the ordinary two-point collision bounds](ORDINARY-TWO-POINT.md) for a
 different consequence of spatial cluster uniqueness above the actual root
 threshold.
+
+## Anchored exterior-arm refinement
+
+The follow-up [AnchoredBlockLimit](ANCHORED-BLOCK-LIMIT.md) replaces the
+common-exit witness by a finite connected core with an actual open attachment
+and infinite arm avoiding every core-incident edge. It retains the exact
+cofinal mass-one limit and adds fixed-support Bernoulli factorization, not an
+adaptive factorization or RSW estimate.

@@ -83,3 +83,12 @@ enhanced AG or Harris/Kesten statement.
 
 See [the fixed-fibre interchange and bypass failure](DISAGREEMENT-FK-FIBRES.md)
 for the earlier conditional exterior result that this module globalizes.
+
+## Dependent mixtures beyond the product–join model
+
+The follow-up [DependentStoppedMixture](DEPENDENT-STOPPED-MIXTURE.md) shows
+componentwise regional interchange survives arbitrary shared-latent PMF
+mixtures. A finite three-component example really has dependent candidates and
+fails full source exchange, while retaining its sealed/free regional
+interchange and normalized stopped-history identities. Componentwise
+invariance and all selection/cofinality inputs remain explicit.

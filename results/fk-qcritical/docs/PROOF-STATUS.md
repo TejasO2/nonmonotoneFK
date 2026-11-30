@@ -2969,3 +2969,61 @@ additive and the rate constants vary with m. Nonempty finite-coordinate event po
 at genuine interior Bernoulli rates yields exact off-attachment conditioning
 and off-support FKG, not conditional independence given random contours.
 See [the overlap gluing guide](OVERLAP-CROSSING-GLUING.md).
+
+
+## Anchored external arms on supercritical block certificates
+
+`FK.AnchoredBlockLimit` constructs, from any infinite open cluster on a
+locally finite graph and every k, a finite internally open-connected hull
+containing k+1 chosen contacts, an open boundary attachment, and a last-exit
+infinite suffix using no edge incident to the hull. Two independent monotone
+cofinal contact/outer exhaustions make these certificates exactly exhaust
+`HasInfiniteCluster`. Consequently their mass tends to one under full-mass
+existence, and their real complement vanishes for a probability measure.
+
+For each fixed hull and attachment, finite incidence-supported near-field and
+complementary exterior-arm coordinates are disjoint, so ordinary Bernoulli
+product measure gives exact factorization. Countable decomposition selects a
+fixed positive-mass hull/attachment from positive existential mass; above the
+existing ordinary threshold both factors are positive. This is not a product
+formula after adaptive selection, a quantitative RSW bound, cluster uniqueness,
+FK-source/DLR or critical-point statement. See
+[the anchored block guide](ANCHORED-BLOCK-LIMIT.md).
+
+## Selected high-primal at-most-one without primal supercriticality
+
+`FK.HighParameterCountWindow` makes the selected crossed dual a genuine
+source-FK member through extremal crossed-DLR, identifies it with the
+classical prime-subcritical nonpercolating dual source, and proves the exact
+dual pushforward of `highPrimalStageLaw`. The completed direct planar
+implication therefore supplies a.e. primal `GlobalAtMostOne` using only
+0<q<1, 0<p<1 and 4(1-p)<1, not ordinary criticalProb<p.
+
+The old selected-law finite-energy DLR closure can now be replayed without
+that supercritical premise. It yields the selected law's membership on every
+supplied induced exhaustion and every compatible geometric source convention,
+together with selected-law extremality from tail zero–one. Combining at-most-
+one with the existing selected-law translation ergodicity forces its constant
+infinite-cluster count into {0,1}. It does not choose between zero and one,
+make other source laws extremal, identify arbitrary source tails, or prove a
+source singleton/main paper theorem. See
+[the high-parameter count-window guide](HIGH-PARAMETER-COUNT-WINDOW.md).
+
+## Shared-latent dependent stopped mixtures
+
+`FK.DependentStoppedMixture` proves that every PMF mixture inherits adaptive
+regional interchange from its components, with the same latent index shared
+by both candidates and no conditional-independence assumption. This gives
+normalized complete stopped-history invariance, enclosed-cylinder candidate
+agreement and the `CofinalJointStoppedAgreement` premise under the actual
+measurable-selection and componentwise-invariance hypotheses.
+
+A three-disconnected-one-edge FK model at q=p=1/2 realizes this beyond
+independent product–join coupling: a shared latent middle boundary co-varies
+between candidates, while left free and exterior free/wired conventions stay
+fixed. Exact all-open marginal masses 7/27 and 7/36 give independent product–
+join mass 49/972, whereas actual joint mass is 25/486, an excess of 1/972.
+Full candidate exchange fails while sealed/free left interchange survives.
+The model remains a finite mixture, not a single FK law, arbitrary dominant,
+cofinal exhaustion construction or general Theorem 5.1 conclusion. See
+[the dependent stopped-mixture guide](DEPENDENT-STOPPED-MIXTURE.md).

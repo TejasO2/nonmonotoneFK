@@ -996,8 +996,10 @@ its triangle rates are strict lower below actual FK. And
 extends square crossings by two columns at cost $c^2/2$, into an iterated
 additive bound $(1/2)^{2^{m+1}-1}$—not fixed multiplicative RSW.
 
-Current release check: **9,710 build jobs**, **6,206 audited declarations**, and
-**580 documented FK modules**.
+The next three checked packages add [anchored block/external-arm certificates](results/fk-qcritical/docs/ANCHORED-BLOCK-LIMIT.md), a [selected high-primal dual and cluster-count window](results/fk-qcritical/docs/HIGH-PARAMETER-COUNT-WINDOW.md), and [dependent stopped FK mixtures](results/fk-qcritical/docs/DEPENDENT-STOPPED-MIXTURE.md). The first has exact cofinal mass limits and fixed-support Bernoulli factorization—not RSW. The second removes primal supercriticality from selected-law at-most-one and compatible DLR membership, and bounds its ergodic cluster count by zero or one without choosing the branch or proving all-source uniqueness. The third preserves regional interchange under shared-latent mixtures and computes a genuine finite dependence defect of $1/972$, without constructing an arbitrary-dominant or cofinal uniqueness theorem.
+
+Current release check: **9,713 build jobs**, **6,265 audited declarations**, and
+**583 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

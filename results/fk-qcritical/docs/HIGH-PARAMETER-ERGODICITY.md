@@ -59,7 +59,10 @@ $$
 
 almost surely. This constant is not currently proved finite, nonzero, or one.
 The theorem does not replace the separate exact-one statement at the stronger
-condition $p>p_c$ nor solve high-param source-tail uniqueness.
+condition $p>p_c$ nor solve high-param source-tail uniqueness. The follow-up
+[high-parameter count-window module](HIGH-PARAMETER-COUNT-WINDOW.md) now proves
+selected-law at-most-one directly from dual nonpercolation, so this constant is
+either zero or one; which branch holds remains undecided.
 
 The selected law's ergodicity does **not** say every source measure is ergodic
 or tail-equivalent, and it does not imply source-family singleton, general DLR
