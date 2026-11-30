@@ -493,8 +493,10 @@ Five further scoped components are documented for [disjoint-tile normalization](
 
 The subsequent [external split-rectangle theorem](results/fk-qcritical/docs/RECTANGLE-EXTERNAL-DUALITY.md) now proves normalized FK duality for every finite interior/exterior split, with the actual exterior-component conventions and correct dual parameter, plus finite-label DLR transport and stage forms. This is equation (12) at the explicit finite-label scope; it does not prove a projective/full-grid convention or enhanced phase theorem.
 
-Current release check: **9,605 build jobs**, **4,517 audited declarations**, and
-**475 documented FK modules**.
+Five additional scoped packages now cover [finite terminal forest counting](results/fk-qcritical/docs/TERMINAL-FOREST.md), [open-connected trifurcation cores](results/fk-qcritical/docs/CONNECTED-TRIFURCATION-CORE.md), [complete closed-stratum reconstruction](results/fk-qcritical/docs/CLOSED-STRATUM-REVERSE.md), [exact likelihood normalizers](results/fk-qcritical/docs/CLOSED-FRONTIER-LIKELIHOOD.md), and [exterior-forced split planar windows](results/fk-qcritical/docs/EXTERIOR-FORCED-CELLULAR-SEALED.md). They establish the finite/local mechanisms exactly, while the disjoint-clump count, actual grid split-window realization, enhanced phase and global tail reconstruction remain unresolved.
+
+Current release check: **9,610 build jobs**, **4,692 audited declarations**, and
+**480 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

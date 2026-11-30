@@ -259,6 +259,12 @@ theorem whose name resembles a result in the paper.
 
 - [External rectangle FK duality](docs/RECTANGLE-EXTERNAL-DUALITY.md): arbitrary rectangle splits, transported Euler identities and genuine normalized FK duality at the actual dual parameter with exterior-component conventions and finite-label DLR transport. Projective/full-grid conventions and phases remain open.
 
+- [Connected trifurcation cores](docs/CONNECTED-TRIFURCATION-CORE.md): finite open-connected core from two ambient open connections with rooted old-incidence transport. No radius estimate or clump count.
+- [Terminal forests](docs/TERMINAL-FOREST.md): edge-minimal terminal reachability ensures acyclicity and nominated terminal leaves, with a genuine finite multi-marked count and disjoint-clump lifting. The affine sparse bound is still input.
+- [Closed-stratum reconstruction](docs/CLOSED-STRATUM-REVERSE.md): complete closed history decomposition and $(8/9)(3/4)+(1/9)0=2/3$ recovery with distinct source normalizers. Not a full-grid residual theorem.
+- [Likelihood ledger](docs/CLOSED-FRONTIER-LIKELIHOOD.md): exact selected-likelihood normalizers, weighted residuals and explicit noncofinal complement with mass $5/6$; no tail-triviality/uniqueness implication.
+- [Exterior-forced split windows](docs/EXTERIOR-FORCED-CELLULAR-SEALED.md): exterior-avoiding coverage and sealed-region construction plus a conditional dual-nonpercolation-to-global-uniqueness interface. Actual square-grid split-window certificates remain open.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

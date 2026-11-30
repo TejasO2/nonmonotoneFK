@@ -1184,3 +1184,49 @@ stage and a `oneLabelSplit` has nonempty external coordinates. This still does
 not identify cofinal projects or full-grid arbitrary primal DLR conventions:
 finite-label DLR transport and carrier coverage are not weak/projective limits.
 See [the external rectangle guide](RECTANGLE-EXTERNAL-DUALITY.md).
+
+## Connected-core refinement and finite terminal counting
+
+`FK.ConnectedTrifurcationCore` preserves replacement infinite roots along finite
+enlargement, retains joins avoiding the original incidence, and constructs a
+finite open-connected core using two genuine ambient open paths. It gives
+nominated exterior/core link data but no uniform radius and no tile-boundary
+estimate. `FK.TerminalForest` supplies the independent finite
+minimum-edge/terminal-pruning theorem: marked degrees are at least three from
+genuine separated terminal arms, leaves are terminal, and the finite marked
+count is bounded by a terminal-cardinality bound. It also constructs a
+simultaneous disjoint-clump lift with exact incidence avoidance. The actual
+clump choices and affine perimeter bound remain missing. See
+[the core guide](CONNECTED-TRIFURCATION-CORE.md) and
+[the terminal forest guide](TERMINAL-FOREST.md).
+
+## Complete closed-stratum reconstruction and exact normalizers
+
+`FK.ClosedStratumReverse` identifies the previously omitted positive fourth
+closed-history pair. Its two selected-history fibres have masses $4/27$ and
+$1/54$, with posterior weights $8/9$ and $1/9$, and the full selected stratum
+mass is $1/6$. Both source posteriors equal $2/3$, with the actual weighted
+identity $(8/9)(3/4)+(1/9)0=2/3$; the masked $3/4$ is explicitly not a
+marginal. Separate source closed-exterior normalizers $1/3$ and $1/2$ also
+recover their original interior-open mass. `FK.ClosedFrontierLikelihoodLedger`
+computes the same distinct normalizers and selected likelihoods, preserves
+positive-stage history stability and decomposition, and proves the weighted
+residual identity. Its noncofinal complement has mass $5/6$, so tail recovery
+is explicitly still open: see [the reverse guide](CLOSED-STRATUM-REVERSE.md)
+and [the ledger guide](CLOSED-FRONTIER-LIKELIHOOD.md).
+
+## The exterior-forced planar interface and its remaining instantiation
+
+`FK.ExteriorForcedCellularSealed` proves that an incident exterior cut forces
+the named exterior into the complementary face region. Coverage is required
+only at vertices avoiding that exterior, and genuine sealed regions and primal
+cofinal global at-most-one follow from the supplied finite spherical windows.
+Its `SplitDualRegionWindow` has a coherent interior face map with actual global
+label endpoints, edge-dependent outside endpoints, internal adjacency lifting,
+and closed-frontier transport. The final theorem meets the real metric dual-
+closed exhaustion when each such split-region representation exists,
+without the impossible old full spherical/global-cell-pair embedding. Square-
+grid RotationSphere/split-window/exterior-avoiding coverage and strict-vertex
+cofinality still have to be constructed, so this is conditional planar
+geometry and not Theorem 1.11. See
+[the exterior-forced guide](EXTERIOR-FORCED-CELLULAR-SEALED.md).

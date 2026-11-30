@@ -468,3 +468,8 @@ import FK.BoxComponentContraction
 import FK.QuasiTransitiveOrbitCover
 import FK.NonexchangeableClosedFrontier
 import FK.RectangleExternalDuality
+import FK.ConnectedTrifurcationCore
+import FK.TerminalForest
+import FK.ClosedStratumReverse
+import FK.ClosedFrontierLikelihoodLedger
+import FK.ExteriorForcedCellularSealed

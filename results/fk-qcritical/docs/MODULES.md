@@ -556,6 +556,12 @@ order. Read the actual imports when editing.
 
 | `RectangleExternalDuality` | Arbitrary split of actual rectangle edges into interior/exterior, transported Euler component identity, normalized exterior-component FK duality at actual dualParameter, finite-label DLR transport, cofinal-stage version and nonempty-exterior witness. No projective/full-grid convention or phase conclusion. |
 
+| `TerminalForest` | Minimum-edge terminal-preserving acyclic graphs, terminal leaves, multi-marked count $M.card \le B.card$, and simultaneous disjoint-clump contraction with internal-connected lift. Sparse affine perimeter bound remains input. |
+| `ConnectedTrifurcationCore` | Rooted finite enlargement with explicit old-incidence-avoiding joins, finite open-connected core from two ambient paths and enlarged genuine root/outside attachment data. No radius/cardinality bound or direct clump count. |
+| `ClosedStratumReverse` | Exact full four-atom closed stratum mass $1/6$, positive second closed history, normalized posterior history weights $8/9$ and $1/9$, and $(8/9)(3/4)+(1/9)0=2/3$ recovery for both candidates. Finite selected-stratum only. |
+| `ClosedFrontierLikelihoodLedger` | Distinct candidate normalizers, exact selected residual likelihoods, positive-stage stable history decomposition and weighted identity $3/4\mapsto2/3$, plus explicit noncofinal complement mass $5/6$. No tail/global uniqueness proof. |
+| `ExteriorForcedCellularSealed` | Exterior-forced sealed regions, weak exterior-avoiding coverage, split dual-window incidence/closed-frontier lifting, and conditional cofinal global at-most-one construction from dual nonpercolation. Actual square-grid split windows and strict-vertex coverage remain input. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
