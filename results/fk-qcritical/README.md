@@ -265,6 +265,9 @@ theorem whose name resembles a result in the paper.
 - [Likelihood ledger](docs/CLOSED-FRONTIER-LIKELIHOOD.md): exact selected-likelihood normalizers, weighted residuals and explicit noncofinal complement with mass $5/6$; no tail-triviality/uniqueness implication.
 - [Exterior-forced split windows](docs/EXTERIOR-FORCED-CELLULAR-SEALED.md): exterior-avoiding coverage and sealed-region construction plus a conditional dual-nonpercolation-to-global-uniqueness interface. Actual square-grid split-window certificates remain open.
 
+- [Pair-closed quasi-transitive trace derivatives](docs/QUASI-TRANSITIVE-TRACE.md): exact self-covered pivot transport and actual finite-trace/infinite-product Margulis–Russo comparison on radius-dependent windows. Independent-product reference model only; no FK critical shift or general AG rerouting.
+- [Decreasing arm limits](docs/ARM-MASS-LIMIT.md): continuity from above, finite arm supports, root-arm mass convergence and the fixed-root subcritical baseline. Conditional deactivation/source-window wrappers retain their actual local-map or `DeactivationShift` hypotheses; no full enhanced phase follows.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

@@ -364,6 +364,7 @@ import FK.SourceWindow
 import FK.DeterministicDominator
 import FK.NormalizedFilter
 import FK.ArmCorrectionObstruction
+import FK.ArmMassLimit
 import FK.ComparableNonpercolating
 import FK.ArbitraryFrontierTotal
 import FK.DominatedSourceCompactness
@@ -466,6 +467,7 @@ import FK.TrifurcationBoxFolner
 import FK.PositiveBlockPosterior
 import FK.BoxComponentContraction
 import FK.QuasiTransitiveOrbitCover
+import FK.QuasiTransitiveTrace
 import FK.NonexchangeableClosedFrontier
 import FK.RectangleExternalDuality
 import FK.ConnectedTrifurcationCore

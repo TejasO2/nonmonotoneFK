@@ -1230,3 +1230,26 @@ grid RotationSphere/split-window/exterior-avoiding coverage and strict-vertex
 cofinality still have to be constructed, so this is conditional planar
 geometry and not Theorem 1.11. See
 [the exterior-forced guide](EXTERIOR-FORCED-CELLULAR-SEALED.md).
+
+## Pair-closed reference derivatives and decreasing arm limits
+
+`FK.QuasiTransitiveTrace` proves an exact pair-closed bond/activation pivotal
+comparison for self-covered supports, with involutive reindexing and both actual
+Margulis–Russo derivatives. Finite dependence identifies the trace probabilities
+with those of the actual infinite product, and interior eventual equalities give
+derivatives without differentiating through an infinite-volume limit. The
+covering-support arm instance has a finite radius-dependent dependent window.
+These are independent-product reference results, not FK/DLR comparisons,
+non-self-covered AG rerouting, uniform-volume control or a strict critical shift.
+See [the trace guide](QUASI-TRANSITIVE-TRACE.md).
+
+`FK.ArmMassLimit` supplies continuity from above for arbitrary countable
+inhomogeneous Bernoulli products, a finite metric support for every arm event,
+decrement/increment convergence of arm masses to fixed-root percolation, and the
+ordinary fixed-root subcritical baseline. Its strict-deactivation theorem still
+requires all genuine local pivot maps and uniform support/likelihood/multiplicity
+bounds. Its source weak-limit window separately requires the actual
+`DeactivationShift` on `D.Scycle`. Thus the new module removes analytic inputs
+but does not construct the geometric deactivation mechanism, prove root
+uniformity, or finish general AG/Theorems 1.4, 1.10 or 1.11. See
+[the arm-limit guide](ARM-MASS-LIMIT.md).

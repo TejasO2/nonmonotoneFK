@@ -562,6 +562,9 @@ order. Read the actual imports when editing.
 | `ClosedFrontierLikelihoodLedger` | Distinct candidate normalizers, exact selected residual likelihoods, positive-stage stable history decomposition and weighted identity $3/4\mapsto2/3$, plus explicit noncofinal complement mass $5/6$. No tail/global uniqueness proof. |
 | `ExteriorForcedCellularSealed` | Exterior-forced sealed regions, weak exterior-avoiding coverage, split dual-window incidence/closed-frontier lifting, and conditional cofinal global at-most-one construction from dual nonpercolation. Actual square-grid split windows and strict-vertex coverage remain input. |
 
+| `QuasiTransitiveTrace` | Pair-closed self-covered pivotal transport, exact involution reindexing and two actual finite-trace/infinite-product Margulis–Russo derivatives, including matched covering-support arm windows. Independent-product, finite dependent-window scope only; no non-self-covered rerouting, uniform-volume comparison, FK law or strict critical shift. |
+| `ArmMassLimit` | Continuity from above for inhomogeneous product masses, finite metric arm supports, decrement/increment convergence to root percolation and fixed-root subcritical baseline. Deactivation and source-window conclusions retain actual local maps or `DeactivationShift`; no root-uniform/general AG or main-theorem claim. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
