@@ -2623,3 +2623,57 @@ when p′<actual grid criticalProb. Independently, the exact same upper-weight
 profile has positive BBR-enhanced root mass. None of these enhanced marginal
 laws is called FK/source/DLR, and no general hAG/phase or pc=1/2 claim follows.
 See [the synchronized BBR-window guide](BBR-CELL-CRITICAL-WINDOW.md).
+
+
+## Actual sealed FK fibre interchange and exact bypass failure
+
+`FK.DisagreementFKFibres` shows that two ambient finite FK conditional fibres
+coincide with free-region FK once boundary setoids are trivial on U and no
+open external label touches U, even if the exteriors differ globally. Their
+independent product and Boolean-join ordered triple are invariant under the
+actual public region `swapInside`, with supported-event mass equality.
+
+Imposing no seals is genuinely different: the free triangle's direct edge
+has conditional rate 1/2 under the open bypass versus 2/3,1/3 for open,closed
+under no bypass at q=p=1/2. Exact normalizers 1/8 and 3/64 move the paired
+point mass 1/6 to 1/3 after interchange. This rules out a common arbitrary
+unsealed exterior-product swap, but is not a general DLR uniqueness
+counterexample or construction for random closed regions. See
+[the FK fibre guide](DISAGREEMENT-FK-FIBRES.md).
+
+## One-enhanced-edge parallel bank: exact normalization and dynamics
+
+`FK.DependentParallelBank` computes all shared-auxiliary detours on a finite
+parallel bank. Its certificate is the all-other-closed event, so lower rate
+$p+(p'-p)(1-p')^{|E|-1}$. Actual FK has one component unless all bonds are
+closed, hence
+$Z=q(1-(1-p)^m)+q^2(1-p)^m$ and open edge probability
+$p/[1-(1-p)^m+q(1-p)^m]$ at every positive q and admissible p, including
+boundary cases.
+
+Half-parameter formulas are $(3^m+1)/(2\cdot3^m)$ under lower enhancement
+versus $2^m/(2^{m+1}-1)$ under true FK: equality at m=1, strict lower for m≥2,
+and $14/27<8/15$ at m=3. Genuine state-dependent lower-modified jump and
+correct actual FK conditional refresh are proved separately. This is finite
+one-enhanced-edge geometry, not essential enhancement, infinite volume, or
+multi-enhanced devices. See [the dependent-bank guide](DEPENDENT-PARALLEL-BANK.md).
+
+## First-height crossing/dual selection, reflection and support machinery
+
+`FK.FirstCrossingHeight` makes the Nat.find of actual same-width open crossing
+minimal. Every top-avoiding left–right walk is projected into the predecessor,
+proving top contact at first successor; `Walk.toPath` gives a simple crossing.
+Positive predecessor dual follows genuine finite XOR. A concrete
+`topTwoOnly` example has first height two and a dual at height one.
+
+Involutive horizontal reflection gives exact finite graph automorphisms and
+mass equality of whole first-height strata. Finite box support proves
+measurability, and product independence applies only to events on disjoint
+deterministic coordinates, not conditional independence given a random
+region. Every crossing mass has exact additivity over its first-height
+strata for **any** measure.
+
+The predecessor dual is not shown adjacent to a primal contour, which is a
+height rather than an open crossing path with designated faces. Consequently
+this is not uniform RSW, Kesten or planar gluing yet. See
+[the first-crossing guide](FIRST-CROSSING-HEIGHT.md).

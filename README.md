@@ -911,8 +911,16 @@ below the actual grid threshold. The third is a strict separation of reference
 marginals—not an FK source/DLR phase. The first restricts replacement
 dominants but does not prove or disprove source uniqueness.
 
-Current release check: **9,693 build jobs**, **5,885 audited declarations**, and
-**563 documented FK modules**.
+The next modules prove [sealed FK disagreement-fibre interchange](results/fk-qcritical/docs/DISAGREEMENT-FK-FIBRES.md)
+and exhibit its $1/6\mapsto1/3$ bypass failure, compute the
+[dependent parallel-bank](results/fk-qcritical/docs/DEPENDENT-PARALLEL-BANK.md)
+normalized FK and state-dependent rates, and formalize
+[first-crossing-height selection](results/fk-qcritical/docs/FIRST-CROSSING-HEIGHT.md)
+with reflection, disjoint-support resampling and exact strata masses. These
+are finite constructions: none of them proves general DLR uniqueness or RSW.
+
+Current release check: **9,696 build jobs**, **5,953 audited declarations**, and
+**566 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

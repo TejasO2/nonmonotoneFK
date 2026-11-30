@@ -699,6 +699,12 @@ order. Read the actual imports when editing.
 
 | `BBRCellCriticalWindow` | Explicit synchronized BBR seed D_{b,c}(p)=b min(p/c,1), zero at zero and b at c≥0, pulls the essential BBR interval below actual grid criticalProb via π∈[0,c). Cell-enhanced marginal positive versus ordinary zero, plus upperWeights≤p′ giving literal FK upper zero root for p′<pc, and exact-profile enhanced positivity. Reference overlay not FK/source/DLR/hAG. |
 
+| `DisagreementFKFibres` | Sealed FK fibres share free-region conditional laws, giving swapInside invariance for actual ordered readout and supported-event equality. Open bypass direct-bit uniform vs closed bypass 2/3 vs 1/3; paired mass moves 1/6→1/3 at the full ordered triple, so arbitrary unsealed product interchange fails. Boundary-region counterexample, not general DLR refutation. |
+
+| `DependentParallelBank` | One-enhanced-edge m-bank uses genuine normalized FK sums and exact all-auxiliary certificate. Lower fibre differs from actual FK at m≥2, with half formulas (3^m+1)/(2·3^m) vs 2^m/(2^(m+1)-1); at three edges 14/27<8/15. General normalized FK marginal and true refresh/modified-jump invariance included. Not infinite or AG. |
+
+| `FirstCrossingHeight` | First same-width crossing height and predecessor dual cell walk, top-touching simple crossing, involutive box reflection, finite-cylinder support/disjoint off-support factorization and exact crossing mass partition. Not a chosen neighboring contour, conditional independence, RSW or threshold result. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

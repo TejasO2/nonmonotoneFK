@@ -382,6 +382,10 @@ theorem whose name resembles a result in the paper.
 - [Picket-fence wide source assembly](docs/PICKET-FENCE-SOURCE.md): explicit north-ray exteriors on actual wide rectangles are detour-free by path induction, so canonical source laws equal free and the full high source sequence converges to highPrimalStageLaw. Infinite disconnected branches distinguish the schedule from closed boundary without arbitrary-source uniqueness.
 - [Synchronized BBR-cell reference windows](docs/BBR-CELL-CRITICAL-WINDOW.md): explicit diagonal seed D_{b,c}(p)=b min(p/c,1) retrieves strict base zero/enhanced positive below actual ordinary criticalProb; upperWeights≤p′ yields literal upper zero root for p′<pc. Enhanced reference is not FK/DLR or general hAG.
 
+- [Sealed FK fibre interchange and bypass failure](docs/DISAGREEMENT-FK-FIBRES.md): sealed external fibres share the free FK interior law, yielding genuine swapInside invariance. Open-bypass/no-bypass triangle examples have different actual normalized fibres, moving paired mass 1/6 to 1/3; this obstructs arbitrary unsealed interchange, not DLR uniqueness itself.
+- [Dependent parallel-bank normalization](docs/DEPENDENT-PARALLEL-BANK.md): one-enhanced-edge bank with all others auxiliary gives exact certificate and normalized FK open mass for every q>0,p≤1. Half lower formula (3^m+1)/(2·3^m) is strictly below FK 2^m/(2^(m+1)-1) for m≥2, with 14/27<8/15 for three. Prior joint-glauber invariant comparisons apply, but not general connected AG.
+- [First crossing height and reflection](docs/FIRST-CROSSING-HEIGHT.md): minimal-height open crossings touch the new top, with a simple dual predecessor; all-height strata have actual finite supports, involutive reflection invariance, disjoint-support factorization and exact finite-mass decomposition. Not neighboring contour or RSW conclusion.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

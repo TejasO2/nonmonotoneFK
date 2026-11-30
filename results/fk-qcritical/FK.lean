@@ -556,3 +556,6 @@ import FK.OrdinaryTwoPoint
 import FK.CactusProductDominantObstruction
 import FK.PicketFenceSource
 import FK.BBRCellCriticalWindow
+import FK.DisagreementFKFibres
+import FK.DependentParallelBank
+import FK.FirstCrossingHeight
