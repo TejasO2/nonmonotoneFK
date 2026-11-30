@@ -559,3 +559,4 @@ import FK.BBRCellCriticalWindow
 import FK.DisagreementFKFibres
 import FK.DependentParallelBank
 import FK.FirstCrossingHeight
+import FK.TranslatedHighParameter

@@ -705,6 +705,8 @@ order. Read the actual imports when editing.
 
 | `FirstCrossingHeight` | First same-width crossing height and predecessor dual cell walk, top-touching simple crossing, involutive box reflection, finite-cylinder support/disjoint off-support factorization and exact crossing mass partition. Not a chosen neighboring contour, conditional independence, RSW or threshold result. |
 
+| `TranslatedHighParameter` | Exact free-FK box transport by endpoint-preserving vertex equivalence and mapped induced vertex exhaustions. Every singleton SourceFKMeasures law is graph-automorphism invariant at interior rates. Face crossing commutes with translation on genuine bonds only. Crossed dual extremality/source uniqueness then gives actual highPrimalStageLaw translation invariance and original singleton for every translated wide free exhaustion. Not primal source singleton/all exhaustion/pc. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

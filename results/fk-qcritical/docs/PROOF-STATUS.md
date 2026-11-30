@@ -2677,3 +2677,28 @@ The predecessor dual is not shown adjacent to a primal contour, which is a
 height rather than an open crossing path with designated faces. Consequently
 this is not uniform RSW, Kesten or planar gluing yet. See
 [the first-crossing guide](FIRST-CROSSING-HEIGHT.md).
+
+
+## Selected high-primal law is genuinely translation invariant
+
+`FK.TranslatedHighParameter` proves exact normalized free FK finite-box
+transport through global-edge-set-preserving vertex equivalences, using $Sym2$
+endpoints and `Joins` rather than fictitious directed edge symmetry. Induced
+vertex exhaustions map with actual edge carrier and normalized laws, so every
+interior-rate singleton `SourceFKMeasures` member is invariant under all graph
+automorphisms via a compact free-source weak limit and transport.
+
+For the high primal stage law, crossed-DLR singleton supplies the source
+extremality required by `isSourceFKLimit_of_extremal_crossed`; the real q<1
+prime-subcritical source uniqueness identifies it with the unique source
+member. The graph general theorem therefore transports the crossed dual.
+On actual `gridAdj` bonds, both dual coordinate functions commute with every
+translation, hence face crossing, complementation and all map functors give
+translation invariance at $0<q<1$, $0<p<1$, $4(1-p)<1$.
+
+Every fixed translated wide free-limit now equals the original law as a
+singleton, not merely a pushforward that needs a further symmetry premise.
+This still does not prove tail trim agreement or source-family singleton,
+any arbitrary isometry/exhaustion result, AG/pc/Harris/Kesten, or any
+Theorem 5.1/1.11 assembly. See
+[the high-translation guide](TRANSLATED-HIGH-PARAMETER.md).

@@ -386,6 +386,8 @@ theorem whose name resembles a result in the paper.
 - [Dependent parallel-bank normalization](docs/DEPENDENT-PARALLEL-BANK.md): one-enhanced-edge bank with all others auxiliary gives exact certificate and normalized FK open mass for every q>0,p≤1. Half lower formula (3^m+1)/(2·3^m) is strictly below FK 2^m/(2^(m+1)-1) for m≥2, with 14/27<8/15 for three. Prior joint-glauber invariant comparisons apply, but not general connected AG.
 - [First crossing height and reflection](docs/FIRST-CROSSING-HEIGHT.md): minimal-height open crossings touch the new top, with a simple dual predecessor; all-height strata have actual finite supports, involutive reflection invariance, disjoint-support factorization and exact finite-mass decomposition. Not neighboring contour or RSW conclusion.
 
+- [Actual high-primal translation invariance](docs/TRANSLATED-HIGH-PARAMETER.md): exact free-box and induced-exhaustion transport, plus crossed-dual source uniqueness give highPrimalStageLaw(map edgeTranslation a)=itself for every square-lattice a in the first-moment phase. Any singleton SourceFKMeasures law is graph-automorphism invariant at interior q,p. Every translated wide free limit is the original singleton; no arbitrary source-tail or pc claim.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

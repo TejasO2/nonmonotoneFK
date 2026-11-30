@@ -919,8 +919,16 @@ normalized FK and state-dependent rates, and formalize
 with reflection, disjoint-support resampling and exact strata masses. These
 are finite constructions: none of them proves general DLR uniqueness or RSW.
 
-Current release check: **9,696 build jobs**, **5,953 audited declarations**, and
-**566 documented FK modules**.
+The final package from this batch proves [actual translation invariance](results/fk-qcritical/docs/TRANSLATED-HIGH-PARAMETER.md)
+of `highPrimalStageLaw` at every square-lattice translation, after exact induced
+box automorphism transport and identification through the crossed-dual source
+singleton. Hence every translated wide free limit is now the same singleton.
+More generally, every singleton `SourceFKMeasures` law is invariant under every
+graph automorphism at interior parameters. This is not arbitrary-source tail
+agreement or an enhanced threshold theorem.
+
+Current release check: **9,697 build jobs**, **5,960 audited declarations**, and
+**567 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
