@@ -784,3 +784,32 @@ product/order/tail assumption. It is not general Theorem 5.1 because that
 agreement is still an explicit model-specific input, not derived from DLR
 closures or unconditional frontier geometry. See
 [the joint-kernel guide](JOINT-STOPPED-KERNEL.md).
+
+## Checked finite input computations for the remaining work
+
+`FK.BBRCrossingNoGo` gives a genuine `ModProp` device with exact polynomial
+$p+s-ps$ and slope formula $g(1-s)-(1-p)+gT$. An interior $3/4,1/2,1/8$
+instance increases from $7/8$ to $59/64$ despite satisfying all structural
+conditions. This refutes deleting BBR's quantitative small-slope hypothesis,
+not deactivation itself. See [the polynomial guide](CROSSING-POLYNOMIAL-NOGO.md).
+
+`FK.BurtonKeane.Folner.SquareGrid` proves exact centred square area,
+four-side boundary at most $8n+4$ and vanishing affine/actual-boundary ratios.
+`FolnerSquareGridThreeClusters` supplies corresponding three-cluster wrappers,
+while still retaining root-transitivity, all-automorphism invariance, insertion
+tolerance and the actual multi-centre marked-count bound. No forest or
+Bernoulli ergodicity is constructed. See [the square-window guide](FOLNER-SQUARE-GRID.md).
+
+`FK.UpperProfilePeriodization` produces an actual stationary ordered coupling
+whose lower marginal is ordinary Bernoulli$(p)$ and whose upper marginal is an
+explicit stationary average. Singleton enhancement is strict under nonempty
+admissible paths and collapses with an empty path, so no percolation window is
+claimed. See [the periodization guide](UPPER-PROFILE-PERIODIZATION.md).
+
+`FK.PlaneTopology.GridCellularRectangles` proves that adjacent-bottom/left
+unit bonds with equal incident face pairs cannot admit the required endpoint-
+preserving whole-grid dual-pair embedding: their distinct global exterior
+cells would have to merge. This applies to the usual finite rectangle and to
+its eight-dart square. It blocks that exact embedding, not a differently
+sealed or quotiented cell construction. See
+[the exterior-cell obstruction guide](CELLULAR-RECTANGLE-OBSTRUCTION.md).

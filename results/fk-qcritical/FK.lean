@@ -436,3 +436,8 @@ import FK.SquareLatticePhaseObstruction
 import FK.BBRProductBridgeNoGo
 import FK.StoppedSelection
 import FK.JointStoppedKernel
+import FK.BBRCrossingPolynomialNoGo
+import FK.FolnerSquareGrid
+import FK.FolnerSquareGridThreeClusters
+import FK.UpperProfilePeriodization
+import FK.GridCellularRectangleObstruction

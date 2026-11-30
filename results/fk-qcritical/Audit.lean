@@ -4076,3 +4076,57 @@ import FK.ExteriorMarkov
 #print axioms FKLimit.JointStoppedKernel.stoppedKernel_real_ae_eq_condExp
 #print axioms FKLimit.JointStoppedKernel.CofinalJointStoppedAgreement
 #print axioms FKLimit.JointStoppedKernel.probabilityMeasure_eq_of_cofinalJointStoppedAgreement
+
+/-! ## Crossings and centred-square Følner windows -/
+#print axioms FK.BBRCrossingNoGo.orInd
+#print axioms FK.BBRCrossingNoGo.orInd_zero_or_one
+#print axioms FK.BBRCrossingNoGo.orInd_mono_activation
+#print axioms FK.BBRCrossingNoGo.orInd_modProp
+#print axioms FK.BBRCrossingNoGo.orInd_curve_structure
+#print axioms FK.BBRCrossingNoGo.unit_singleton_powerset
+#print axioms FK.BBRCrossingNoGo.tauF_orInd
+#print axioms FK.BBRCrossingNoGo.DpF_orInd
+#print axioms FK.BBRCrossingNoGo.DsF_orInd
+#print axioms FK.BBRCrossingNoGo.no_positive_uniform_directional_slope
+#print axioms FK.BBRCrossingNoGo.tauF_orInd_curve_sub
+#print axioms FK.BBRCrossingNoGo.tauF_orInd_curve_le_iff_of_pos
+#print axioms FK.BBRCrossingNoGo.tauF_orInd_curve_strictly_increases
+#print axioms FK.BBRCrossingNoGo.tauF_orInd_slope_one_strictly_increases
+#print axioms FK.BBRCrossingNoGo.orInd_interior_counterexample
+#print axioms FK.BBRCrossingNoGo.orInd_interior_not_curve_le
+#print axioms FK.BBRCrossingNoGo.orInd_interior_window
+#print axioms FK.BBRCrossingNoGo.orInd_interior_slope_bound_false
+#print axioms FK.BBRCrossingNoGo.orInd_tau_values
+#print axioms FK.BurtonKeane.Folner.SquareGrid.coordWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.squareWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.sideCoordinates
+#print axioms FK.BurtonKeane.Folner.SquareGrid.squareBoundary
+#print axioms FK.BurtonKeane.Folner.SquareGrid.card_coordWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.card_squareWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.squareWindow_nonempty
+#print axioms FK.BurtonKeane.Folner.SquareGrid.sideCoordinates_subset_coordWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.card_sideCoordinates_le
+#print axioms FK.BurtonKeane.Folner.SquareGrid.squareBoundary_subset_squareWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.card_squareBoundary_le
+#print axioms FK.BurtonKeane.Folner.SquareGrid.tendsto_affine_div_card_squareWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.tendsto_boundaryCard_div_card_squareWindow
+#print axioms FK.BurtonKeane.Folner.SquareGrid.HomogeneousEvents.measure_root_eq_zero_of_square_affine_bound
+#print axioms FK.BurtonKeane.Folner.SquareGrid.HomogeneousEvents.measure_root_eq_zero_of_square_perimeter_bound
+#print axioms FK.BurtonKeane.Folner.SquareGrid.HomogeneousEvents.measure_root_eq_zero_of_square_boundary_bound
+#print axioms FK.BurtonKeane.Automorphism.measure_threeInfiniteClusters_eq_zero_of_square_affine_bound
+#print axioms FK.BurtonKeane.Automorphism.measure_threeInfiniteClusters_eq_zero_of_square_perimeter_bound
+#print axioms FK.BurtonKeane.Automorphism.measure_threeInfiniteClusters_eq_zero_of_square_boundary_bound
+
+/-! ## Periodic coupling and exterior-face obstruction -/
+#print axioms FK.UpperProfilePeriodization.periodizedUpperPathLaw_map_lower
+#print axioms FK.UpperProfilePeriodization.periodizedUpperPathLaw_map_upper
+#print axioms FK.UpperProfilePeriodization.periodizedUpperPathLaw_stationary
+#print axioms FK.UpperProfilePeriodization.periodizedUpperPathLaw_stochLe
+#print axioms FK.UpperProfilePeriodization.periodizedUpperPathLaw_strict_openAt
+#print axioms FK.UpperProfilePeriodization.no_stationary_unshifted_upper_of_rate_ne
+#print axioms FK.UpperProfilePeriodization.squareTileUpperCoupling_spec
+#print axioms FK.UpperProfilePeriodization.squareTileUpperCoupling_strict_openAt
+#print axioms FK.UpperProfilePeriodization.upperProductParameters_eq_self_of_empty_path
+#print axioms FK.PlaneTopology.GridCellularRectangles.no_dualPairEmbedding_of_adjacent_sides
+#print axioms FK.PlaneTopology.GridCellularRectangles.Square.no_dualPairEmbedding
+#print axioms FK.PlaneTopology.GridCellularRectangles.Square.no_dualRegionWindow

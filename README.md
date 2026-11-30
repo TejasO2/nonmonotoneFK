@@ -404,8 +404,16 @@ cofinal cylinder equalities whenever the joint stopped conditionals agree.
 This removes an analytic gap while leaving that DLR-specific agreement itself
 explicitly unproved.
 
-Current release check: **9,573 build jobs**, **3,929 audited declarations**, and
-**443 documented FK modules**.
+Four further checked packages now document precise mathematics rather than
+placeholders: a [one-site slope obstruction](results/fk-qcritical/docs/CROSSING-POLYNOMIAL-NOGO.md)
+satisfying `ModProp`, [actual square Følner windows](results/fk-qcritical/docs/FOLNER-SQUARE-GRID.md)
+with boundary ratio vanishing, a [stationary finite-tile upper coupling](results/fk-qcritical/docs/UPPER-PROFILE-PERIODIZATION.md)
+with ordered support, and a [cell-dual exterior-face obstruction](results/fk-qcritical/docs/CELLULAR-RECTANGLE-OBSTRUCTION.md)
+for finite rectangles. They add useful components while retaining the still
+unproved critical, forest, conditional and global-dual obligations.
+
+Current release check: **9,578 build jobs**, **3,979 audited declarations**, and
+**448 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
