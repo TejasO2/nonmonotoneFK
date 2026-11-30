@@ -936,8 +936,16 @@ class is nonempty by the nonclosed picket schedule, with published high-law
 membership at the usual additional supercritical premise. No arbitrary
 schedule is shown to have these geometric properties.
 
-Current release check: **9,698 build jobs**, **5,967 audited declarations**, and
-**568 documented FK modules**.
+The [parallel multi-enhancement obstruction](results/fk-qcritical/docs/PARALLEL-MULTI-ENHANCEMENT-OBSTRUCTION.md)
+shows every non-subsingleton shared enhanced set leaves the lower enhanced law
+exactly equal to the base Bernoulli product, because each other enhanced edge
+is an unblockable alternative. Normalized FK open mass remains strictly above
+base at interior parameters, while the subsingleton mechanism retains positive
+improvement. It is a cutset failure only, not evidence against general
+essential enhancement.
+
+Current release check: **9,699 build jobs**, **5,988 audited declarations**, and
+**569 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

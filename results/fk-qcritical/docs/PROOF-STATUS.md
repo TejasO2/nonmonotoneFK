@@ -2724,3 +2724,22 @@ or source-FK membership for the singleton at additional pc<p is inherited
 from high-law membership and not constructed as a rectangular-to-induced
 exhaustion WeakLimit. No tail agreement or arbitrary exhaustion/pc result is
 implied. See [the detour-free limit guide](DETOUR-FREE-SOURCE-LIMITS.md).
+
+
+## Sharp non-subsingleton shared-bank enhancement collapse
+
+`FK.ParallelMultiEnhancementObstruction` formalizes an abstract sole-open
+connection lemma: if an enhanced a alone connects e and all other labels are
+closed, a cutset for e required to avoid enhanced a cannot be entirely closed
+on that witness. On the actual parallel bank, direct other-open lemmas make
+this precise for any distinct enhanced e,a. Certificate event=∅,
+probabilities/cut-weights=0, and the entire lower enhanced product collapses
+to Bernoulli(p), not merely an unchanged polished rate estimate.
+
+The actual normalized FK marginal at the same p stays >p by explicit
+$0<1-(1-q)(1-p)^m<1$ for interior q<1,p and normalized open formula.
+Parallel multi-enhancement lower is genuinely strictly deficient. Conversely,
+a subsingleton A recovers the singleton formula and positive certificate
+whenever p<p'<1. The negative statement therefore identifies the precise
+absence of eligible cutsets, not a general failure of essential enhancement.
+See [the multi-enhancement obstruction guide](PARALLEL-MULTI-ENHANCEMENT-OBSTRUCTION.md).

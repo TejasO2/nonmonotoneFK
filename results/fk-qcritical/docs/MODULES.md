@@ -709,6 +709,8 @@ order. Read the actual imports when editing.
 
 | `DetourFreeSourceLimits` | Any strict cofinal wide source subsequence with selected detour-free stages uses source/free exact conditional-law identity to reach highPrimalStageLaw; full convergent frequently-detour-free sequence singleton identified, eventual condition gives convergence directly. Nonempty class includes nonclosed picket stage, and at ordinary supercritical hp is contained in actual source DLR/FK through existing high-law membership. Not arbitrary-tail/source family membership.
 
+| `ParallelMultiEnhancementObstruction` | Sole-open enhanced connection witness defeats cutsets forced to avoid enhanced labels. On actual parallel bank, distinct e,a in A force certificate event empty, probability and lower cutset weight zero and the entire lower law base product. Genuine normalized FK marginal>p for interior q<1,p. A subsingleton recovers the positive singleton certificate formula; finite obstruction only. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

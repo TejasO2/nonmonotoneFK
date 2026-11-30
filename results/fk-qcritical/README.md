@@ -390,6 +390,8 @@ theorem whose name resembles a result in the paper.
 
 - [Cofinal detour-free source limits](docs/DETOUR-FREE-SOURCE-LIMITS.md): arbitrary wide schedules and strictly increasing selected detour-free stages still converge to highPrimalStageLaw; convergent frequently-detour-free full sequences have the same unique limit, and eventual detour-freeness proves convergence. The explicit nonempty class is witnessed by nonclosed picket fence. No arbitrary-source tail agreement or direct source-weak-limit identification.
 
+- [Sharp multi-shared-bank enhancement obstruction](docs/PARALLEL-MULTI-ENHANCEMENT-OBSTRUCTION.md): sole-open enhanced witness defeats eligible cutsets. Non-subsingleton A forces empty certificate and full lower law=base Bernoulli product, whereas normalized FK has open marginal>p for interior q<1,p. A subsingleton recovers strict singleton enhancement; no generic AG/no-go.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
