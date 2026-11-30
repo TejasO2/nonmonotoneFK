@@ -59,3 +59,13 @@ nonpercolating dominant, arbitrary dependent coupling, infinite-volume DLR,
 source-family singleton, Theorem 5.1, enhanced phase or critical-threshold
 conclusion. See also the finite sealed-fibre and unsealed-bypass analysis in
 [Disagreement FK fibres](DISAGREEMENT-FK-FIBRES.md).
+
+## Quantitative nonmonotone extension
+
+The follow-up [QuantitativeStoppedMixture](QUANTITATIVE-STOPPED-MIXTURE.md)
+turns the enclosed interchange into the sharp estimate: candidate-cylinder
+disagreement is at most nonenclosure plus interchange defect; exact invariance
+leaves only nonenclosure with coefficient one. If every finite support is
+enclosed asymptotically and any approximate defect vanishes, the mixed marginals
+are equal without monotonicity. Constructing regions and proving these residuals
+vanish remain model-specific open inputs.

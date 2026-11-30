@@ -583,3 +583,4 @@ import FK.DualGlobalUniqueness
 import FK.PeierlsTail
 import FK.AnchoredBlockRecurrence
 import FK.PcPred
+import FK.QuantitativeStoppedMixture

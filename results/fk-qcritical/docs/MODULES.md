@@ -749,6 +749,8 @@ order. Read the actual imports when editing.
 | `AnchoredBlockRecurrence` | Poincaré recurrence plus invariant zero-one gives almost-sure infinitely frequent visits to any positive-mass event under ergodicity. Exact covariance of anchored contact core, attachment and incidence-avoiding external arm identifies inverse-power translates, instantiated above pc along every nonzero square translation. Recurrence not disjointness, density or coarse percolation. |
 | `PcPred` | Nonbacktracking removes predecessor after first step, counting (b+1)b^n self-avoiding paths and Arm_{n+1}≤p(b+1)(pb)^n. Hence 1/(d-1)≤pc, grid pc≥1/3, and source singleton/nonpercolation when 3*upperRateNN<1 (or 3*prime q,p<1), including q=1/2,p=1/6. Not sharp/critical exponential-decay theorem. |
 
+| `QuantitativeStoppedMixture` | Adaptive swap exactly identifies enclosed first and second cylinders. Candidate disagreement≤nonenclosure+enclosed pushforward defect, uniform TV residual+ε, and residual alone with exact interchange coefficient one. Vanishing residual/defect for every finite support yields candidate equality without monotonicity; shared-latent mixtures inherit. One-bit sharpness included. Analytic hypotheses, no region/FK realization or Theorem 5.1. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

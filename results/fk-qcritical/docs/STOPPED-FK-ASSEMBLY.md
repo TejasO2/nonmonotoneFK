@@ -92,3 +92,12 @@ mixtures. A finite three-component example really has dependent candidates and
 fails full source exchange, while retaining its sealed/free regional
 interchange and normalized stopped-history identities. Componentwise
 invariance and all selection/cofinality inputs remain explicit.
+
+## Fixed-stage residual rather than only the cofinal wrapper
+
+The later [QuantitativeStoppedMixture](QUANTITATIVE-STOPPED-MIXTURE.md) proves
+directly that the good enclosed event has equal candidate masses and bounds
+their total disagreement by nonenclosure, coefficient one. It adds an
+approximate-interchange defect and proves full candidate equality from vanishing
+residuals for every finite support, with no monotone selection. That is a new
+analytic reduction, not a replacement for the missing FK region construction.

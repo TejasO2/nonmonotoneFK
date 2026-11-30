@@ -3138,3 +3138,22 @@ nonpercolating for 3p<1. The existing upper-root source theorem extends to
 nonpercolation at q=1/2,p=1/6 where prime=2/7. This is a first-moment estimate,
 not sharp/exponential subcritical, pc=1/2, Harris/Kesten or AG. See
 [the nonbacktracking guide](PC-PRED.md).
+
+
+## Quantitative nonmonotone stopped-interchange reduction
+
+`FK.QuantitativeStoppedMixture` shows the selected enclosure event is exactly
+interchange-invariant and swaps second into first cylinder there. The remaining
+outside masses are bounded by nonenclosure with coefficient one; if the swap is
+only approximate, an additional enclosed pushforward defect is explicit and a
+uniform TV error ε yields residual+ε. Exact interchange gives residual alone,
+verified sharp by a one-bit Dirac example. Original-marginal versions are proved.
+
+Residual and error tending to zero identify a fixed cylinder without monotone
+regions or pointwise cofinality. Vanishing residual for every finite support and
+zero/vanishing defect identify the full candidate measures. Shared-latent finite
+PMF mixtures inherit this from componentwise invariance. This advances the
+analytic target for adaptive FK region work, but does not construct those
+regions, establish residual-vanishing, control a genuinely approximate defect,
+or complete arbitrary-dominant Theorem 5.1 or any main paper theorem. See
+[the quantitative stopped-mixture guide](QUANTITATIVE-STOPPED-MIXTURE.md).

@@ -420,6 +420,8 @@ theorem whose name resembles a result in the paper.
 - [Anchored block recurrence](docs/ANCHORED-BLOCK-RECURRENCE.md): Poincaré recurrence plus ergodicity gives infinitely frequent positive-mass orbits, with exact covariance of entire anchored certificates and explicit inverse-power translates above pc. No block disjointness/density or coarse percolation claim.
 - [Nonbacktracking first moments](docs/PC-PRED.md): predecessor exclusion gives (b+1)b^n lists and Arm_{n+1}≤p(b+1)(pb)^n, hence pc≥1/(d-1) and grid pc≥1/3. Upper-rate source singleton/nonpercolation extends to 3*upperRateNN<1, including q=1/2,p=1/6; no sharp threshold or enhanced result.
 
+- [Quantitative stopped interchange and nonmonotone convergence](docs/QUANTITATIVE-STOPPED-MIXTURE.md): enclosed first/second cylinders transport exactly, giving disagreement≤nonenclosure+pushforward defect and coefficient-one residual under exact invariance. Vanishing residual per finite support and vanishing defect prove candidate marginal equality without monotonicity; shared-latent mixture forms and one-bit sharpness included. No actual FK region construction or Theorem 5.1 completion.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
