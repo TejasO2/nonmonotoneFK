@@ -815,6 +815,8 @@ order. Read the actual imports when editing.
 
 | `PcSquareNineExponent` | For r=11025p^9, rho=r^(1/9), K=max(1,4p/r), all-residue arms ≤4p r^floor((n-1)/9), hence Krho^n incl zero. Point-to-point decay K rho^lvl and real χ≤K((1+rho)/(1-rho))^2 by exact Z series. Arbitrary actual source-FK at 11025 upperRate^9<1 inherits; q=1/2,p=711/3289 passes, eight-block fails. No endpoint, ten-block kernel, new pc or uniqueness mechanism. |
 
+| `UpperLeftCrossing` | Exact upper/lower midline-overlapping contact split, finite-cylinder monotonic selected crossings, and actual y↦2m−y graph reflection preserving orientation/maps and giving equal Bernoulli masses. Equal-mass FKG square-root bound plus critical crossing≥1/2 gives both half-contact masses ≥1−sqrt(1/2)≥1/4 uniformly on every even square. Not wide/hard-aspect RSW, adaptive lowest path factorization or Harris/Kesten. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

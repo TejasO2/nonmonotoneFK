@@ -3655,3 +3655,21 @@ bounds by established upper comparison/q=1 identification. The explicit q=1/2,
 p=711/3289 case has rate 711/2000 and fails the eight-block test but passes the
 new one. There is no endpoint argument, new pc lower bound, depth-10 kernel
 proof, RSW, uniqueness or main-paper theorem. See [the exponent guide](PC-SQUARE-NINE-EXPONENT.md).
+
+
+## Uniform selected square-crossing probability, not wide RSW
+
+`FK.UpperLeftCrossing` selects actual horizontal crossings with left-wall
+contact above or below the midpoint, proves their union and finite-coordinate
+measurability/monotonicity, and constructs the exact reflected grid isomorphism
+exchanging them. In the abstract equal-mass FKG estimate, the existing union
+bound plus intersection≥a² gives (1−a)²≤1−P(A∪B), with the one-square-root step
+correctly using 1−a≥0.
+
+On every even square at p=1/2, both selected masses are consequently at least
+1−sqrt(1/2) and at least 1/4, uniformly in m. This is not just a square-crossing
+probability renamed as RSW, but a selected subevent input to its classical
+lowest-crossing argument. No random-lowest-path normalized stratification,
+vertical-join crossing identity, adaptive independence or fixed-aspect RSW has
+been inferred. Harris/Kesten and all general main-paper gaps remain open. See
+[the selected crossing guide](UPPER-LEFT-CROSSING.md).

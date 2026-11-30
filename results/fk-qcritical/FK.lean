@@ -619,3 +619,4 @@ import FK.PcSquareNine
 import FK.ApproximateStoppedJointSharpness
 import FK.RepeatedOpenStoppedHistory
 import FK.PcSquareNineExponent
+import FK.UpperLeftCrossing

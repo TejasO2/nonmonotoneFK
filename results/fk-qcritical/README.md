@@ -484,6 +484,8 @@ theorem whose name resembles a result in the paper.
 
 - [Nine-block all-distance decay and susceptibility](docs/PC-SQUARE-NINE-EXPONENT.md): for r=11025p^9 and rho=r^(1/9), arms and actual origin-to-x probabilities obey Krho^n with explicit prefactor. Exact Z-series give finite real susceptibility ≤K((1+rho)/(1-rho))^2. Every actual source law at 11025 upperRate^9<1 inherits, including q=1/2,p=711/3289 beyond eight-block. Strict windows only; no depth-10, critical-value or new uniqueness claim.
 
+- [Selected upper/lower square crossings](docs/UPPER-LEFT-CROSSING.md): upper/lower contact events exactly cover ordinary crossing, with verified finite-cylinder measurability and actual grid reflection exchanging them. Equal Bernoulli masses and FKG give 1−sqrt(1−P(cross)) lower bounds, hence ≥1−sqrt(1/2)≥1/4 in either half at every even scale. Selected-square input only; no wide RSW, lowest-contour conditioning or Harris/Kesten.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

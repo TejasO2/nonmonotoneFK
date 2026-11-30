@@ -1051,8 +1051,10 @@ The final package from the batch, [RepeatedOpenStoppedHistory](results/fk-qcriti
 
 The next accepted analytic module, [PcSquareNineExponent](results/fk-qcritical/docs/PC-SQUARE-NINE-EXPONENT.md), upgrades the nine-block first-moment estimate to genuine all-distance exponential decay and finite real susceptibility. The exact majorant is $K((1+\rho)/(1-\rho))^2$ at $r=11025p^9$, $\rho=r^{1/9}$, and every actual source-FK member in the strict $11025\,\operatorname{upperRateNN}^9<1$ window inherits it. At $q=1/2,p=711/3289$ the new test holds while eight-block fails. No depth-10 kernel certificate, new critical bound or new DLR mechanism is claimed.
 
-Current release check: **9,755 build jobs**, **6,775 audited declarations**, and
-**623 documented FK modules**.
+[UpperLeftCrossing](results/fk-qcritical/docs/UPPER-LEFT-CROSSING.md) adds a genuinely scale-uniform probabilistic input, without promoting it to RSW. Its upper/lower left-contact events exactly cover every ordinary even-square crossing and are exchanged by an explicit graph-grid reflection. Their equal masses and ordinary FKG yield selected-crossing probabilities at least $1-\sqrt{1-P(\mathrm{Cross})}$, hence at least $1-\sqrt{1/2}\ge1/4$ in either half at every even scale at $p=1/2$. Lowest-crossing strata, support separation and wide-box amplification remain open; no Harris/Kesten or FK theorem is inferred.
+
+Current release check: **9,756 build jobs**, **6,786 audited declarations**, and
+**624 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
