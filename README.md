@@ -683,8 +683,25 @@ and exact root-theta/probability characterizations of primal/dual exact-one
 coexistence. Excluding such coexistence yields pc≥1/2 conditionally; no planar
 arms, RSW or threshold equality is claimed.
 
-Current release check: **9,653 build jobs**, **5,317 audited declarations**, and
-**523 documented FK modules**.
+Two more finite-volume inputs now strengthen the ordinary threshold program. The
+[self-dual crossing module](results/fk-qcritical/docs/SELF-DUAL-CROSSING.md)
+proves $1\le P_p(\operatorname{Cross}_n)+P_{1-p}(\operatorname{Cross}_n)$
+for positive $n$, hence its $1/2$ crossing bound, but not the reverse event
+equality, RSW or Kesten completion.
+
+The [adaptive-frontier defect estimate](results/fk-qcritical/docs/ADAPTIVE-FRONTIER-DEFECT.md)
+bounds same-base canonical DLR cylinder disagreement by the common upper law's
+missing stratum mass, with limiting/zero corollaries. It does not construct
+zero-defect replacements or general source uniqueness.
+
+The [acyclic FK window](results/fk-qcritical/docs/EMPTY-CUTSET-WINDOW.md)
+proves actual constant-free shifted-metric DLR nonpercolation on the reduced-word
+tree for $q>1$ and $1/4<p<q/(q+3)$, including an explicit prime-product member.
+This is not canonical SourceFK/source-DLR uniqueness, a $q<1$ window, or general
+AG enhancement.
+
+Current release check: **9,656 build jobs**, **5,377 audited declarations**, and
+**526 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

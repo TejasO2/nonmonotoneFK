@@ -324,6 +324,9 @@ theorem whose name resembles a result in the paper.
 - [Cactus enhanced unit-total reduction](docs/CACTUS-ENHANCED-UNIT-TOTAL.md): exact source-family/all-convention singleton once the literal enhanced dominant has unit stratum totals in the established positive-radius window. Zero-rate and q=1,pc0 nonvacuity; the positive-q<1 strict-window unit-total identity and singleton remain open.
 - [Tail trims determine same-specification DLR](docs/RESIDUAL-TAIL-DLR.md): tail-measurable specification liminfs plus reverse martingales and cylinder totality give μ=ν iff their real tail-event masses agree; source-DLR and nonexchangeable-product corollaries retain shared-DLR/residual inputs. Not general source uniqueness.
 - [Critical self-duality and coexistence](docs/CRITICAL-SELF-DUALITY.md): exact self-dual law at 1/2, dual Burton–Keane, measurable primal/dual exact-one coexistence and exact theta/zero-one characterizations. Conditional Harris reduction only; no arms, critical nonpercolation, RSW, threshold equality or FK phase.
+- [Self-dual box-crossing inequalities](docs/SELF-DUAL-CROSSING.md): rotated/complemented actual square-grid Bernoulli transport and honest dual-to-primal walks imply 1≤P_p(Cross)+P_{1-p}(Cross), with ≥1/2 primal and ≤1/2 dual at 1/2. No reverse equality, RSW, critical percolation or FK phase.
+- [Adaptive frontier defects](docs/ADAPTIVE-FRONTIER-DEFECT.md): selective joint stopped one-stage replacement plus a quantitative non-DLR upper-law defect controlling canonical-DLR cylinder disagreement; vanishing implies equality. No zero-defect common dominant or general Theorem 5.1 construction.
+- [Acyclic prime-rate FK window](docs/EMPTY-CUTSET-WINDOW.md): empty cutsets give full prime-rate comparison, Ultra.G acyclicity and genuine constant-free product DLR membership yield nonpercolation for q>1 at 1/4<p<q/(q+3). Restricted to shifted metric/free DLR, not canonical SourceDLR, q<1 or general AG.
 
 ## Verify the code
 

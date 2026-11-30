@@ -1760,3 +1760,51 @@ but the actual one-contact alternating arms, planar contradiction, Harris
 critical nonpercolation and RSW/lower-supercritical Kesten argument remain
 unproved. Criticality equality and all FK phase consequences remain separate.
 See [the self-dual coexistence guide](CRITICAL-SELF-DUALITY.md).
+
+## Self-dual crossing inequalities
+
+`FK.SelfDualCrossing` constructs the concrete quarter-turn/complement Bernoulli
+configuration map on the real square grid. Its dual honest cell walks transport
+to primal open paths in matching boxes, and the public finite-box XOR plus exact
+Bernoulli pushforward gives
+$1\le P_p(\operatorname{Cross}_n)+P_{1-p}(\operatorname{Cross}_n)$ for every
+$n>0$. At $1/2$, the primal crossing probability is at least $1/2$ and the honest
+dual one at most $1/2$. Only one event inclusion is known: the reverse equality
+is missing, as are aspect-ratio RSW/gluing, block supercriticality and Harris'
+coexistence exclusion. This is a real finite-volume input, not $p_c=1/2$ or a
+FK phase theorem. See [the self-dual crossing guide](SELF-DUAL-CROSSING.md).
+
+## Adaptive-frontier quantitative defects
+
+`FK.AdaptiveFrontierDefect` weakens the analytic joint-stopped criterion to
+conditional-equality at one deterministic sufficient stage, proved by the tower
+property. Independently it defines `totalDefect ρ T = 1 - Σ_s stratumTerm ρ T s`
+after taking real values. Two finite-region canonical DLR laws under one common
+arbitrary upper law differ on an enclosed cylinder by at most that defect.
+This uses the exact DLR event/region expansion and unit lower totals; `ρ` itself
+need not be DLR. Defects tending to zero at a fixed base or zero defects at all
+bases imply the corresponding cylinder/law equality. The geometric source
+wrapper correctly retains its named nonpercolation hypotheses.
+
+The remaining problem is genuinely to construct zero- or vanishing-defect upper
+replacements, or to establish actual joint stopped conditional agreement—not to
+merely assume that it vanishes. General Theorem 5.1, arbitrary-dominant existence and
+all-boundary uniqueness remain open. See
+[the defect/replacement guide](ADAPTIVE-FRONTIER-DEFECT.md).
+
+## Actual enhanced-phase theorem on the reduced-word tree, at restricted DLR scope
+
+`FK.EmptyCutsetWindow` exploits the full FK gap from empty closed-cutset
+certificates. On finite labelled forest boxes, the prime-rate Bernoulli product
+is exactly the free FK law and hence a genuine constant-free DLR member. The
+actual reduced-word tree is proved acyclic by descendant-prefix cuts. Its
+shifted metric-box/constant-free DLR class is nonempty and every member is
+nonpercolating when $q>1$ and $1/4<p<q/(q+3)$, since the exact prime parameter
+is below the proved ordinary critical value $1/4$. This is an actual FK phase
+window above the ordinary critical rate, using no AG invocation.
+
+The scope is specifically the reduced-word tree with constant-free assignment
+on the chosen metric exhaustion. It does not prove source/canonical exterior-
+component class membership or equality, a singleton, a $q<1$ or square-grid
+enhanced window, or general Aizenman–Grimmett enhancement. See
+[the acyclic FK window guide](EMPTY-CUTSET-WINDOW.md).

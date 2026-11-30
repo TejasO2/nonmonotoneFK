@@ -516,3 +516,6 @@ import FK.SquareCycleEnhancement
 import FK.CactusEnhancedUnitTotal
 import FK.ResidualTailDLR
 import FK.CriticalSelfDuality
+import FK.SelfDualCrossing
+import FK.AdaptiveFrontierDefect
+import FK.EmptyCutsetWindow
