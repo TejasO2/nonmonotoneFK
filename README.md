@@ -1055,8 +1055,10 @@ The next accepted analytic module, [PcSquareNineExponent](results/fk-qcritical/d
 
 Two new accepted packages strengthen different quantitative aspects without closing the source-class gaps. [HighSourceDualDecay](results/fk-qcritical/docs/HIGH-SOURCE-DUAL-DECAY.md) proves explicit exponential two-point and arm bounds, exact arm limit zero and finite susceptibility for **every** actual high-source dual in $4(1-r)<1$, directly from the arbitrary-law upper comparison; no crossed-DLR or low-source premise appears. [RepeatedOpenGlobalMixture](results/fk-qcritical/docs/REPEATED-OPEN-GLOBAL-MIXTURE.md) sums all positive first-open strata into one normalized tagged probability law with actual geometric weights, exact point-mass/history/restart products, literal global stopping-fibre conditionals and global renewal. Its complete stopped left candidates agree, while both actual exterior laws are computed and remain different with masses $7/18$ versus $7/24$. Neither result is a source singleton, tail identity or Theorem 5.1 completion.
 
-Current release check: **9,758 build jobs**, **6,816 audited declarations**, and
-**626 documented FK modules**.
+[NormalizedFrontierResidual](results/fk-qcritical/docs/NORMALIZED-FRONTIER-RESIDUAL.md) supplies a new positive-defect replacement mechanism for arbitrary dominants. Lower-minus-upper frontier gaps are proved to form a normalized finite-region PMF, with explicit per-region conditional probabilities and exact posterior disintegration. For lower DLR laws $\mu,\nu$ under a common upper law, the exact identity $\mu(A)-\nu(A)=d(\mathrm{Posterior}_\mu-\mathrm{Posterior}_\nu)$ permits positive defects whose normalized residual deviations vanish. Actual geometric source-DLR wrappers admit arbitrary nonpercolating non-DLR dominants. The required posterior coequality/convergence is still an explicit unproved input, and no source singleton or Theorem 5.1 claim is made.
+
+Current release check: **9,759 build jobs**, **6,831 audited declarations**, and
+**627 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

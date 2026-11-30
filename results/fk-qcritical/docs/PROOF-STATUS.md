@@ -3694,3 +3694,24 @@ Actual exterior pushforwards are not conflated: their all-open masses remain
 finite-family stopped-process construction but not arbitrary adaptive selection,
 an ordered-right equality, tail-DLR/source singleton or Theorem 5.1. See
 [the global mixture guide](REPEATED-OPEN-GLOBAL-MIXTURE.md).
+
+
+## Positive-defect normalized residual replacement
+
+`FK.NormalizedFrontierResidual` transports frontier mismatch through an exact
+normalized posterior instead of requiring an upper unit-total identity or a
+vanishing defect. Stochastic domination makes lower-minus-upper gaps nonnegative;
+the lower DLR unit total divides them by positive d to sum one. Those weights
+make a PMF on finite regions. Event gaps use the same denominator, yielding
+conditional values in [0,1] and exact PMF-weighted posterior disintegration,
+including a zero convention on null regions rather than invented positive mass.
+
+At any enclosed cylinder, subtracting two lower decompositions gives exactly
+defect·(posteriorμ−posteriorν). This is a new route: positive d need not tend
+to zero if normalized residual deviation tends to zero. Canonical finite-region
+and actual geometric all-region SourceDLR wrappers cover arbitrary common
+nonpercolating non-DLR dominants, with source conversion supplied by domination.
+No posterior convergence, upper sequence, selected stopped strata or family
+singleton is derived. The upper event-series reference is expressly not called
+an actual upper event probability. General Theorem 5.1 remains open. See
+[the normalized-residue guide](NORMALIZED-FRONTIER-RESIDUAL.md).

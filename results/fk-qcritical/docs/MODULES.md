@@ -820,6 +820,8 @@ order. Read the actual imports when editing.
 | `HighSourceDualDecay` | Every actual high SourceFK dual, without crossed-DLR/low-source premises, inherits complementary eight-block upper product comparison. Two-point masses ≤K rho^lvl, arm masses ≤K rho^n tend to zero, and real susceptibility is finite with K((1+rho)/(1-rho))^2. 4(1-r)<1 rigorously implies 4067(1-r)^8<1. No conditional DLR, high singleton/tail or main theorem follows. |
 | `RepeatedOpenGlobalMixture` | Sum raw positive first-open tag/padded-history/restart fibres gives normalized global law with (1/9)^n*(8/9) geometric weights, full-mass partition, exact point/history/commonMeasure conditional products and global renewal. Literal stopIndex conditionals have these products. Stopped left candidates agree globally/fibrewise; true exterior all-open masses 7/18 vs 7/24 remain distinct. No null-fibre law, arbitrary adaptive selector, exterior/tail/source uniqueness or Theorem 5.1. |
 
+| `NormalizedFrontierResidual` | Positive upper defect normalizes nonnegative lower-minus-upper frontier gaps to a PMF(Finset V); unit lower total gives exact sum one. Normalized event gap ≤ full gap gives residual posteriors in [0,1] and explicit per-region conditional probabilities with zero-null convention and PMF disintegration. Exact μ−ν=defect*(posteriorμ−posteriorν); coequality/deviation→0 identifies finite-region canonical and geometric source-DLR laws below arbitrary nonpercolating non-DLR dominants. Posterior convergence is NOT derived; upper reference series not called an actual upper law. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
