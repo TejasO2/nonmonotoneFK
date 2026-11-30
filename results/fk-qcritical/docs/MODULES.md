@@ -769,6 +769,8 @@ order. Read the actual imports when editing.
 
 | `AlternatingZeroOne` | Deterministic alternating mask plus infinite-cluster finite-change invariance and cylinder independence gives Kolmogorov zero–one law for actual AltPerc. Previous positive supercritical mass upgrades to mass one: zero for 6ps≤1, one for 6ps>1, OR version included. Both class sub-fixed bounds give positive fixed-vertex cluster probability exactly above threshold, without transitivity. Not simultaneous vertices, uniqueness or FK. |
 
+| `FirstCrossingExteriorSimpleCycle` | The cap's four-edge closed walk is a genuine IsCycle: explicit detour has four pairwise-distinct vertices and base edge excluded from its three detour edges via exhaustive Sym2 cases. Both top-dart orientations and every capped first-height realization covered. Existing p³ mass unchanged; no RSW/FK/main-theorem statement. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

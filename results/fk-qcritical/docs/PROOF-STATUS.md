@@ -3304,3 +3304,15 @@ that true at every fixed vertex with exactly the same threshold. No automorphism
 or retained-forest transitivity is used. There is no fixed-point probability
 formula, simultaneous all-vertex percolation, cluster uniqueness, FK or paper-
 level conclusion. See [the zero–one guide](ALTERNATING-ZERO-ONE.md).
+
+
+## First-height exterior caps are simple four-cycles
+
+`FK.FirstCrossingExteriorSimpleCycle` unfolds the canonical cap detour and proves
+all four vertices distinct, giving a genuine path rather than merely a walk. It
+also exhausts unordered-edge equality cases to exclude the horizontal base from
+all three exterior detour edges, with reverse orientation handled separately.
+`Walk.cons_isCycle_iff` thus gives an actual IsCycle of length four at either
+top-dart orientation, and every capped first-height realization contains one.
+The previous p³ mass theorem is unchanged and no RSW, FK or criticality assertion
+is added. See [the simple-cycle guide](FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md).

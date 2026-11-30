@@ -593,3 +593,4 @@ import FK.OpenRegion
 import FK.PcSquareFour
 import FK.AlternatingOneShot
 import FK.AlternatingZeroOne
+import FK.FirstCrossingExteriorSimpleCycle

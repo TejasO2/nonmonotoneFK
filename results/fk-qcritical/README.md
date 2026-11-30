@@ -438,6 +438,8 @@ theorem whose name resembles a result in the paper.
 
 - [Alternating-tree zero–one and fixed-vertex phase](docs/ALTERNATING-ZERO-ONE.md): ambient finite-change tail invariance and cylinder independence upgrade supercritical AltPerc mass to one. Both class sub-fixed positive bounds also prove each fixed vertex has positive infinite-cluster probability exactly above 6ps=1, without transitivity, simultaneous-survival, uniqueness or FK claim.
 
+- [Simple first-height exterior cap cycles](docs/FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md): explicit detour vertices are pairwise distinct and base edge excluded from all cap edges, so the previous closed 4-walk is now a genuine IsCycle in either top-dart orientation and every capped realization. No change to the p³ mass formula, RSW or criticality.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this

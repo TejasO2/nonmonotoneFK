@@ -52,3 +52,11 @@ contour independence. No first-height lower bound, new crossing recursion,
 fixed-aspect RSW, infinite arm, block percolation, FK/DLR, criticality or
 Harris–Kesten statement follows. See the underlying
 [first-crossing contour](FIRST-CROSSING-CONTOUR.md).
+
+## The cap walk is also simple
+
+The follow-up [FirstCrossingExteriorSimpleCycle](FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md)
+proves all four vertices of the canonical detour distinct and excludes the base
+edge from its edge list. `Walk.cons_isCycle_iff` therefore upgrades the closed
+four-walk above to an actual `IsCycle`, settling the simplicity gap left in this
+package without changing its exact $p^3$ mass identity.

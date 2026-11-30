@@ -1016,8 +1016,10 @@ The final package in this batch, [AlternatingOneShot](results/fk-qcritical/docs/
 
 The new [AlternatingZeroOne](results/fk-qcritical/docs/ALTERNATING-ZERO-ONE.md) package shows `AltPerc` is invariant under every finite ambient edge change and applies the actual inhomogeneous cylinder-independence zero–one law. Supercritical alternating percolation is therefore probability one, not merely positive. Both class sub-fixed points also give positive fixed-vertex infinite-cluster probability exactly above $6ps=1$, without needing transitivity or claiming simultaneous survival of all vertices.
 
-Current release check: **9,730 build jobs**, **6,463 audited declarations**, and
-**598 documented FK modules**.
+The subsequent [FirstCrossingExteriorSimpleCycle](results/fk-qcritical/docs/FIRST-CROSSING-EXTERIOR-SIMPLE-CYCLE.md) proves that each capped attachment really contains an `IsCycle` of length four, not just a closed walk. The three-edge detour has four pairwise-distinct vertices and the horizontal base is shown absent from its edges in either dart orientation. This strengthens deterministic geometry while leaving the exact $p^3$ Bernoulli mass identity, RSW and phase obligations unchanged.
+
+Current release check: **9,731 build jobs**, **6,468 audited declarations**, and
+**599 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

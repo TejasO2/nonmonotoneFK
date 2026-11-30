@@ -6648,3 +6648,8 @@ import FK.ExteriorMarkov
 #print axioms Ultra.oneShot_eq_one_iff
 #print axioms Ultra.altCluster_pos_of_one_lt_six_mul
 #print axioms Ultra.altCluster_pos_iff
+#print axioms FK.OrdinaryFirstCrossingExteriorCap.capDetour_isPath
+#print axioms FK.OrdinaryFirstCrossingExteriorCap.capBase_not_mem_capDetour_edges
+#print axioms FK.OrdinaryFirstCrossingExteriorCap.capDetour_base_isCycle
+#print axioms FK.OrdinaryFirstCrossingExteriorCap.exists_simple_cap_cycle
+#print axioms FK.OrdinaryFirstCrossingExteriorCap.exists_simple_cap_cycle_of_mem_cappedFirstHeight
