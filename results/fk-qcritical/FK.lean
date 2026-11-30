@@ -365,6 +365,7 @@ import FK.DeterministicDominator
 import FK.NormalizedFilter
 import FK.ArmCorrectionObstruction
 import FK.ArmMassLimit
+import FK.RootUniformSource
 import FK.ComparableNonpercolating
 import FK.ArbitraryFrontierTotal
 import FK.DominatedSourceCompactness
@@ -474,4 +475,5 @@ import FK.ConnectedTrifurcationCore
 import FK.TerminalForest
 import FK.ClosedStratumReverse
 import FK.ClosedFrontierLikelihoodLedger
+import FK.GlobalClosedResidual
 import FK.ExteriorForcedCellularSealed

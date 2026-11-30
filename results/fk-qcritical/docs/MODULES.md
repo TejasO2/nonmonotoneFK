@@ -565,6 +565,9 @@ order. Read the actual imports when editing.
 | `QuasiTransitiveTrace` | Pair-closed self-covered pivotal transport, exact involution reindexing and two actual finite-trace/infinite-product Margulis–Russo derivatives, including matched covering-support arm windows. Independent-product, finite dependent-window scope only; no non-self-covered rerouting, uniform-volume comparison, FK law or strict critical shift. |
 | `ArmMassLimit` | Continuity from above for inhomogeneous product masses, finite metric arm supports, decrement/increment convergence to root percolation and fixed-root subcritical baseline. Deactivation and source-window conclusions retain actual local maps or `DeactivationShift`; no root-uniform/general AG or main-theorem claim. |
 
+| `RootUniformSource` | Full automorphism transport of source device packages and actual upper laws, finite representative-minimum root-uniform window and global source weak-limit nonpercolation. Requires genuine representative-indexed `DeactivationShift`; no local-map construction, source-DLR branch or unconditional phase. |
+| `GlobalClosedResidual` | Exhaustive finite open-history/closed-history/noncofinal partition, arbitrary-event raw residual reconstruction for both actual distinct sources, exact noncofinal masses and positive-stage stability. Finite total probability only; no tail, cofinality, reverse-limit or uniqueness claim. |
+
 ## Reused external code
 
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott

@@ -1253,3 +1253,26 @@ bounds. Its source weak-limit window separately requires the actual
 but does not construct the geometric deactivation mechanism, prove root
 uniformity, or finish general AG/Theorems 1.4, 1.10 or 1.11. See
 [the arm-limit guide](ARM-MASS-LIMIT.md).
+
+## Root-uniform source windows and complete finite residuals
+
+`FK.RootUniformSource` transports actual `SourceEnhancementDevices` and their
+inhomogeneous product upper laws along automorphisms, including exact rooted-
+event pushforwards. It then takes a finite minimum of deactivation widths over
+vertex-orbit representatives and proves one positive radius for every root and
+for global percolation under every source weak limit at shared `p,q`. Every
+representative still needs a genuine device-indexed `DeactivationShift`; this is
+not a construction of local surgery, a source-DLR branch result or an
+unconditional enhanced phase theorem. See
+[the root-uniform guide](ROOT-UNIFORM-SOURCE.md).
+
+`FK.GlobalClosedResidual` adds the previously omitted noncofinal term to the
+finite two-component FK residual calculation. The two closed full-mask fibres
+and the noncofinal event are an exhaustive disjoint partition. Arbitrary-event
+masses for both actual source marginals are reconstructed with raw history
+weights, genuine conditionals and the retained noncofinal posterior. The exact
+identity is $(4/27)(3/4)+(1/54)0+(5/6)(2/3)=2/3$, and each noncofinal
+contribution is proved positive. This finite total-probability identity neither
+makes the distinct source laws equal nor supplies reverse limits, tail
+triviality, cofinality or Theorem 5.1. See
+[the global residual guide](GLOBAL-CLOSED-RESIDUAL.md).

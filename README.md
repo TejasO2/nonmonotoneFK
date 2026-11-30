@@ -502,8 +502,15 @@ under self-covering, not a strict FK critical shift. The second proves the neede
 continuity-from-above and fixed-root baseline; its deactivation/source-window
 conclusions retain the genuine local-map or `DeactivationShift` inputs.
 
-Current release check: **9,612 build jobs**, **4,714 audited declarations**, and
-**482 documented FK modules**.
+The next two checked components add a [conditional root-uniform source window](results/fk-qcritical/docs/ROOT-UNIFORM-SOURCE.md)
+and a [complete finite residual formula](results/fk-qcritical/docs/GLOBAL-CLOSED-RESIDUAL.md).
+The first takes finite orbit minima after genuine device/law transport and still
+requires every representative deactivation shift. The second retains the exact
+noncofinal mass $5/6$ in the finite source calculation; it is not a tail or
+uniqueness theorem.
+
+Current release check: **9,614 build jobs**, **4,751 audited declarations**, and
+**484 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.

@@ -268,6 +268,9 @@ theorem whose name resembles a result in the paper.
 - [Pair-closed quasi-transitive trace derivatives](docs/QUASI-TRANSITIVE-TRACE.md): exact self-covered pivot transport and actual finite-trace/infinite-product Margulis–Russo comparison on radius-dependent windows. Independent-product reference model only; no FK critical shift or general AG rerouting.
 - [Decreasing arm limits](docs/ARM-MASS-LIMIT.md): continuity from above, finite arm supports, root-arm mass convergence and the fixed-root subcritical baseline. Conditional deactivation/source-window wrappers retain their actual local-map or `DeactivationShift` hypotheses; no full enhanced phase follows.
 
+- [Root-uniform source nonpercolation](docs/ROOT-UNIFORM-SOURCE.md): exact device/upper-law automorphism transport and finite orbit-minimum windows for all roots and global percolation. Genuine representative deactivation shifts remain inputs; no local-map or unconditional phase theorem.
+- [Complete finite closed residual](docs/GLOBAL-CLOSED-RESIDUAL.md): exhaustive history/noncofinal partition and arbitrary-source-event total-probability reconstruction with the exact positive $5/6$ contribution. No reverse limit, cofinality or uniqueness inference.
+
 ## Verify the code
 
 The project pins `leanprover/lean4:v4.35.0`. Run these commands from this
