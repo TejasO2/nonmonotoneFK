@@ -14,6 +14,15 @@ Its sections 3–5 are the main formalization targets. Compiling a theorem
 establishes its Lean statement; fidelity to the paper must be checked separately
 against that source.
 
+## Literature and nondegenerate hypotheses
+
+The paper's source-to-library accounting is in [LITERATURE-INPUTS.md](LITERATURE-INPUTS.md).
+It distinguishes named cited inputs (`FK/Literature/*.lean`) from facts proved in
+this project; ordinary `Prop` hypotheses are not axioms, and no paper-internal
+uniqueness/coupling/Jordan condition becomes literature by being renamed. The
+Aizenman–Grimmett/BBR gap and Tomar's $Z^d$ resolution have a separate section.
+At this checkpoint, the main-theorem assembly is **not yet complete**. The cited inputs are identified, not all paper arguments are removed.
+
 ## 2. Read the model, not just theorem names
 
 The project uses several deliberately distinct representations:

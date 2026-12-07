@@ -162,3 +162,24 @@ error in the source or its Glauber coupling argument.
 `FK.PivotTradeAGRepair` and `FK.PivotTradeAGRepairIncrement` reimplement the
 mean-value step there. Uniformity of that constant over the approximation
 indices remains a separate unproved geometric input. See [the repair note](PIVOT-TRADE-WINDOW.md).
+
+
+## Literature boundary adopted for Phase 0/1
+
+The cited-input ledger is now [LITERATURE-INPUTS.md](LITERATURE-INPUTS.md), and
+`FK/Literature/` stores input hypotheses as explicit `Prop` arguments rather
+than custom axioms. This changes the *presentation* of the trust scope, not
+mathematical validity: only results invoked externally by the paper may become
+named assumptions. Paper-internal arguments must still be proved. In particular,
+Theorem 5.119/Theorem 1.9 is not transferred trivially to the literature by its
+citation to Grimmett's book, and the Jordan cofinality, adaptive-region joint
+conditional normalizers, and quasi-transitive product/FK comparison bridges
+remain unproved tasks, not hypotheses produced merely by this new directory.
+
+Essential enhancements are now anchored to BBR Conjecture 1 and valid parts of
+BBR Theorems 2–3, rather than silently depending on the original false path
+lemma. Tomar's arXiv:2611.00465 work resolving BBR Conjecture 1 for site
+percolation on every Z^d is cited in the ledger only at its specific source
+scope, not as a universal quasi-transitive `hAG` proof. Hausdorff continuous
+realizations and local dual finiteness are explicitly carried in the planar
+interfaces, which avoids the earlier graph-pair counterexample.

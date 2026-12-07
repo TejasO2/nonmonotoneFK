@@ -828,6 +828,14 @@ order. Read the actual imports when editing.
 
 | `PcSquareNineSecondMoment` | Actual Measure.count origin cluster, extended N² moment and exact Tonelli sum over ordered connection pairs, including infinite clusters. Joint≤sqrt(marginal product) uses no independence/FKG. Nine-block yields K sigma^(lvl x)sigma^(lvl y), summable pair probabilities and exact K((1+sigma)/(1-sigma))^4 raw-moment bound for every source-FK at 11025 upperRate^9 incl q=1/2,p=711/3289. Second raw moment finite/ne_top/real/ofReal; no higher moment/pc/uniqueness. |
 
+| `Literature.AGStrictShift` | Explicit Prop inputs for the AG/BBR strict critical shift (activation, thinning, positive-probability form). Real `AGShift.ActivationShift` / `DeactivationShift`, PositiveActivationBridge and existing FK-window conversions; no general path lemma asserted. BBR/Tomar scope sanitary check. Main AG external step, not Phase 2 assembly. |
+| `Literature.HarrisKesten` | Ordinary Bernoulli square-grid critical nonpercolation and exact critical rate as Prop hypotheses on actual `gridGraph`/`halfRate`. Includes proved `halfRate`-root-to-critical-supremum lower-bound bridge and weaker $p_c\ge1/4$ consistency result, not $p_c=1/2$ proof. |
+| `Literature.SharpPhase` | Names DT16/BH19 uniform subcritical exponential root-connection decay with explicit C,rho<1 and real graph metric. Ordinary positivity of root threshold from quasi-transitive hypotheses and full percolation event above threshold are proved independently here. |
+| `Literature.PlanarTopology` | Actual proper continuous realizes-primal/dual records and Jordan cluster-separation Prop at edge-equivalent nonpercolating dual; finite cellular/Euler duals already proved in library, with digon instance. No arbitrary-enumerated graph as placeholder or invented Jordan theorem. |
+| `Literature.SquareGridSanity` | Specific `Planar.NoInfiniteOpenCluster`/dual configuration implies square-grid `GlobalAtMostOne` via proved all-rectangle SignedGrid uniqueness, as a local instance ensuring the named planar class is not empty. |
+
+| `Literature` | Public root of the explicit cited-input `Prop` interfaces, adapters and sanity checks. Each cited input has a precise `Prop` statement, not an axiom declaration. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
