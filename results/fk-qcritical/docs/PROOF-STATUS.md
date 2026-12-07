@@ -3836,3 +3836,23 @@ dominator and a dominated law failing at-most-one. This eliminates a tempting
 shortcut from Proposition 4.2 to the cluster clause, not a source-FK theorem:
 the paper's dual geometry or an independent Burton–Keane argument remains
 required. See [the monotonicity guide](CLUSTER-COUNT-MONOTONICITY.md).
+
+## Exact sealed-region defect and its lower obstruction
+
+`FK/SealedRegionDefect.lean` takes the whole region as base and proves, for
+canonically closed-region DLR laws, the exact factorization
+$\mu(A\cap \mathrm{sealed})=\mu(\mathrm{sealed})\cdot\operatorname{free}(A)$.
+The normalized real-valued defect from the free finite-box mass is bounded by
+the unsealed mass. Two equally compared laws differ by at most the sum of
+their defects, and any common dominant controls those at most twice its own
+defect. The source version follows from nonpercolation and actual source-DLR
+geometry, without any coupling or fixed ordered-fibre conditional law.
+
+For every outgoing edge of a finite vertex region, that edge's open marginal is
+at most the sealed defect. Hence a dominant with uniform lower bound $\sigma>0$
+on every edge marginal has defect at least $\sigma$ for **every** finite
+region; its deterministic defect can never vanish. This proves the marginal
+sealed-region repair inapplicable to homogeneous positive Bernoulli dominants.
+It does not prove or disprove adaptive dominated uniqueness: adaptive common
+region/resampling structure remains necessary. See [the defect
+guide](SEALED-REGION-DEFECT.md).

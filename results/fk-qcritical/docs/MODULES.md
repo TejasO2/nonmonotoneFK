@@ -853,6 +853,8 @@ order. Read the actual imports when editing.
 
 | `ClusterCountMonotonicity` | Actual-grid countermodel: at-most-one is closed under neither coordinatewise direction, differs after one edge change (not tail), and fails under StochDom; contradicts no FK/source theorem. NonPercolating transfers downward and survives one edge change, proved and contrasted. |
 
+| `SealedRegionDefect` | Whole-base canonical sealed stratum = closed-frontier mass × finite free FK mass. Real defect/dominant bounds and vanishing-defect source uniqueness; outgoing marginal lower bound proves deterministic defects cannot vanish for uniform positive marginals. Adaptive problem remains. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

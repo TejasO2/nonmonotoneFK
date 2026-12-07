@@ -7212,6 +7212,29 @@ import FK.ExteriorMarkov
 #print axioms FK.ClusterCount.not_ae_globalAtMostOne_dirac_twoRows
 #print axioms FK.ClusterCount.domination_route_fails
 
+-- Exact sealed-region strata and deterministic defect obstruction.
+#print axioms FK.SealedRegionDefect.sealed
+#print axioms FK.SealedRegionDefect.measurableSet_sealed
+#print axioms FK.SealedRegionDefect.sealed_eq_ambientFrontier
+#print axioms FK.SealedRegionDefect.sealed_inter_eq
+#print axioms FK.SealedRegionDefect.exterior_real_eq_sealed_real
+#print axioms FK.SealedRegionDefect.real_mono
+#print axioms FK.SealedRegionDefect.real_univ
+#print axioms FK.SealedRegionDefect.real_le_one
+#print axioms FK.SealedRegionDefect.real_nonneg
+#print axioms FK.SealedRegionDefect.real_add_compl
+#print axioms FK.SealedRegionDefect.real_inter_add_sdiff
+#print axioms FK.SealedRegionDefect.abs_real_sub_le_defect
+#print axioms FK.SealedRegionDefect.sealed_mass_le_of_dominates
+#print axioms FK.SealedRegionDefect.eq_of_vanishing_defect
+#print axioms FK.SealedRegionDefect.eq_of_dominant_vanishing_defect
+#print axioms FK.SealedRegionDefect.subset_compl_sealed_of_crossing
+#print axioms FK.SealedRegionDefect.edge_marginal_le_sealed_defect
+#print axioms FK.SealedRegionDefect.uniform_marginal_defect_ge
+#print axioms FK.SealedRegionDefect.not_defect_vanishing_of_uniform_marginal
+#print axioms FK.SealedRegionDefect.source_eq_of_vanishing_defect
+#print axioms FK.SealedRegionDefect.abs_real_sub_le_dominant_defect
+
 -- Maximal stopped frontiers and source Lemma 2.1.
 #print axioms FK.Adaptive.NestedSumGeometry.freeInteriorFK
 #print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset

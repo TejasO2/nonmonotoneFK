@@ -16,6 +16,7 @@ resembles a result in the paper.
 
 ## Start here
 
+- [Sealed-region defect bounds and obstruction](docs/SEALED-REGION-DEFECT.md): exact marginal sealed-stratum identities, canonical/source defect bounds and vanishing-defect uniqueness—without a coupling—plus the outgoing-marginal proof that uniform positive Bernoulli dominants make these deterministic defects bounded away from zero. Adaptive frontier selection remains necessary; not general Theorem 5.1.
 - [Cluster-count monotonicity delimitation](docs/CLUSTER-COUNT-MONOTONICITY.md): actual square-grid rows prove nonpercolation transfers downward and survives an edge change, while at-most-one is closed in neither direction, is not tail-invariant, and fails under a genuine Dirac StochDom. This rules out shortcut arguments, not Theorem 1.11 or any source-FK statement.
 - [Exact classical square-grid cluster window](docs/SHARP-CLASSICAL-CLUSTER-WINDOW.md): for every source law at q<1, at-most-one for p≥1/2 from Harris and exactly-one for 1/2<p<1 from Kesten, via the exact complementary ordinary critical threshold and proved grid separation. Includes every compatible source-DLR convention, but not strong uniqueness, the enhanced δ″ window, q>1, or general planar geometry.
 - [Certified conditional planar transport](docs/CERTIFIED-PLANAR-TRANSPORT.md): actual graphic-dual certificate to conditional exterior-summation and nested-box equation (12), with finite/cofinal free-boundary determination at exterior at-most-one. Separate dual-label/global compatible geometry and final strong uniqueness remain.

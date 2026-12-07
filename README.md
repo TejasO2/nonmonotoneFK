@@ -35,6 +35,11 @@ cannot be transferred by the nonpercolation domination step or by a
 finite-change/tail shortcut. This is an obstruction to those proof routes,
 not a counterexample to Theorem 1.11.
 
+The new [sealed-region defect analysis](results/fk-qcritical/docs/SEALED-REGION-DEFECT.md)
+gives exact marginal closed-frontier identities, defect bounds, and a proof
+that uniformly positive outgoing edge marginals rule out vanishing deterministic
+sealed defects. This does not prove general dominated uniqueness; it identifies
+why the adaptive coupled region structure is indispensable.
 The two-class reduced-word tree now has a [complete two-rate critical criterion](results/fk-qcritical/docs/AG-TWO-RATE-CORNER.md). With $D=2b+s+4bs$, positive open-cluster percolation holds exactly when $D>1$ or $D=1,b=0$. Its previously excluded corner $(0,1)$ is proved to have probability one by an almost-sure alternating activation ray. The critical base curve remains $(1-s)/(2+4s)$; this is the Bernoulli tree model, not the paper's general AG, FK-window or uniqueness result.
 
 The explicit Husimi triangle cactus now has an [exact homogeneous criticality and
@@ -1087,8 +1092,8 @@ Two new accepted packages strengthen different quantitative aspects without clos
 
 This batch concludes with [PcSquareNineSecondMoment](results/fk-qcritical/docs/PC-SQUARE-NINE-SECOND-MOMENT.md), which proves a genuine finite second raw open-cluster moment—not merely a two-point susceptibility restatement. Its actual counting-measure cluster cardinality is integrated in ENNReal, and Tonelli gives the exact ordered-pair connection sum without truncating infinite clusters. The square-root marginal-product inequality uses no independence or FKG. Every actual source law under $11025\,\mathrm{upperRateNN}^9<1$ inherits finite $N^2$ expectation and an explicit closed-form bound. No higher moment, enhanced-phase or uniqueness claim is made.
 
-Current release check: **9,780 build jobs**, **7,064 audited declarations**, and
-**643 documented FK modules**.
+Current release check: **9,781 build jobs**, **7,085 audited declarations**, and
+**644 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
