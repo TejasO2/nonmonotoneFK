@@ -39,6 +39,24 @@ part of the implementation or Mathlib.
 | **L-SharpGT. Duminil-Copin–Tassion sharp phase transition**, and Beekenkamp–Hulshof generalization to quasi-transitive quasi-periodic edge weights: on suitable connected locally finite quasi-transitive graphs, subcritical percolation has finite mean cluster size/exponential connectivity decay and no infinite cluster; above the threshold there is a supercritical product percolation. DT16, CMP 343, 725–745 (2016), DOI 10.1007/s00220-015-2480-z; BH19, SPL 152, 28–34 (2019), DOI 10.1016/j.spl.2019.03.013. The main use here is existence of non-trivial sub/supercritical thresholds and, in Remark 1.12, the planar critical comparison. | Remark 1.5 ($p_c>0$); Remark 1.12 ($1-p_c(G^*)\ge p_c(G)$), and the existence half of Theorem 1.11 in the quasi-transitive plane case. Products on actual graphs are used rather than an abstract phase assertion. | **The ordinary supercritical-phase baseline and first-moment positive $p_c$ are proved locally, so those parts need no hypothesis.** The sharpness form and planar threshold relation are currently **named hypotheses** only at the exact graph/embedding class where none is proved. Verified ordinary-source and selected-source special windows are not taken to be a general proof of either result. |
 | **L-PlanarTopology. Standard plane-graph/Jordan/Euler inputs used without proof by BFO** (most explicitly [Gri06] §6.1). For a finite connected plane cell complex with local finiteness, the graph rotation/dual cycle-space construction detects components, the finite Euler relation holds, and the finite FK dual PMF has $p^*=q(1-p)/(p+q(1-p))$. For an infinite properly embedded locally finite plane graph and disjoint proper embedding dual, dual open components yield finite primal-open circuits and, conversely, primal cluster obstruction gives dual connection. The needed **configuration-dependent, cofinal** formulation is recorded in the Lean signature, not an arbitrary abstract graph-pair claim. | Theorem 1.11's at-most-one implication, finite duality relation (12), boundary conventions, and $1-p_c(G^*)\ge p_c(G)$ relation with sharpness. | Existing modules provide general spherical rotation systems, cycle-matroid Euler identities and actual finite normalized FK dualities; exact square-grid incidence, signed rectangle finite box duality, and dual nonpercolation $\Rightarrow$ primal at-most-one are proved there. **Discrete-square special case proved; general continuous/Jordan/cofinal realization remains a named hypothesis.** The named statement is deliberately compatible with those checked results and rejects the known counterexamples requiring local finiteness/proper embeddings. |
 
+## Confirmed planar-interface defect
+
+`FK/ProperPlaneDualCounterexample.lean` proves that the fields of the present
+`ProperPlaneDualGraph` record do **not** suffice to derive
+`PlanarDualTopology`. Its explicitly constructed two-ray record has proper
+vertex realizations and arbitrary continuous edge paths, but its all-open
+primal has two infinite clusters while the identity-complementary dual is all
+closed. Thus the named separation premise cannot be derived merely from those
+fields; it must either be supplied as the actual geometric input or the record
+must be strengthened with matched-edge embedding, face-incidence and
+noncrossing/Jordan compatibility.
+
+This is an obstruction in the repository interface, **not** a counterexample to
+Theorem 1.11 or to the separately stated
+`PlanarDualNonpercolationAtMostOne` predicate. See
+[the countermodel guide](PROPER-PLANE-DUAL-OBSTRUCTION.md). Existing finite
+Euler and discrete square-grid results are unaffected.
+
 ## Background and already-proved lemmas: no external hypothesis left
 
 The paper also uses FKG monotone coupling, Gla ber heat-bath/Markov

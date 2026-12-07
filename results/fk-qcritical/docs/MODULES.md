@@ -836,6 +836,17 @@ order. Read the actual imports when editing.
 
 | `Literature` | Public root of the explicit cited-input `Prop` interfaces, adapters and sanity checks. Each cited input has a precise `Prop` statement, not an axiom declaration. |
 
+| `SourceTheorem19Exact` | Literal strict-subcritical source Theorem 1.9 interface: the paper's strict max(p,p')<pc inequality itself implies p<1. Full source singleton/nonpercolation and all compatible DLR singletons; not the extended window. |
+| `SourceTheorem14Lt` | Full-source q<1 enhanced sandwich including deterministic endpoints and both phase windows, conditional on named AG activation on stars and thinning on cycles. No AG construction or strong uniqueness. |
+| `SourceTheorem14` | Joint source-scope Theorem 1.4 for q≠1. RegimeAGShifts asks only for the two named shifts consumed in the applicable regime. Both product bounds and zero/full actual percolation hold for every arbitrary-source FK law. |
+| `SourceTheorem14Gt` | Full-source q>1 enhanced sandwich including endpoints and both Theorem 1.4 phases, conditional only on the two explicit named AG shifts. Actual inhomogeneous products and percolation event, not uniqueness/AG construction. |
+| `Lemma21Stopped` | Arbitrary-source nested Lemma 2.1 stop/resume package: explicit canonical closed frontier, resumed conditionals, same free interior FK laws, and original-coordinate marginals. Interior p<1 and an initial edge; existing global equation (9) is audited, not renamed. |
+| `AGSourceShift` | Exact complement of activation/deactivation products and complemented failure events. Product 0–1 laws upgrade named positive-probability AG inputs to full shifts; no planar duality or unconditional AG theorem. |
+| `SourceUpperAssembly` | Enhanced upper comparison over every source FK law in both q regimes, zero-upper nonpercolation and source/DLR identification. AG-window reductions to Theorem 5.1 uniqueness, not that missing singleton proof. |
+| `CriticalSource` | Square-grid ordinary strict/critical source singleton windows from explicit Harris/Kesten hypotheses. Exact q<1,p=q/(1+q) and 1≤q,p=1/2 critical parameter specializations; not enhanced uniqueness. |
+
+| `ProperPlaneDualCounterexample` | Two disjoint all-open rays with all-closed identity dual satisfy the old ProperPlaneDualGraph record but refute its PlanarDualTopology. Confirms missing embedding/crossing/face compatibility, not a counterexample to Theorem 1.11. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,

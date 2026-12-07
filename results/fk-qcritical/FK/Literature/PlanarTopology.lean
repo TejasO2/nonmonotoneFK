@@ -8,7 +8,11 @@ import FK.SignedGridGlobalUniqueness
 Finite cellular/Euler/rotation duality is proved here and stays proved.  Only
 infinite cluster confinement (dual nonpercolation ⇒ primal at-most-one) is an
 explicit named input.  A proper plane-dual record supplies genuine continuous
-realizations of both graphs, rather than assuming any graph is planar. -/
+realizations of both graphs, rather than assuming any graph is planar. The
+fields of `ProperPlaneDualGraph` do not by themselves encode matched-edge
+embedding/face compatibility. `FK.ProperPlaneDualCounterexample` constructs a
+record for which `PlanarDualTopology` fails; one must supply that named
+separation property or strengthen the geometry package. -/
 
 open Classical MeasureTheory ProbabilityTheory
 open CurvatureVariance.Infra.Percolation FK.Configuration

@@ -7,12 +7,16 @@ Critical Point of the FK Model for q < 1*, arXiv:2512.16486v1.
 The actual finite FK model, both enhanced comparison propositions, and the finite
 Theorem 1.2 are proved for interior edge weights and $0\lt q$, $q\ne1$. There are
 also substantial dynamics, exploration, infinite-volume, reverse-conditioning,
-and duality results. The whole-paper statements of Theorems 1.4, 1.10, and 1.11
-remain open. Read [the proof-status guide](docs/PROOF-STATUS.md) before using a
-theorem whose name resembles a result in the paper.
+and duality results. Source-scope Theorem 1.4 is now assembled for both $q\ne1$
+regimes, conditionally on precisely the named AG enhancement inputs. Theorem
+1.10 still requires the general dominated-uniqueness step, and Theorem 1.11
+still requires its dual and genuine planar-geometry assembly. Read [the
+proof-status guide](docs/PROOF-STATUS.md) before using a theorem whose name
+resembles a result in the paper.
 
 ## Start here
 
+- [Exact source Theorem 1.9, full q≠1 enhanced phases, and Lemma 2.1 stopped fibres](docs/PHASE-2-SOURCE-ASSEMBLY.md): removes Theorem 1.9's redundant p<1 interface hypothesis; assembles the full source Theorem 1.4 in both non-Bernoulli regimes from precisely their named AG shifts; extends enhanced upper comparisons and Lemma 2.1 stop/resume identities to arbitrary source nestings; and derives explicit square-grid critical sources from Harris/Kesten. Theorem 1.10 still needs general dominant-dominated uniqueness, and Theorem 1.11 still needs genuine planar compatibility and dual assembly.
 - [Reading and repository guide](docs/START-HERE.md): prerequisites, build
   commands, notation, and how to find declarations.
 - [Proof status and remaining obligations](docs/PROOF-STATUS.md): what is

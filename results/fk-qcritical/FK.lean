@@ -627,3 +627,13 @@ import FK.CoarseStoppedFibre
 import FK.HighSourceFrontierCollision
 import FK.Literature
 import FK.PcSquareNineSecondMoment
+
+import FK.SourceTheorem19Exact
+import FK.SourceTheorem14Gt
+import FK.SourceTheorem14Lt
+import FK.SourceTheorem14
+import FK.Lemma21Stopped
+import FK.AGSourceShift
+import FK.SourceUpperAssembly
+import FK.CriticalSource
+import FK.ProperPlaneDualCounterexample

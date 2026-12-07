@@ -7078,3 +7078,99 @@ import FK.ExteriorMarkov
 #print axioms FK.Literature.finiteGraphicDual_of_rotation
 #print axioms FK.Literature.finiteEuler_nonvacuous_digon
 #print axioms FK.Literature.square_planar_separation_sanity
+
+-- Exact strict-subcritical source Theorem 1.9.
+#print axioms FK.SourceUniqueness.lt_one_of_upperRateNN_lt_criticalProb
+#print axioms FK.SourceUniqueness.theorem_1_9
+#print axioms FK.SourceUniqueness.theorem_1_9_existsUnique
+
+-- Full-source enhanced phase assembly in the q>1 regime.
+#print axioms FK.SourceTheorem14Gt.upperLaw_dominates_sourceFKMeasures_one_lt_q
+#print axioms FK.SourceTheorem14Gt.source_sandwich_one_lt_q
+#print axioms FK.SourceTheorem14Gt.theorem_1_4_source_one_lt_q
+#print axioms FK.SourceTheorem14Gt.theorem_1_4_source_one_lt_q_of_shifted_devices
+#print axioms FK.SourceTheorem14Lt.source_sandwich_q_lt_one
+#print axioms FK.SourceTheorem14Lt.theorem_1_4_source_q_lt_one
+#print axioms FK.SourceTheorem14Lt.theorem_1_4_source_q_lt_one_of_shifted_devices
+#print axioms FK.SourceTheorem14.RegimeAGShifts
+#print axioms FK.SourceTheorem14.theorem_1_4_source_ne_one
+
+-- The prior continuous plane-pair record lacks required compatibility.
+#print axioms FK.Literature.ProperPlaneDualCounterexample.twinRay
+#print axioms FK.Literature.ProperPlaneDualCounterexample.vertex
+#print axioms FK.Literature.ProperPlaneDualCounterexample.realization
+#print axioms FK.Literature.ProperPlaneDualCounterexample.dist_vertex_zero
+#print axioms FK.Literature.ProperPlaneDualCounterexample.finite_vertex_preimage_ball
+#print axioms FK.Literature.ProperPlaneDualCounterexample.malformedProperPlaneDualGraph
+#print axioms FK.Literature.ProperPlaneDualCounterexample.leftWalk
+#print axioms FK.Literature.ProperPlaneDualCounterexample.rightWalk
+#print axioms FK.Literature.ProperPlaneDualCounterexample.openConnected_left
+#print axioms FK.Literature.ProperPlaneDualCounterexample.openConnected_right
+#print axioms FK.Literature.ProperPlaneDualCounterexample.infinite_left
+#print axioms FK.Literature.ProperPlaneDualCounterexample.infinite_right
+#print axioms FK.Literature.ProperPlaneDualCounterexample.not_openConnected_left_right
+#print axioms FK.Literature.ProperPlaneDualCounterexample.not_globalAtMostOne_allOpen
+#print axioms FK.Literature.ProperPlaneDualCounterexample.eq_of_openConnected_allClosed
+#print axioms FK.Literature.ProperPlaneDualCounterexample.noInfiniteOpenCluster_allClosed
+#print axioms FK.Literature.ProperPlaneDualCounterexample.dualConfig_allOpen
+#print axioms FK.Literature.ProperPlaneDualCounterexample.noInfiniteOpenCluster_identity_dual_allOpen
+#print axioms FK.Literature.ProperPlaneDualCounterexample.not_planarDualTopology_malformed
+
+-- Maximal stopped frontiers and source Lemma 2.1.
+#print axioms FK.Adaptive.NestedSumGeometry.freeInteriorFK
+#print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset
+#print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset_finite
+#print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset_isClosed
+#print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset_eq_frontier_of_resume
+#print axioms FK.Adaptive.NestedSumGeometry.windowResume_cond
+#print axioms FK.Adaptive.NestedSumGeometry.windowResume_free_interiors
+#print axioms FK.Adaptive.NestedSumGeometry.windowCopyResume_free_interiors
+#print axioms FK.Adaptive.NestedSumGeometry.windowCopyTriple_eq_joint_map
+#print axioms FK.Adaptive.NestedSumGeometry.arbitrarySource_lemma21
+#print axioms FK.Adaptive.NestedSumGeometry.arbitrarySource_lemma21_original_marginals
+
+-- AG products under complement and positive-probability upgrades.
+#print axioms FK.AGShift.configurationComplement
+#print axioms FK.AGShift.complementedFailure
+#print axioms FK.AGShift.measurableSet_complementedFailure
+#print axioms FK.AGShift.coe_configurationComplement_apply
+#print axioms FK.AGShift.map_complement_deactProfile
+#print axioms FK.AGShift.map_complement_actProfile
+#print axioms FK.AGShift.complementedFailure_eq_preimage
+#print axioms FK.AGShift.map_complement_complementedFailure
+#print axioms FK.AGShift.deactivationShift_of_activationShift_complement
+#print axioms FK.AGShift.activationShift_of_deactivationShift_complement
+#print axioms FK.AGShift.activationShift_complement_iff_deactivationShift
+#print axioms FK.AGShift.map_complement_bernoulliProduct
+#print axioms FK.AGShift.complementedFailure_zeroOrOne
+#print axioms FK.Literature.AGStrictActivationShift.of_positiveProbability_of_zeroOne
+#print axioms FK.Literature.AGStrictShift.of_positiveProbability_complement_of_zeroOne
+#print axioms FK.Literature.percolating_activationShift_of_positiveProbability
+#print axioms FK.Literature.percolating_deactivationShift_of_positiveProbability_complement
+#print axioms FK.Literature.paperShiftInput_of_positiveProbability
+#print axioms FK.Literature.rootShift_of_positiveProbability
+#print axioms FK.Literature.percolating_activationShift_of_rootPositiveProbability
+#print axioms FK.Literature.paperShiftInput_of_rootPositiveProbability_of_AGStrictShift
+
+-- Full-source upper comparisons and enhanced-window reduction.
+#print axioms FK.SourceUpperAssembly.upperLaw_dominates_sourceFKMeasures_q_lt_one
+#print axioms FK.SourceUpperAssembly.upperLaw_dominates_sourceFKMeasures_one_lt_q
+#print axioms FK.SourceUpperAssembly.ae_nonPercolating_sourceFKMeasure_of_upperLaw_zero_q_lt_one
+#print axioms FK.SourceUpperAssembly.ae_nonPercolating_sourceFKMeasure_of_upperLaw_zero_one_lt_q
+#print axioms FK.SourceUpperAssembly.exists_sourceFKMeasure_nonPercolating_of_upperLaw_zero_q_lt_one
+#print axioms FK.SourceUpperAssembly.exists_sourceFKMeasure_nonPercolating_of_upperLaw_zero_one_lt_q
+#print axioms FK.SourceUpperAssembly.sourceFKMeasures_eq_sourceDLRMeasures_of_upperLaw_zero_q_lt_one
+#print axioms FK.SourceUpperAssembly.sourceFKMeasures_eq_sourceDLRMeasures_of_upperLaw_zero_one_lt_q
+#print axioms FK.SourceUpperAssembly.sourceFKMeasures_eq_sourceDLRMeasures_zero
+#print axioms FK.SourceUpperAssembly.sourceDLR_bridge_of_AGStrictShift_q_lt_one
+#print axioms FK.SourceUpperAssembly.sourceDLR_bridge_of_AGStrictShift_one_lt_q
+
+-- Literal ordinary square-grid critical and subcritical source endpoints.
+#print axioms FK.CriticalSourceAssembly.upperRate_unit_eq_halfRate
+#print axioms FK.CriticalSourceAssembly.source_subcritical_of_upperRate_lt_half
+#print axioms FK.CriticalSourceAssembly.source_critical_of_upperRate_eq_half
+#print axioms FK.CriticalSourceAssembly.source_subcritical_or_critical_of_upperRate_le_half
+#print axioms FK.CriticalSourceAssembly.upperRate_critical_q_lt_one
+#print axioms FK.CriticalSourceAssembly.upperRate_critical_one_le_q
+#print axioms FK.CriticalSourceAssembly.source_critical_q_lt_one_at_div_one_add
+#print axioms FK.CriticalSourceAssembly.source_critical_one_le_q_at_half

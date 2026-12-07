@@ -9,7 +9,16 @@ The source project and build instructions are in
 [proof-status guide](results/fk-qcritical/docs/PROOF-STATUS.md): the actual
 finite FK model, finite Theorem 1.2, enhanced dynamics, substantial
 infinite-volume transport, finite duality, and critical-window components are
-implemented; the whole-paper Theorems 1.4, 1.10, and 1.11 are not yet proved.
+implemented. The full source Theorem 1.4 is assembled for $q\ne1$ modulo the
+named AG inputs; Theorems 1.10 and 1.11 remain incomplete.
+
+The [phase-two source assembly](results/fk-qcritical/docs/PHASE-2-SOURCE-ASSEMBLY.md)
+also removes a redundant endpoint premise from the exact source Theorem 1.9,
+proves the arbitrary-source Lemma 2.1 stop/resume identities, and instantiates
+ordinary square-grid critical source uniqueness from named Harris/Kesten
+inputs. A [checked countermodel](results/fk-qcritical/docs/PROPER-PLANE-DUAL-OBSTRUCTION.md)
+shows that the old continuous plane-pair record lacks necessary compatibility;
+this is an interface obstruction, not a counterexample to Theorem 1.11.
 
 The two-class reduced-word tree now has a [complete two-rate critical criterion](results/fk-qcritical/docs/AG-TWO-RATE-CORNER.md). With $D=2b+s+4bs$, positive open-cluster percolation holds exactly when $D>1$ or $D=1,b=0$. Its previously excluded corner $(0,1)$ is proved to have probability one by an almost-sure alternating activation ray. The critical base curve remains $(1-s)/(2+4s)$; this is the Bernoulli tree model, not the paper's general AG, FK-window or uniqueness result.
 
@@ -1063,8 +1072,8 @@ Two new accepted packages strengthen different quantitative aspects without clos
 
 This batch concludes with [PcSquareNineSecondMoment](results/fk-qcritical/docs/PC-SQUARE-NINE-SECOND-MOMENT.md), which proves a genuine finite second raw open-cluster moment—not merely a two-point susceptibility restatement. Its actual counting-measure cluster cardinality is integrated in ENNReal, and Tonelli gives the exact ordered-pair connection sum without truncating infinite clusters. The square-root marginal-product inequality uses no independence or FKG. Every actual source law under $11025\,\mathrm{upperRateNN}^9<1$ inherits finite $N^2$ expectation and an explicit closed-form bound. No higher moment, enhanced-phase or uniqueness claim is made.
 
-Current release check: **9,762 build jobs**, **6,885 audited declarations**, and
-**630 documented FK modules**.
+Current release check: **9,777 build jobs**, **6,974 audited declarations**, and
+**640 documented FK modules**.
  The audit accepts only the standard Lean axioms
 `propext`, `Classical.choice`, and `Quot.sound`; no `sorry`, `admit`, custom
 axiom, or `unsafe` declaration is used in the formalization sources.
