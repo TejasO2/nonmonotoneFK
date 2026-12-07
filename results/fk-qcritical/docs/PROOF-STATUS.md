@@ -3819,3 +3819,20 @@ This is a strict strengthening of the classical cluster/DLR-convention window,
 not a proof of strong uniqueness, the enhanced $\delta''$ phase, dual FK
 identification, $q>1$, or a general plane theorem. See [the sharp-window
 guide](SHARP-CLASSICAL-CLUSTER-WINDOW.md).
+
+## Domination and finite changes cannot supply the one-cluster clause
+
+`FK/ClusterCountMonotonicity.lean` verifies the corresponding delimitation on
+the actual square lattice. Coordinatewise order shrinks open components, so
+nonpercolation passes to dominated configurations and is invariant under one
+changed edge. In contrast, open rows are genuine infinite components: two rows
+violate `GlobalAtMostOne`, one row and all-open satisfy it, and adding one
+vertical edge merges two formerly separate rows. Hence at-most-one is neither
+increasing nor decreasing and is not a tail event. Arbitrarily many pairwise
+disconnected infinite rows fit below the same all-open dominator.
+
+A genuine Dirac `StochDom` example at measure level has an exactly-one
+dominator and a dominated law failing at-most-one. This eliminates a tempting
+shortcut from Proposition 4.2 to the cluster clause, not a source-FK theorem:
+the paper's dual geometry or an independent Burton–Keane argument remains
+required. See [the monotonicity guide](CLUSTER-COUNT-MONOTONICITY.md).

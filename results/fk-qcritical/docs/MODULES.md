@@ -851,6 +851,8 @@ order. Read the actual imports when editing.
 
 | `SharpWindow` | Exact classical square-grid source cluster window q<1. Every source law has at-most-one for p≥1/2 modulo Harris and exactly-one for 1/2<p<1 modulo Kesten; actual complement dual nonpercolation and every compatible source-DLR class included. Not enhanced or strong uniqueness. |
 
+| `ClusterCountMonotonicity` | Actual-grid countermodel: at-most-one is closed under neither coordinatewise direction, differs after one edge change (not tail), and fails under StochDom; contradicts no FK/source theorem. NonPercolating transfers downward and survives one edge change, proved and contrasted. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
