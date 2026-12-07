@@ -637,3 +637,4 @@ import FK.AGSourceShift
 import FK.SourceUpperAssembly
 import FK.CriticalSource
 import FK.ProperPlaneDualCounterexample
+import FK.CertifiedPlanarTransport

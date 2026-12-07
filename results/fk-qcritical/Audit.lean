@@ -7116,6 +7116,31 @@ import FK.ExteriorMarkov
 #print axioms FK.Literature.ProperPlaneDualCounterexample.noInfiniteOpenCluster_identity_dual_allOpen
 #print axioms FK.Literature.ProperPlaneDualCounterexample.not_planarDualTopology_malformed
 
+-- Certified conditional equation (12) and cofinal free boundaries.
+#print axioms FK.Planar.CertifiedTransport.primalSource
+#print axioms FK.Planar.CertifiedTransport.primalTarget
+#print axioms FK.Planar.CertifiedTransport.interiorDualEquiv
+#print axioms FK.Planar.CertifiedTransport.splitDualEquiv
+#print axioms FK.Planar.CertifiedTransport.dualSource
+#print axioms FK.Planar.CertifiedTransport.dualTarget
+#print axioms FK.Planar.CertifiedTransport.ambientPrimal_eq_reindex
+#print axioms FK.Planar.CertifiedTransport.ambientDual_eq_reindex
+#print axioms FK.Planar.CertifiedTransport.euler_split
+#print axioms FK.Planar.CertifiedTransport.planeBox_pmf_dualParameter_of_graphicDual
+#print axioms FK.Planar.CertifiedTransport.euler_split_of_cellularSphere
+#print axioms FK.Planar.CertifiedTransport.dualConfig_combine
+#print axioms FK.Planar.CertifiedTransport.fkPMF_graphicDual_apply
+#print axioms FK.Planar.CertifiedTransport.fibreWeight_pos_ne_top
+#print axioms FK.Planar.CertifiedTransport.subBox_fkPMF_graphicDual_duality
+#print axioms FK.Planar.CertifiedTransport.subBox_fkPMF_cellularSphere_duality
+#print axioms FK.Planar.CertifiedTransport.boxDualPair
+#print axioms FK.Planar.CertifiedTransport.dual_nested_ide
+#print axioms FK.Planar.CertifiedTransport.annulusOfExterior_dual
+#print axioms FK.Planar.CertifiedTransport.nestedBox_fkPMF_graphicDual_duality
+#print axioms FK.Planar.CertifiedTransport.nestedBox_fkPMF_cellularSphere_duality
+#print axioms FK.Planar.CertifiedTransport.inducedBoundary_free_of_determiningSupport
+#print axioms FK.Planar.CertifiedTransport.exists_nested_inducedBoundary_free_of_atMostOne
+
 -- Maximal stopped frontiers and source Lemma 2.1.
 #print axioms FK.Adaptive.NestedSumGeometry.freeInteriorFK
 #print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset

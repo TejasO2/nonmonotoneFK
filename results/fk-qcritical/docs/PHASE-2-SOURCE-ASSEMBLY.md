@@ -105,6 +105,14 @@ The named literature inputs are
 ordinary `Prop` hypotheses, not axioms. See [the literature ledger](LITERATURE-INPUTS.md)
 for their sources and scope.
 
+`FK/CertifiedPlanarTransport.lean` separately handles the finite/conditioned
+half of the dual step. It proves the exterior summation from a real graphic-
+dual certificate, transports it to nested global boxes, and uses finite
+support to obtain cofinal free-boundary identification. See [the certified
+transport guide](CERTIFIED-PLANAR-TRANSPORT.md). Its remaining requirements
+are compatible nested/global dual realizations and strong uniqueness, not a
+primitive `heuler`, `hfreeDual`, or `hdualizable` assumption.
+
 Verification is by `lake build FK`, `lake env lean Audit.lean`, and the
 repository's `./check.sh`, not reliance on the worker logs. The accepted proofs
 have exact scopes and should not be cited as a completed whole paper.

@@ -847,6 +847,8 @@ order. Read the actual imports when editing.
 
 | `ProperPlaneDualCounterexample` | Two disjoint all-open rays with all-closed identity dual satisfy the old ProperPlaneDualGraph record but refute its PlanarDualTopology. Confirms missing embedding/crossing/face compatibility, not a counterexample to Theorem 1.11. |
 
+| `CertifiedPlanarTransport` | From actual GraphicDualCertificate: conditional exterior summation, nested global-box equation (12), and at-most-one finite/cofinal boundary determination. No hfreeDual/heuler/hdualizable input; separate dual-label/global geometry and strong uniqueness remain. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
