@@ -3795,3 +3795,27 @@ product laws and the 0–1 upgrade of positive-probability AG inputs. See
 properly realized but otherwise arbitrary edge paths on two disjoint rays.
 This is an interface obstruction and not a refutation of the paper's planar
 Theorem 1.11. See [the countermodel guide](PROPER-PLANE-DUAL-OBSTRUCTION.md).
+
+`FK/CertifiedPlanarTransport.lean` proves the finite conditional exterior-
+summation step of equation (12) from an actual `GraphicDualCertificate`,
+transports it to nested global boxes, and constructs the cofinal free-boundary
+identity from finite determining support. It does not construct separate global
+primal/dual edge-label transport or a full Theorem 1.11. See [the certified
+transport guide](CERTIFIED-PLANAR-TRANSPORT.md).
+
+## Exact ordinary square-grid cluster window
+
+`FK/SharpWindow.lean` replaces the prior complementary first-moment window
+`4(1-p)<1` by the actual ordinary critical threshold for every source FK law at
+`0<q<1`. From explicit Harris, percolation monotonicity and square-grid
+separation, it proves `GlobalAtMostOne` for `p≥1/2`, including at criticality,
+and therefore membership in every compatible geometric source-DLR convention.
+From explicit Kesten and domain lower comparison it supplies the primal
+infinite-cluster existence needed for `ExactlyOneInfiniteCluster` whenever
+`1/2<p<1`. The actual complement dual is proved a.s. nonpercolating, and the
+window is nonvacuous.
+
+This is a strict strengthening of the classical cluster/DLR-convention window,
+not a proof of strong uniqueness, the enhanced $\delta''$ phase, dual FK
+identification, $q>1$, or a general plane theorem. See [the sharp-window
+guide](SHARP-CLASSICAL-CLUSTER-WINDOW.md).

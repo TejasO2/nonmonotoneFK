@@ -7141,6 +7141,22 @@ import FK.ExteriorMarkov
 #print axioms FK.Planar.CertifiedTransport.inducedBoundary_free_of_determiningSupport
 #print axioms FK.Planar.CertifiedTransport.exists_nested_inducedBoundary_free_of_atMostOne
 
+-- Exact ordinary square-grid cluster and all-convention window.
+#print axioms FK.SharpWindow.complement_percolationProb_eq_zero
+#print axioms FK.SharpWindow.percolation_gridDual_complement_eq_zero
+#print axioms FK.SharpWindow.ae_exactlyOneInfiniteCluster_of_lowerDomination_of_window
+#print axioms FK.SharpWindow.sourceFKMeasure_stochDom_bernoulliConst
+#print axioms FK.SharpWindow.ae_exactlyOneInfiniteCluster_of_window
+#print axioms FK.SharpWindow.ae_dual_noInfiniteCluster_of_window
+#print axioms FK.SharpWindow.ae_globalAtMostOne_of_window
+#print axioms FK.SharpWindow.ae_globalAtMostOne_of_half_le
+#print axioms FK.SharpWindow.ae_exactlyOneInfiniteCluster_of_half_lt
+#print axioms FK.SharpWindow.ae_dual_noInfiniteCluster_of_half_lt
+#print axioms FK.SharpWindow.ae_infiniteClusterCount_eq_one_of_half_lt
+#print axioms FK.SharpWindow.exists_sourceFKMeasure_half_lt
+#print axioms FK.SharpWindow.mem_sourceDLRMeasures_of_half_le
+#print axioms FK.SharpWindow.theorem_1_11_cluster_conclusion_grid
+
 -- Maximal stopped frontiers and source Lemma 2.1.
 #print axioms FK.Adaptive.NestedSumGeometry.freeInteriorFK
 #print axioms FK.Adaptive.NestedSumGeometry.stoppedCutset

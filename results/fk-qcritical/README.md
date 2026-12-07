@@ -16,6 +16,7 @@ resembles a result in the paper.
 
 ## Start here
 
+- [Exact classical square-grid cluster window](docs/SHARP-CLASSICAL-CLUSTER-WINDOW.md): for every source law at q<1, at-most-one for p≥1/2 from Harris and exactly-one for 1/2<p<1 from Kesten, via the exact complementary ordinary critical threshold and proved grid separation. Includes every compatible source-DLR convention, but not strong uniqueness, the enhanced δ″ window, q>1, or general planar geometry.
 - [Certified conditional planar transport](docs/CERTIFIED-PLANAR-TRANSPORT.md): actual graphic-dual certificate to conditional exterior-summation and nested-box equation (12), with finite/cofinal free-boundary determination at exterior at-most-one. Separate dual-label/global compatible geometry and final strong uniqueness remain.
 - [Exact source Theorem 1.9, full q≠1 enhanced phases, and Lemma 2.1 stopped fibres](docs/PHASE-2-SOURCE-ASSEMBLY.md): removes Theorem 1.9's redundant p<1 interface hypothesis; assembles the full source Theorem 1.4 in both non-Bernoulli regimes from precisely their named AG shifts; extends enhanced upper comparisons and Lemma 2.1 stop/resume identities to arbitrary source nestings; and derives explicit square-grid critical sources from Harris/Kesten. Theorem 1.10 still needs general dominant-dominated uniqueness, and Theorem 1.11 still needs genuine planar compatibility and dual assembly.
 - [Reading and repository guide](docs/START-HERE.md): prerequisites, build

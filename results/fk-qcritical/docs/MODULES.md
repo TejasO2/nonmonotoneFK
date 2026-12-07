@@ -849,6 +849,8 @@ order. Read the actual imports when editing.
 
 | `CertifiedPlanarTransport` | From actual GraphicDualCertificate: conditional exterior summation, nested global-box equation (12), and at-most-one finite/cofinal boundary determination. No hfreeDual/heuler/hdualizable input; separate dual-label/global geometry and strong uniqueness remain. |
 
+| `SharpWindow` | Exact classical square-grid source cluster window q<1. Every source law has at-most-one for p≥1/2 modulo Harris and exactly-one for 1/2<p<1 modulo Kesten; actual complement dual nonpercolation and every compatible source-DLR class included. Not enhanced or strong uniqueness. |
+
 ## Reused external code
 `CurvatureVariance.Infra.Percolation.*` contains selected Scott
 Armstrong/Ahmed Bou-Rabee percolation sources: product, connectivity, arm,
